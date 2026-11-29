@@ -40,3 +40,18 @@
   - https://computingforgeeks.com/claude-haiku-5-5-released-features-benchmarks/
   - https://techcrunch.com/2026/09/28/anthropic-releases-sonnet-5-5-which-it-calls-a-significantly-cheaper-faster-work-partner/
   - https://corp.clubd.co.jp/research/ai-news-2026-09-25/ （Opus 5.5 の値下げ報道）
+
+---
+## 編集長より投稿前反映の指示（2026-11-30）
+
+Claude Fable 5.2 の公式料金が確認できた（11/23 判断2 の条件を満たした）ため、
+投稿前に以下を反映すること（ライターまたは仕上げ担当）:
+
+- 上位モデルの現行公式料金として、Fable 5.2: 標準 入力$8／出力$40
+  （100万トークンあたり）、Fast モード 入力$16／出力$80 を追記。
+  出典 https://platform.claude.com/docs/en/about-claude/pricing と
+  確認日を明記（反映時に同ページを再確認すること）
+- Fable 5.1 の旧公式料金は未確認のため「値下げされた」とは断定しない
+  （現行の公式値の提示にとどめる）
+- 「GitHub は1回10ドルが既定」説は誤りの可能性が高いと判明
+  （strategy/research/2026-11-29.md）。本文・SNS含め使用禁止のまま
