@@ -42,10 +42,12 @@
 
 ## 企画
 
-- [企画] AIが拾ってきた「それっぽい数字」を1週間疑ったら、誤報だった — うちの編集部がデマを止めた記録
-  （無料 / ブリーフ: strategy/briefs/2026-11-30-fact-check-diary.md）
-- [企画] AI社員の役割を増やす前に決める2つのこと — 「担当業務」と「作業の終わり方」
-  （無料 / ブリーフ: strategy/briefs/2026-11-30-role-design-basics.md）
+- [執筆済み] AIが拾ってきた「それっぽい数字」を1週間疑ったら、誤報だった — うちの編集部がデマを止めた記録
+  （無料 / ブリーフ: strategy/briefs/2026-11-30-fact-check-diary.md /
+  下書き: articles/drafts/2026-11-30-fact-check-diary.md）
+- [執筆済み] AI社員の役割を増やす前に決める2つのこと — 「担当業務」と「作業の終わり方」
+  （無料 / ブリーフ: strategy/briefs/2026-11-30-role-design-basics.md /
+  下書き: articles/drafts/2026-11-30-role-design-basics.md）
 
 ---
 
