@@ -4626,7 +4626,6 @@ ATHS,ATHS,Athene Holding Ltd. 7.250% Fixed-Rate Reset Junior Subordinated Debent
 ATHX,ATHX,2x Anthropic ETF,Cboe BZX ETF,US
 ATI,ATI,ATI Inc. Common Stock,NYSE,US
 ATLC,ATLC,Atlanticus Holdings Corporation - Common Stock,NASDAQ,US
-ATLCL,ATLCL,Atlanticus Holdings Corporation - 6.125% Senior Notes due 2026,NASDAQ,US
 ATLCP,ATLCP,"Atlanticus Holdings Corporation - 7.625% Series B Cumulative Perpetual Preferred Stock, no par value per share",NASDAQ,US
 ATLCZ,ATLCZ,Atlanticus Holdings Corporation - 9.25% Senior Notes due 2029,NASDAQ,US
 ATLO,ATLO,Ames National Corporation - Common Stock,NASDAQ,US
@@ -5854,7 +5853,6 @@ CDR-PB,CDR$B,"Cedar Realty Trust, Inc. 7.25% Series B Cumulative Redeemable Pref
 CDR-PC,CDR$C,"Cedar Realty Trust, Inc. 6.50% Series C Cumulative Redeemable Preferred Stock",NYSE,US
 CDRE,CDRE,"Cadre Holdings, Inc. Common Stock",NYSE,US
 CDRO,CDRO,"Codere Online Luxembourg, S.A. - Ordinary Shares",NASDAQ,US
-CDROW,CDROW,"Codere Online Luxembourg, S.A. - Warrants",NASDAQ,US
 CDT,CDT,CDT Equity Inc. - Common Stock,NASDAQ,US
 CDTG,CDTG,CDT Environmental Technology Investment Holdings Limited - ordinary shares,NASDAQ,US
 CDTTW,CDTTW,CDT Equity Inc. - Warrant,NASDAQ,US
@@ -7641,7 +7639,7 @@ EVOXW,EVOXW,Evolution Global Acquisition Corp - Warrants,NASDAQ,US
 EVPF,EVPF,Eaton Vance Preferred Securities and Income ETF,NASDAQ ETF,US
 EVR,EVR,Evercore Inc. Class A Common Stock,NYSE,US
 EVRG,EVRG,"Evergy, Inc. - Common Stock",NASDAQ,US
-EVRL,EVRL,Everli Global Holdings - Class A Ordinary Shares,NASDAQ,US
+EVRL,EVRL,Everli Global Holdings - Class A Common Stock,NASDAQ,US
 EVRLW,EVRLW,Everli Global Holdings - Warrant,NASDAQ,US
 EVSB,EVSB,Eaton Vance Ultra-Short Income ETF,NYSE Arca ETF,US
 EVSD,EVSD,Eaton Vance Short Duration Income ETF,NASDAQ ETF,US
@@ -8084,7 +8082,7 @@ FLO,FLO,"Flowers Foods, Inc. Common Stock",NYSE,US
 FLOC,FLOC,Flowco Holdings Inc. Class A Common Stock,NYSE,US
 FLOT,FLOT,iShares Floating Rate Bond ETF,Cboe BZX ETF,US
 FLOW,FLOW,Global X U.S. Cash Flow Kings 100 ETF,NYSE Arca ETF,US
-FLQL,FLQL,Franklin U.S. Large Cap Multifactor Index ETF,Cboe BZX ETF,US
+FLQL,FLQL,Franklin Core U.S. Enhanced Equity ETF,Cboe BZX ETF,US
 FLQM,FLQM,Franklin U.S. Mid Cap Multifactor Index ETF,Cboe BZX ETF,US
 FLQS,FLQS,Franklin U.S. Small Cap Multifactor Index ETF,Cboe BZX ETF,US
 FLR,FLR,Fluor Corporation Common Stock,NYSE,US
@@ -9121,7 +9119,6 @@ HFRO,HFRO,Highland Opportunities and Income Fund Common Shares of Beneficial Int
 HFRO-PA,HFRO$A,Highland Opportunities and Income Fund 5.375% Series A Cumulative Preferred Shares,NYSE,US
 HFRO-PB,HFRO$B,Highland Opportunities and Income Fund 5.375% Series B Cumulative Preferred Shares,NYSE,US
 HFSI,HFSI,Hartford Strategic Income ETF,Cboe BZX ETF,US
-HFSP,HFSP,TradersAI Large Cap Equity & Cash ETF,NASDAQ ETF,US
 HFWA,HFWA,Heritage Financial Corporation - Common Stock,NASDAQ,US
 HFXI,HFXI,NYLIM FTSE International Equity Currency Neutral ETF,NYSE Arca ETF,US
 HG,HG,"Hamilton Insurance Group, Ltd. Class B Common Shares",NYSE,US
@@ -9389,7 +9386,6 @@ HYUP,HYUP,Xtrackers High Beta High Yield Bond ETF,NYSE Arca ETF,US
 HYXF,HYXF,iShares ESG Advanced High Yield Corporate Bond ETF,NASDAQ ETF,US
 HYZD,HYZD,WisdomTree Interest Rate Hedged High Yield Bond Fund,NASDAQ ETF,US
 HZN,HZN,Bright Horizon Energy Corporation Common Stock,NYSE,US
-HZO,HZO,"MarineMax, Inc.  (FL) Common Stock",NYSE,US
 IA,IA,"Innovative Solutions and Support, Inc. - Common Stock",NASDAQ,US
 IACL,IACL,GraniteShares US 100 Autocallable Income ETF,Cboe BZX ETF,US
 IACO,IACO,Idea Acquisition Corp. - Class A Ordinary Shares,NASDAQ,US
@@ -12340,7 +12336,7 @@ OPER,OPER,ETF ClearShares Ultra-Short Maturity ETF,NYSE Arca ETF,US
 OPEX,OPEX,Tradr 2X Long OPEN Daily ETF,Cboe BZX ETF,US
 OPFI,OPFI,OppFi Inc. Class A Common Stock,NYSE,US
 OPHC,OPHC,"OptimumBank Holdings, Inc. Common Stock",NYSE American,US
-OPHI,OPHI,CollPlant Biotechnologies Ltd. - Ordinary Shares,NASDAQ,US
+OPHI,OPHI,OptiPhi Computing Ltd. - Ordinary Shares,NASDAQ,US
 OPI,OPI,Office Properties Income Trust - Common shares of beneficial interest,NASDAQ,US
 OPK,OPK,"Opko Health, Inc. - Common Stock",NASDAQ,US
 OPLN,OPLN,"OPENLANE, Inc. Common Stock",NYSE,US
@@ -12565,7 +12561,6 @@ PBJ,PBJ,Invesco Food & Beverage ETF,NYSE Arca ETF,US
 PBJA,PBJA,PGIM S&P 500 Buffer 20 ETF - January,Cboe BZX ETF,US
 PBJL,PBJL,PGIM S&P 500 Buffer 20 ETF - July,Cboe BZX ETF,US
 PBJN,PBJN,PGIM S&P 500 Buffer 20 ETF - June,Cboe BZX ETF,US
-PBK,PBK,PowerBank Corporation - Common Stock,NASDAQ,US
 PBL,PBL,PGIM Portfolio Ballast ETF,Cboe BZX ETF,US
 PBLS,PBLS,"Parabilis Medicines, Inc. - Common Stock",NASDAQ,US
 PBM,PBM,Psyence Biomedical Ltd. - Common Shares,NASDAQ,US
@@ -12951,6 +12946,7 @@ PORT-W,PORT.W,"Southport Acquisition Corp. II Redeemable warrants, each whole wa
 POST,POST,"Post Holdings, Inc. Common Stock",NYSE,US
 POW,POW,VistaShares Electrification Supercycle ETF,NYSE Arca ETF,US
 POWA,POWA,Invesco Bloomberg Pricing Power ETF,NYSE Arca ETF,US
+POWB,POWB,PowerBank Corporation - Common Stock,NASDAQ,US
 POWI,POWI,"Power Integrations, Inc. - Common Stock",NASDAQ,US
 POWL,POWL,"Powell Industries, Inc. - Common Stock",NASDAQ,US
 POWR,POWR,iShares U.S. Power Infrastructure ETF,NYSE Arca ETF,US
@@ -15907,8 +15903,6 @@ VAC,VAC,Marriott Vacations Worldwide Corporation Common Stock,NYSE,US
 VAI,VAI,Valor Energy Incorporated - Common Stock,NASDAQ,US
 VAIC,VAIC,VegaShares US Equity Autocallable Conservative Income ETF,NYSE Arca ETF,US
 VAIE,VAIE,VegaShares US Equity Autocallable Income ETF,NYSE Arca ETF,US
-VAL,VAL,Valaris Limited Common Shares,NYSE,US
-VAL-W,VAL.W,Valaris Limited Warrants,NYSE,US
 VALE,VALE,VALE S.A.  American Depositary Shares Each Representing one common share,NYSE,US
 VALN,VALN,Valneva SE - American Depositary Shares,NASDAQ,US
 VALQ,VALQ,American Century U.S. Quality Value ETF,NYSE Arca ETF,US
