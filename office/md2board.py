@@ -51,7 +51,7 @@ def convert(md):
     body = md.split('+++', 2)[2].strip()
     out, i = [], 0
     lines = body.split('\n')
-    para, ul, ol, tbl = [], [], [], []
+    para, ul, ol, tbl, bq = [], [], [], [], []
 
     def flush_para():
         if para:
@@ -81,8 +81,13 @@ def convert(md):
             out.append(t)
             tbl.clear()
 
+    def flush_bq():
+        if bq:
+            out.append('<blockquote>' + inline(''.join(bq).strip()) + '</blockquote>')
+            bq.clear()
+
     def flush_all():
-        flush_para(); flush_ul(); flush_ol(); flush_tbl()
+        flush_para(); flush_ul(); flush_ol(); flush_tbl(); flush_bq()
 
     while i < len(lines):
         ln = lines[i]
@@ -93,16 +98,18 @@ def convert(md):
             flush_all(); out.append(f'<h4>{inline(s[3:])}</h4>')
         elif s.startswith('### '):
             flush_all(); out.append(f'<h5>{inline(s[4:])}</h5>')
+        elif s.startswith('> '):
+            flush_para(); flush_ul(); flush_ol(); flush_tbl(); bq.append(s[2:])
         elif s.startswith('|'):
-            flush_para(); flush_ul(); flush_ol(); tbl.append(s)
+            flush_para(); flush_ul(); flush_ol(); flush_bq(); tbl.append(s)
         elif re.match(r'^\d+\. ', s):
-            flush_para(); flush_ul(); flush_tbl(); ol.append(re.sub(r'^\d+\. ', '', s))
+            flush_para(); flush_ul(); flush_tbl(); flush_bq(); ol.append(re.sub(r'^\d+\. ', '', s))
         elif s.startswith('- '):
-            flush_para(); flush_ol(); flush_tbl(); ul.append(s[2:])
+            flush_para(); flush_ol(); flush_tbl(); flush_bq(); ul.append(s[2:])
         elif (ul or ol) and ln.startswith('  '):
             (ul or ol)[-1] += s
         else:
-            flush_ul(); flush_ol(); flush_tbl(); para.append(s)
+            flush_ul(); flush_ol(); flush_tbl(); flush_bq(); para.append(s)
         i += 1
     flush_all()
     return '\n        '.join(out)
