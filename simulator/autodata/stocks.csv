@@ -811,7 +811,6 @@ ticker,code,name,market,country
 3539.T,3539,ＪＭホールディングス,プライム,JP
 3542.T,3542,ベガコーポレーション,グロース,JP
 3543.T,3543,コメダホールディングス,プライム,JP
-3544.T,3544,サツドラホールディングス,スタンダード,JP
 3547.T,3547,ユニシアホールディングス,スタンダード,JP
 3548.T,3548,バロックジャパンリミテッド,プライム,JP
 3549.T,3549,クスリのアオキホールディングス,スタンダード,JP
@@ -1045,7 +1044,7 @@ ticker,code,name,market,country
 3984.T,3984,ユーザーローカル,プライム,JP
 3985.T,3985,テモナ,スタンダード,JP
 3986.T,3986,ビーブレイクシステムズ,スタンダード,JP
-3987.T,3987,エコモット,グロース,JP
+3987.T,3987,エコモット,スタンダード,JP
 3988.T,3988,ＳＹＳホールディングス,スタンダード,JP
 3989.T,3989,シェアリングテクノロジー,グロース,JP
 3991.T,3991,ウォンテッドリー,グロース,JP
@@ -1148,7 +1147,6 @@ ticker,code,name,market,country
 4175.T,4175,ｃｏｌｙ,グロース,JP
 4176.T,4176,ココナラ,グロース,JP
 4177.T,4177,ｉ‐ｐｌｕｇ,グロース,JP
-4178.T,4178,Ｓｈａｒｉｎｇ　Ｉｎｎｏｖａｔｉｏｎｓ,グロース,JP
 4179.T,4179,ジーネクスト,グロース,JP
 417A.T,417A,ブルーゾーンホールディングス,プライム,JP
 4180.T,4180,Ａｐｐｉｅｒ　Ｇｒｏｕｐ,プライム,JP
@@ -1329,7 +1327,7 @@ ticker,code,name,market,country
 4463.T,4463,日華化学,スタンダード,JP
 4464.T,4464,ソフト９９コーポレーション,スタンダード,JP
 4465.T,4465,ニイタカ,スタンダード,JP
-446A.T,446A,ノースサンド,グロース,JP
+446A.T,446A,ノースサンド,プライム,JP
 4471.T,4471,三洋化成工業,プライム,JP
 4475.T,4475,ＨＥＮＮＧＥ,プライム,JP
 4476.T,4476,ＡＩ　ＣＲＯＳＳ,グロース,JP
@@ -1390,7 +1388,7 @@ ticker,code,name,market,country
 4570.T,4570,免疫生物研究所,グロース,JP
 4571.T,4571,ＮＡＮＯホールディングス,グロース,JP
 4572.T,4572,カルナバイオサイエンス,グロース,JP
-4574.T,4574,大幸薬品,プライム,JP
+4574.T,4574,大幸薬品,スタンダード,JP
 4575.T,4575,キャンバス,グロース,JP
 4576.T,4576,デ・ウエスタン・セラピテクス研究所,グロース,JP
 4577.T,4577,ダイト,プライム,JP
@@ -1940,7 +1938,6 @@ ticker,code,name,market,country
 603A.T,603A,アイ・グリッド・ソリューションズ,グロース,JP
 6040.T,6040,日本スキー場開発,グロース,JP
 6042.T,6042,ニッキ,スタンダード,JP
-6044.T,6044,三機サービス,スタンダード,JP
 6045.T,6045,レントラックス,グロース,JP
 6046.T,6046,リンクバル,スタンダード,JP
 6047.T,6047,Ｇｕｎｏｓｙ,スタンダード,JP
@@ -2236,6 +2233,7 @@ ticker,code,name,market,country
 6537.T,6537,ＷＡＳＨハウス,グロース,JP
 6538.T,6538,ディスラプターズ,スタンダード,JP
 6539.T,6539,ＭＳ－Ｊａｐａｎ,プライム,JP
+653A.T,653A,ＭａｂＧｅｎｅｓｉｓ,グロース,JP
 6540.T,6540,船場,スタンダード,JP
 6543.T,6543,日宣,スタンダード,JP
 6544.T,6544,ジャパンエレベーターサービスホールディングス,プライム,JP
@@ -2257,6 +2255,7 @@ ticker,code,name,market,country
 6564.T,6564,ミダックホールディングス,プライム,JP
 6566.T,6566,要興業,スタンダード,JP
 6568.T,6568,神戸天然物化学,グロース,JP
+656A.T,656A,Ａｌｌｇａｎｉｚｅ　Ｈｏｌｄｉｎｇｓ,グロース,JP
 6570.T,6570,共和コーポレーション,スタンダード,JP
 6571.T,6571,キュービーネットホールディングス,プライム,JP
 6572.T,6572,オープングループ,プライム,JP
@@ -2265,15 +2264,18 @@ ticker,code,name,market,country
 6577.T,6577,ベストワンドットコム,グロース,JP
 6578.T,6578,コレックホールディングス,スタンダード,JP
 6579.T,6579,ログリー,グロース,JP
+657A.T,657A,ＨｉＪｏＪｏ　Ｐａｒｔｎｅｒｓ,グロース,JP
 6580.T,6580,ライトアップ,グロース,JP
 6584.T,6584,三櫻工業,プライム,JP
 6586.T,6586,マキタ,プライム,JP
 6588.T,6588,東芝テック,プライム,JP
+658A.T,658A,ｅｓｔｉｅ,グロース,JP
 6590.T,6590,芝浦メカトロニクス,プライム,JP
 6592.T,6592,マブチモーター,プライム,JP
 6594.T,6594,ニデック,プライム,JP
 6597.T,6597,ＨＰＣシステムズ,グロース,JP
 6599.T,6599,エブレン,スタンダード,JP
+660A.T,660A,ＲＥＣＥＰＴＩＯＮＩＳＴ,グロース,JP
 6612.T,6612,バルミューダ,グロース,JP
 6613.T,6613,ＱＤレーザ,グロース,JP
 6614.T,6614,シキノハイテック,スタンダード,JP
@@ -2299,6 +2301,7 @@ ticker,code,name,market,country
 6645.T,6645,オムロン,プライム,JP
 6647.T,6647,森尾電機,スタンダード,JP
 6648.T,6648,かわでん,スタンダード,JP
+664A.T,664A,ＴＯＫＩＵＭ,グロース,JP
 6651.T,6651,日東工業,プライム,JP
 6652.T,6652,ＩＤＥＣ,プライム,JP
 6653.T,6653,正興電機製作所,プライム,JP
@@ -2316,6 +2319,7 @@ ticker,code,name,market,country
 6676.T,6676,ＢＵＦＦＡＬＯ,スタンダード,JP
 6677.T,6677,エスケーエレクトロニクス,スタンダード,JP
 6678.T,6678,テクノメディカ,スタンダード,JP
+667A.T,667A,ジャパンホームシールド,スタンダード,JP
 6694.T,6694,ズーム,スタンダード,JP
 6696.T,6696,トラース・オン・プロダクト,グロース,JP
 6699.T,6699,ダイヤモンドエレクトリックホールディングス,スタンダード,JP
@@ -2485,7 +2489,7 @@ ticker,code,name,market,country
 7035.T,7035,ａｎｄ　ｆａｃｔｏｒｙ,スタンダード,JP
 7036.T,7036,イーエムネットジャパン,グロース,JP
 7037.T,7037,テノ．ホールディングス,スタンダード,JP
-7038.T,7038,フロンティア・マネジメント,プライム,JP
+7038.T,7038,フロンティア・マネジメント,スタンダード,JP
 7039.T,7039,ブリッジインターナショナルグループ,グロース,JP
 7040.T,7040,サン・ライフホールディング,スタンダード,JP
 7041.T,7041,ＣＲＧホールディングス,グロース,JP
@@ -2737,7 +2741,6 @@ ticker,code,name,market,country
 7520.T,7520,エコス,プライム,JP
 7521.T,7521,ムサシ,スタンダード,JP
 7522.T,7522,ワタミ,プライム,JP
-7523.T,7523,アールビバン,スタンダード,JP
 7524.T,7524,マルシェ,スタンダード,JP
 7525.T,7525,リックス,プライム,JP
 7527.T,7527,システムソフト,スタンダード,JP
@@ -2770,7 +2773,7 @@ ticker,code,name,market,country
 7595.T,7595,アルゴグラフィックス,プライム,JP
 7596.T,7596,魚力,プライム,JP
 7599.T,7599,ＩＤＯＭ,プライム,JP
-7600.T,7600,日本エム・ディ・エム,プライム,JP
+7600.T,7600,日本エム・ディ・エム,スタンダード,JP
 7601.T,7601,ポプラ,スタンダード,JP
 7602.T,7602,レダックス,スタンダード,JP
 7603.T,7603,ジーイエット,スタンダード,JP
@@ -3927,6 +3930,7 @@ AEAQU,AEAQU,Activate Energy Acquisition Corp. - Unit,NASDAQ,US
 AEAQW,AEAQW,Activate Energy Acquisition Corp. - Warrant,NASDAQ,US
 AEBI,AEBI,Aebi Schmidt Holding AG - Common Stock,NASDAQ,US
 AEC,AEC,Anfield Energy Inc. - Common Shares,NASDAQ,US
+AECO,AECO,Wedbush Analog Economy ETF,US ETF,US
 AEE,AEE,Ameren Corporation Common Stock,NYSE,US
 AEF,AEF,"abrdn Emerging Markets ex-China Fund, Inc. Common Stock",NYSE American,US
 AEFC,AEFC,Aegon Funding Company LLC 5.10% Subordinated Notes due 2049,NYSE,US
@@ -5305,7 +5309,7 @@ BMRN,BMRN,BioMarin Pharmaceutical Inc. - Common Stock,NASDAQ,US
 BMSI,BMSI,BNY Mellon Muti-Sector Income ETF,Cboe BZX ETF,US
 BMVP,BMVP,Invesco Bloomberg MVP Multi-factor ETF,NYSE Arca ETF,US
 BMY,BMY,Bristol-Myers Squibb Company Common Stock,NYSE,US
-BN,BN,Brookfield Corporation Class A Limited Voting Shares,NYSE,US
+BN,BN,Brookfield Corporation Ltd. Class A Limited Voting Shares,NYSE,US
 BNAI,BNAI,Brand Engagement Network Inc. - Common Stock,NASDAQ,US
 BNAIW,BNAIW,Brand Engagement Network Inc. - Warrant,NASDAQ,US
 BNAV,BNAV,Amplify Fairlead Tactical Bitcoin ETF,Cboe BZX ETF,US
@@ -5335,7 +5339,6 @@ BNO,BNO,"United States Brent Oil Fund, LP ETV",NYSE Arca ETF,US
 BNOV,BNOV,Innovator U.S. Equity Buffer ETF - November,Cboe BZX ETF,US
 BNR,BNR,Burning Rock Biotech Limited - American Depositary Shares,NASDAQ,US
 BNS,BNS,Bank Nova Scotia Halifax Pfd 3 Ordinary Shares,NYSE,US
-BNT,BNT,Brookfield Wealth Solutions Ltd. Class A Exchangeable Limited Voting Shares,NYSE,US
 BNTC,BNTC,Benitec Biopharma Inc. - Common Stock,NASDAQ,US
 BNTX,BNTX,BioNTech SE - American Depositary Shares,NASDAQ,US
 BNY,BNY,The Bank of New York Mellon Corporation Common Stock,NYSE,US
@@ -5646,7 +5649,6 @@ BZ,BZ,KANZHUN LIMITED - American Depository Shares,NASDAQ,US
 BZAI,BZAI,"Blaize Holdings, Inc. - Common Stock",NASDAQ,US
 BZAIW,BZAIW,"Blaize Holdings, Inc. - Warrant",NASDAQ,US
 BZFD,BZFD,"BuzzFeed, Inc. - Class A Common Stock",NASDAQ,US
-BZFDW,BZFDW,"BuzzFeed, Inc. - Warrant",NASDAQ,US
 BZQ,BZQ,ProShares UltraShort MSCI Brazil Capped,NYSE Arca ETF,US
 BZUN,BZUN,Baozun Inc. - American Depositary Shares,NASDAQ,US
 BZZ,BZZ,Corgi Drones & Urban Air Mobility ETF,Cboe BZX ETF,US
@@ -6057,7 +6059,6 @@ CIMO,CIMO,Chimera Investment Corporation 9.250% Senior Notes due 2029,NYSE,US
 CIMP,CIMP,Chimera Investment Corporation 8.875% Senior Notes due 2030,NYSE,US
 CINF,CINF,Cincinnati Financial Corporation - Common Stock,NASDAQ,US
 CING,CING,Cingulate Inc. - Common Stock,NASDAQ,US
-CINGW,CINGW,Cingulate Inc. - Warrants,NASDAQ,US
 CINT,CINT,CI&T Inc Class A Common Shares,NYSE,US
 CION,CION,CION Investment Corporation Common Stock,NYSE,US
 CIR,CIR,Corgi CRCL 2x Daily ETF,Cboe BZX ETF,US
@@ -6324,6 +6325,7 @@ CPNM,CPNM,Calamos Nasdaq-100 Structured Alt Protection ETF - March,NYSE Arca ETF
 CPNQ,CPNQ,Calamos Nasdaq-100 Structured Alt Protection ETF December,NYSE Arca ETF,US
 CPNS,CPNS,Calamos Nasdaq-100 Structured Alt Protection ETF  September,NYSE Arca ETF,US
 CPOP,CPOP,"Pop Culture Group Co., Ltd - Class A Ordinary Shares",NASDAQ,US
+CPQI,CPQI,Counterpoint Quantitative International Equity ETF,NYSE Arca ETF,US
 CPQL,CPQL,Counterpoint Quantitative Large Equity ETF,NYSE Arca ETF,US
 CPRA,CPRA,Calamos Russell 2000 Structured Alt Protection ETF - April,NYSE Arca ETF,US
 CPRI,CPRI,Capri Holdings Limited Ordinary Shares,NYSE,US
@@ -6711,6 +6713,7 @@ DDLS,DDLS,WisdomTree Dynamic International SmallCap Equity Fund,Cboe BZX ETF,US
 DDM,DDM,ProShares Ultra Dow30,NYSE Arca ETF,US
 DDNQ,DDNQ,Innovator Growth-100 Dual Directional 5 Buffer ETF - Quarterly,Cboe BZX ETF,US
 DDOG,DDOG,"Datadog, Inc. - Class A Common Stock",NASDAQ,US
+DDRX,DDRX,Themes Memory ETF,Cboe BZX ETF,US
 DDS,DDS,"Dillard's, Inc. Common Stock",US,US
 DDSQ,DDSQ,Innovator Equity Dual Directional 5 Buffer ETF - Quarterly,Cboe BZX ETF,US
 DDT,DDT,Dillard's Capital Trust I,US,US
@@ -7339,6 +7342,8 @@ ELOL,ELOL,Leverage Shares 100% TSLA AND 100% SPCX Daily ETF,NASDAQ ETF,US
 ELOX,ELOX,"Eloxx Pharmaceuticals, Inc. - Common Stock",NASDAQ,US
 ELPC,ELPC,Companhia Paranaense de Energia (COPEL) American Depositary Shares (each representing four (4) Common Shares),NYSE,US
 ELPW,ELPW,Elong Power Holding Limited - Class A Ordinary Shares,NASDAQ,US
+ELRY,ELRY,"Elroy Air, Inc. - Common Stock",NASDAQ,US
+ELRYW,ELRYW,"Elroy Air, Inc. - Warrant",NASDAQ,US
 ELS,ELS,"Equity Lifestyle Properties, Inc. Common Stock",NYSE,US
 ELTK,ELTK,Eltek Ltd. - Ordinary Shares,NASDAQ,US
 ELTX,ELTX,"Elicio Therapeutics, Inc. - Common Stock",NASDAQ,US
@@ -7794,6 +7799,7 @@ FCCO,FCCO,First Community Corporation - Common Stock,NASDAQ,US
 FCDH,FCDH,Forcendra Holding Limited - Class A Ordinary Shares,NASDAQ,US
 FCEF,FCEF,First Trust Income Opportunities ETF,NASDAQ ETF,US
 FCEL,FCEL,"FuelCell Energy, Inc. - Common Stock",NASDAQ,US
+FCEX,FCEX,Tradr 2X Long FCEL Daily ETF,Cboe BZX ETF,US
 FCF,FCF,First Commonwealth Financial Corporation Common Stock,NYSE,US
 FCFS,FCFS,"FirstCash Holdings, Inc. - Common Stock",NASDAQ,US
 FCFY,FCFY,First Trust S&P 500 Diversified Free Cash Flow ETF,NYSE Arca ETF,US
@@ -9833,9 +9839,6 @@ IPVVW,IPVVW,"InterPrivate Investment Partners V, Inc. - Warrants",NASDAQ,US
 IPW,IPW,iPower Inc. - Common Stock,NASDAQ,US
 IPWR,IPWR,Ideal Power Inc. - Common Stock,NASDAQ,US
 IPX,IPX,IperionX Limited - American Depositary Share,NASDAQ,US
-IPXG,IPXG,Inection Point Acquisition Corp. VII  - Class A Ordinary Shares,NASDAQ,US
-IPXGU,IPXGU,Inection Point Acquisition Corp. VII  - Unit,NASDAQ,US
-IPXGW,IPXGW,Inection Point Acquisition Corp. VII  - Warrant,NASDAQ,US
 IQ,IQ,"iQIYI, Inc. - American Depositary Shares",NASDAQ,US
 IQDF,IQDF,Northern Trust International Quality Dividend ETF,NYSE Arca ETF,US
 IQDG,IQDG,WisdomTree International Quality Dividend Growth Fund,Cboe BZX ETF,US
@@ -10133,6 +10136,7 @@ JHS,JHS,John Hancock Income Securities Trust Common Stock,NYSE,US
 JHSC,JHSC,John Hancock Multifactor Small Cap ETF,NYSE Arca ETF,US
 JHX,JHX,James Hardie Industries plc. Ordinary Shares,NYSE,US
 JIDE,JIDE,JPMorgan International Dynamic ETF,NYSE Arca ETF,US
+JIDG,JIDG,John Hancock International Dynamic Growth Select ETF,NYSE Arca ETF,US
 JIG,JIG,JPMorgan International Growth ETF,NYSE Arca ETF,US
 JIII,JIII,Janus Henderson Income ETF,NYSE Arca ETF,US
 JILL,JILL,"J. Jill, Inc. Common Stock",NYSE,US
@@ -11080,6 +11084,7 @@ MEM,MEM,Matthews Emerging Markets Equity Active ETF,NYSE Arca ETF,US
 MEMA,MEMA,Man Active Emerging Markets Alternative ETF,NASDAQ ETF,US
 MEME,MEME,Roundhill Meme Stock ETF,NYSE Arca ETF,US
 MEMS,MEMS,Matthews Emerging Markets Discovery Active ETF,NASDAQ ETF,US
+MEMT,MEMT,Tradr Triple Threat 2X Long Memory Daily ETF,Cboe BZX ETF,US
 MEMX,MEMX,Matthews Emerging Markets ex China Active ETF,NYSE Arca ETF,US
 MENS,MENS,Jyong Biotech Ltd. - Ordinary shares,NASDAQ,US
 MEOH,MEOH,Methanex Corporation - Common Stock,NASDAQ,US
@@ -11260,6 +11265,7 @@ MLPR,MLPR,ETRACS Quarterly Pay 1.5X Leveraged Alerian MLP Index ETN,NYSE Arca ET
 MLPX,MLPX,Global X MLP & Energy Infrastructure ETF,NYSE Arca ETF,US
 MLR,MLR,"Miller Industries, Inc. Common Stock",NYSE,US
 MLRG,MLRG,iShares MSCI USA ETF,NYSE Arca ETF,US
+MLRX,MLRX,iShares MSCI USA Select Screened ETF,NYSE Arca ETF,US
 MLSS,MLSS,"Milestone Scientific, Inc. Common Stock",NYSE American,US
 MLTX,MLTX,MoonLake Immunotherapeutics - Class A Ordinary Shares,NASDAQ,US
 MLYS,MLYS,"Mineralys Therapeutics, Inc. - Common Stock",NASDAQ,US
@@ -11398,6 +11404,7 @@ MRT,MRT,"Marti Technologies, Inc. Class A Ordinary Shares",NYSE American,US
 MRTN,MRTN,"Marten Transport, Ltd. - Common Stock",NASDAQ,US
 MRVI,MRVI,"Maravai LifeSciences Holdings, Inc. - Class A common stock",NASDAQ,US
 MRVL,MRVL,"Marvell Technology, Inc. - Common Stock",NASDAQ,US
+MRVQ,MRVQ,Tradr 2X Short MRVL Daily ETF,Cboe BZX ETF,US
 MRVU,MRVU,Direxion Daily MRVL Bull 2X ETF,NASDAQ ETF,US
 MRVX,MRVX,Corgi MRVL 2x Daily ETF,Cboe BZX ETF,US
 MRX,MRX,Marex Group Limited - Ordinary Shares,NASDAQ,US
@@ -11790,6 +11797,7 @@ NFTY,NFTY,First Trust India Nifty 50 Equal Weight ETF,NASDAQ ETF,US
 NFX,NFX,Corgi NFLX 2x Daily ETF,Cboe BZX ETF,US
 NFXL,NFXL,Direxion Daily NFLX Bull 2X ETF,NASDAQ ETF,US
 NFXS,NFXS,Direxion Daily NFLX Bear 1X ETF,NASDAQ ETF,US
+NG,NG,NovaGold Corp Voting Common Stock,NYSE,US
 NGEN,NGEN,NervGen Pharma Corp. - Common stock,NASDAQ,US
 NGG,NGG,"National Grid Transco, PLC National Grid PLC (NEW) American Depositary Shares",NYSE,US
 NGHT,NGHT,Nicholas Bitcoin and Treasuries AfterDark ETF,NASDAQ ETF,US
@@ -12070,7 +12078,7 @@ NVDX,NVDX,T-Rex 2X Long NVIDIA Daily Target ETF,Cboe BZX ETF,US
 NVDY,NVDY,YieldMax NVDA Option Income Strategy ETF,NYSE Arca ETF,US
 NVEC,NVEC,NVE Corporation - Common Stock,NASDAQ,US
 NVG,NVG,Nuveen AMT-Free Municipal Credit Income Fund ,NYSE,US
-NVGS,NVGS,Navigator Holdings Ltd. Ordinary Shares (Marshall Islands),NYSE,US
+NVGS,NVGS,Navigator Gas plc Ordinary Shares,NYSE,US
 NVIB,NVIB,Direxion NVDA Defined Income Boost ETF,Cboe BZX ETF,US
 NVII,NVII,REX NVDA Growth & Income ETF,Cboe BZX ETF,US
 NVIR,NVIR,Horizon Kinetics Energy and Remediation ETF,NYSE Arca ETF,US
@@ -12156,6 +12164,7 @@ OAIM,OAIM,OneAscent International Equity ETF,NYSE Arca ETF,US
 OAIW,OAIW,OpenAI Lab Ecosystem ETF,NYSE Arca ETF,US
 OAK-PA,OAK$A,"Brookfield Oaktree Holdings, LLC 6.625% Series A Preferred Units",NYSE,US
 OAK-PB,OAK$B,"Brookfield Oaktree Holdings, LLC 6.550% Series B Preferred Units",NYSE,US
+OAKB,OAKB,Oakmark Bond Fund: ETF Class Shares,NYSE Arca ETF,US
 OAKG,OAKG,Oakmark Global Large Cap ETF,NYSE Arca ETF,US
 OAKI,OAKI,Oakmark International Large Cap ETF,NYSE Arca ETF,US
 OAKL,OAKL,Oakmark U.S. Concentrated ETF,NYSE Arca ETF,US
@@ -12357,6 +12366,7 @@ OPPJ,OPPJ,WisdomTree Japan Opportunities Fund,NASDAQ ETF,US
 OPRA,OPRA,Opera Limited - American Depositary Shares,NASDAQ,US
 OPRT,OPRT,Oportun Financial Corporation - common stock,NASDAQ,US
 OPRX,OPRX,OptimizeRx Corporation - Common Stock,NASDAQ,US
+OPTC,OPTC,Themes Optical ETF,Cboe BZX ETF,US
 OPTH,OPTH,Optimi Health Corp. - Common Shares,NASDAQ,US
 OPTO,OPTO,Tuttle Capital Photonics Income Blast ETF,Cboe BZX ETF,US
 OPTT,OPTT,"Ocean Power Technologies, Inc. Common Stock",NYSE American,US
@@ -12584,6 +12594,7 @@ PBR,PBR,Petroleo Brasileiro S.A. Petrobras ADS,NYSE,US
 PBR-A,PBR.A,Petroleo Brasileiro S.A. Petrobras American Depositary Shares representing Preferred Shares,NYSE,US
 PBSC,PBSC,Pacer Barings Secured Credit Flex ETF,NASDAQ ETF,US
 PBSE,PBSE,PGIM S&P 500 Buffer 20 ETF - September,Cboe BZX ETF,US
+PBT,PBT,"PBT Land and Minerals, Inc. Class A Common Stock",NYSE,US
 PBTP,PBTP,Invesco 0-5 Yr US TIPS ETF,Cboe BZX ETF,US
 PBUB,PBUB,Portfolio Building Block US Banks ETF,NASDAQ ETF,US
 PBUS,PBUS,Invesco MSCI USA ETF,Cboe BZX ETF,US
@@ -12701,6 +12712,7 @@ PFAI,PFAI,Pinnacle Food Group Limited - Class A Common Shares,NASDAQ,US
 PFBC,PFBC,Preferred Bank - Common Stock,NASDAQ,US
 PFD,PFD,Flaherty & Crumrine Preferred and Income Fund Incorporated,NYSE,US
 PFDE,PFDE,Pathfinder Disciplined US Equity ETF,NASDAQ ETF,US
+PFDM,PFDM,Pathfinder Disciplined Midcap Equity ETF,NASDAQ ETF,US
 PFE,PFE,"Pfizer, Inc. Common Stock",NYSE,US
 PFEB,PFEB,Innovator U.S. Equity Power Buffer ETF - February,Cboe BZX ETF,US
 PFF,PFF,iShares Preferred and Income Securities ETF,NASDAQ ETF,US
@@ -12783,7 +12795,6 @@ PIEQ,PIEQ,Principal International Equity ETF,Cboe BZX ETF,US
 PIFI,PIFI,ClearShares Piton Intermediate Fixed Income ETF,NYSE Arca ETF,US
 PII,PII,Polaris Inc. Common Stock,NYSE,US
 PIII,PIII,P3 Health Partners Inc. - Class A Common Stock,NASDAQ,US
-PIIIW,PIIIW,P3 Health Partners Inc. - Warrant,NASDAQ,US
 PILL,PILL,Direxion Daily Pharmaceutical & Medical Bull 3X ETF,NYSE Arca ETF,US
 PIM,PIM,Franklin Master Intermediate Income Trust Shares of Beneficial Interest,NYSE,US
 PINC,PINC,PGIM Securitized Income ETF,Cboe BZX ETF,US
@@ -13391,6 +13402,7 @@ QTWO,QTWO,"Q2 Holdings, Inc. Common Stock",NYSE,US
 QUA,QUA,Corgi QBTS 2x Daily ETF,Cboe BZX ETF,US
 QUAD,QUAD,"Quad Graphics, Inc Class A Common Stock",NYSE,US
 QUAL,QUAL,iShares MSCI USA Quality Factor ETF,Cboe BZX ETF,US
+QUAT,QUAT,Tradr Triple Threat 2X Long Quantum Daily ETF,Cboe BZX ETF,US
 QUBT,QUBT,Quantum Computing Inc. - Common Stock,NASDAQ,US
 QUBX,QUBX,Tradr 2X Long QUBT Daily ETF,Cboe BZX ETF,US
 QUCY,QUCY,Quantum Cyber N.V. - Ordinary Shares,NASDAQ,US
@@ -14372,7 +14384,6 @@ SLDE,SLDE,"Slide Insurance Holdings, Inc. - Common Stock",NASDAQ,US
 SLDP,SLDP,"Solid Power, Inc. - Class A Common Stock",NASDAQ,US
 SLDPW,SLDPW,"Solid Power, Inc. - Warrant",NASDAQ,US
 SLDR,SLDR,Global X Short-Term Treasury Ladder ETF,NYSE Arca ETF,US
-SLE,SLE,"Super League Enterprise, Inc. - Common Stock",NASDAQ,US
 SLF,SLF,Sun Life Financial Inc. Common Stock,NYSE,US
 SLG,SLG,SL Green Realty Corp Common Stock,NYSE,US
 SLG-PI,SLG$I,SL Green Realty Corporation Preferred Series I,NYSE,US
@@ -14586,6 +14597,7 @@ SPAI,SPAI,Safe Pro Group Inc. - Common Stock,NASDAQ,US
 SPAL,SPAL,GraniteShares 2x Long SpaceX Daily ETF,Cboe BZX ETF,US
 SPAM,SPAM,Themes Cybersecurity ETF,NASDAQ ETF,US
 SPAQ,SPAQ,Horizon Kinetics SPAC Active ETF,NASDAQ ETF,US
+SPAT,SPAT,Tradr Triple Threat 2X Long Space Daily ETF,Cboe BZX ETF,US
 SPAX,SPAX,T-REX 2X Long SPCX Daily Target ETF,NYSE Arca ETF,US
 SPB,SPB,"Spectrum Brands Holdings, Inc. Common Stock",NYSE,US
 SPBC,SPBC,Simplify US Equity PLUS Bitcoin Strategy ETF,NASDAQ ETF,US
@@ -14869,6 +14881,7 @@ SUNB,SUNB,"Sunbelt Rentals Holdings, Inc. Common Stock",NYSE,US
 SUNC,SUNC,"SunocoCorp LLC Common Units, representing limited liability company interests",US,US
 SUNE,SUNE,"SUNation Energy, Inc. - Common Stock",NASDAQ,US
 SUNS,SUNS,"Sunrise Realty Trust, Inc. - Common Stock",NASDAQ,US
+SUPA,SUPA,"Superplanet, Inc. - Common Stock",NASDAQ,US
 SUPN,SUPN,"Supernus, Inc. - Common Stock",NASDAQ,US
 SUPP,SUPP,TCW Transform Supply Chain ETF,NASDAQ ETF,US
 SUPV,SUPV,Grupo Supervielle S.A. American Depositary Shares each Representing five Class B shares,NYSE,US
@@ -15086,7 +15099,6 @@ TEAD,TEAD,Teads Holding Co. - Common Stock,NASDAQ,US
 TEAM,TEAM,Atlassian Corporation  - Class A Common Stock,NASDAQ,US
 TEC,TEC,Harbor Transformative Technologies ETF,NYSE Arca ETF,US
 TECB,TECB,iShares U.S. Tech Breakthrough Multisector ETF,NYSE Arca ETF,US
-TECH,TECH,Bio-Techne Corp - Common Stock,NASDAQ,US
 TECK,TECK,Teck Resources Ltd Ordinary Shares,NYSE,US
 TECL,TECL,Direxion Daily Technology Bull 3X ETF,NYSE Arca ETF,US
 TECS,TECS,Direxion Technology Bear 3X ETF,NYSE Arca ETF,US
@@ -16071,6 +16083,7 @@ VLO,VLO,Valero Energy Corporation Common Stock,NYSE,US
 VLOS,VLOS,Velos Acquisition I Corp. - Class A Ordinary shares,NASDAQ,US
 VLOSU,VLOSU,Velos Acquisition I Corp. - Units,NASDAQ,US
 VLOSW,VLOSW,Velos Acquisition I Corp. - Warrant,NASDAQ,US
+VLOX,VLOX,Tradr 2X Long VLO Daily ETF,Cboe BZX ETF,US
 VLRS,VLRS,"Controladora Vuela Compania de Aviacion, S.A.B. de C.V. American Depositary Shares, each representing ten (10) Ordinary Participation Certificates",NYSE,US
 VLT,VLT,Invesco High Income Trust II,NYSE,US
 VLTO,VLTO,Veralto Corp Common Stock ,NYSE,US
@@ -16692,6 +16705,7 @@ XPOF,XPOF,"Xponential Fitness, Inc. Class A Common Stock",NYSE,US
 XPON,XPON,"Expion Energy, Inc. - Common Stock",NASDAQ,US
 XPP,XPP,ProShares Ultra FTSE China 50,NYSE Arca ETF,US
 XPRO,XPRO,Expro Ltd Ordinary Shares,NYSE,US
+XPU,XPU,KICK CPU Index ETF,NASDAQ ETF,US
 XQBT,XQBT,Amplify Top 10 Quantum ETF,NYSE Arca ETF,US
 XQQI,XQQI,NEOS Boosted Nasdaq-100 High Income ETF,NASDAQ ETF,US
 XQTM,XQTM,Corgi Quantum Computing 2x Daily ETF,Cboe BZX ETF,US
@@ -16756,6 +16770,7 @@ XUSM,XUSM,MarketDesk International Momentum ETF,NASDAQ ETF,US
 XUSP,XUSP,Innovator Uncapped Accelerated U.S. Equity ETF,Cboe BZX ETF,US
 XV,XV,Simplify Target 15 Distribution ETF,NYSE Arca ETF,US
 XVAD,XVAD,FT Vest AMD & Target Income ETF,Cboe BZX ETF,US
+XVAI,XVAI,FT Vest ANT & Target Income ETF,Cboe BZX ETF,US
 XVAP,XVAP,FT Vest AAPL & Target Income ETF,Cboe BZX ETF,US
 XVAZ,XVAZ,FT Vest AMZN & Target Income ETF,Cboe BZX ETF,US
 XVGL,XVGL,FT Vest GOOG & Target Income ETF,Cboe BZX ETF,US
