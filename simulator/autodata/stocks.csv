@@ -4875,7 +4875,6 @@ BAY,BAY,Corgi Bay Area Based ETF,Cboe BZX ETF,US
 BB,BB,BlackBerry Limited Common Stock,NYSE,US
 BBAG,BBAG,JPMorgan BetaBuilders U.S. Aggregate Bond ETF,Cboe BZX ETF,US
 BBAI,BBAI,"BigBear.ai, Inc. Common Stock",NYSE,US
-BBAI-W,BBAI.W,"BigBear.ai, Inc. Redeemable Warrants, each exercisable for one share of Common Stock at an exercise price of $11.50 per share",NYSE,US
 BBAR,BBAR,Banco BBVA Argentina S.A. ADS,NYSE,US
 BBAX,BBAX,JPMorgan BetaBuilders Developed Asia Pacific-ex Japan ETF,Cboe BZX ETF,US
 BBB,BBB,CYBER HORNET S&P 500 and Bitcoin 75/25 Strategy ETF,NASDAQ ETF,US
@@ -5807,7 +5806,6 @@ CCEP,CCEP,Coca-Cola Europacific Partners plc - Ordinary Shares,NASDAQ,US
 CCFE,CCFE,Concourse Capital Focused Equity ETF,NASDAQ ETF,US
 CCG,CCG,Cheche Group Inc. - Class A Ordinary Shares,NASDAQ,US
 CCGWW,CCGWW,Cheche Group Inc. - Warrant,NASDAQ,US
-CCHH,CCHH,CCH Holdings Ltd - Class A Ordinary Shares,NASDAQ,US
 CCHP,CCHP,Global X China Semiconductor ETF,NASDAQ ETF,US
 CCI,CCI,Crown Castle Inc. Common Stock,NYSE,US
 CCID,CCID,Carlyle Credit Income Fund 7.375% Series D Term Preferred Shares due 2028,NYSE,US
@@ -6313,12 +6311,12 @@ CPER,CPER,United States Copper Index Fund ETV,NYSE Arca ETF,US
 CPF,CPF,Central Pacific Financial Corp New,NYSE,US
 CPHC,CPHC,Canterbury Park Holding Corporation - Common Stock,NASDAQ,US
 CPHI,CPHI,"China Pharma Holdings, Inc. Common Stock",NYSE American,US
-CPHY,CPHY,F/m Compoundr High Yield Bond ETF,NASDAQ ETF,US
 CPII,CPII,American Beacon Ionic Inflation Protection ETF,NYSE Arca ETF,US
 CPIX,CPIX,Cumberland Pharmaceuticals Inc. - Common Stock,NASDAQ,US
 CPK,CPK,Chesapeake Utilities Corporation Common Stock,NYSE,US
 CPLB,CPLB,NYLIM MacKay Core Plus Bond ETF,NYSE Arca ETF,US
 CPLS,CPLS,AB Core Plus Bond ETF,NASDAQ ETF,US
+CPMN,CPMN,WisdomTree Efficient Copper Plus Copper Miners Fund,Cboe BZX ETF,US
 CPNG,CPNG,"Coupang, Inc. Class A Common Stock",NYSE,US
 CPNJ,CPNJ,Calamos Nasdaq - 100 Structured Alt Protection ETF -June,NYSE Arca ETF,US
 CPNM,CPNM,Calamos Nasdaq-100 Structured Alt Protection ETF - March,NYSE Arca ETF,US
@@ -7296,7 +7294,7 @@ EGY,EGY,"VAALCO Energy, Inc.  Common Stock",NYSE,US
 EH,EH,EHang Holdings Limited - ADS,NASDAQ,US
 EHC,EHC,Encompass Health Corporation Common Stock,NYSE,US
 EHCC,EHCC,Global X Ethereum Covered Call ETF,Cboe BZX ETF,US
-EHGO,EHGO,Eshallgo Inc. - Class A Ordinary Shares,NASDAQ,US
+EHGO,EHGO,Eshallgo International Inc - Class A Ordinary Shares,NASDAQ,US
 EHI,EHI,Western Asset Global High Income Fund Inc Common Stock,NYSE,US
 EHLD,EHLD,Euroholdings Ltd. - Common Stock,NASDAQ,US
 EHLS,EHLS,Even Herd Long Short ETF,NASDAQ ETF,US
@@ -7865,6 +7863,7 @@ FDTS,FDTS,First Trust Developed Markets ex-US Small Cap AlphaDEX Fund,NASDAQ ETF
 FDTX,FDTX,Fidelity Disruptive Technology ETF,NASDAQ ETF,US
 FDUS,FDUS,Fidus Investment Corporation - Closed End Fund,NASDAQ,US
 FDV,FDV,Federated Hermes U.S. Strategic Dividend ETF,NYSE Arca ETF,US
+FDVS,FDVS,Foodverse Holding Limited - Class A Ordinary Shares,NASDAQ,US
 FDVV,FDVV,Fidelity High Dividend ETF,NYSE Arca ETF,US
 FDX,FDX,FedEx Corporation Common Stock,NYSE,US
 FDXF,FDXF,"FedEx Freight Holding Company, Inc. Common Stock",NYSE,US
@@ -8816,8 +8815,6 @@ GPIQ,GPIQ,Goldman Sachs Nasdaq-100 Premium Income ETF,NASDAQ ETF,US
 GPIX,GPIX,Goldman Sachs S&P 500 Premium Income ETF,NASDAQ ETF,US
 GPJA,GPJA,"Georgia Power Company Series 2017A 5.00% Junior Subordinated Notes due October 1, 2077",NYSE,US
 GPK,GPK,Graphic Packaging Holding Company,NYSE,US
-GPMT,GPMT,Granite Point Mortgage Trust Inc. Common Stock,NYSE,US
-GPMT-PA,GPMT$A,Granite Point Mortgage Trust Inc. 7.00% Series A Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock,NYSE,US
 GPN,GPN,Global Payments Inc. Common Stock,NYSE,US
 GPOR,GPOR,Gulfport Energy Corporation Common Shares,NYSE,US
 GPRE,GPRE,"Green Plains, Inc. - Common Stock",NASDAQ,US
@@ -9395,6 +9392,7 @@ HYSD,HYSD,Columbia Short Duration High Yield ETF,NYSE Arca ETF,US
 HYT,HYT,"Blackrock Corporate High Yield Fund, Inc. Common Stock",NYSE,US
 HYTI,HYTI,FT Vest High Yield & Target Income ETF,NYSE Arca ETF,US
 HYTR,HYTR,Counterpoint High Yield Trend ETF,NYSE ETF,US
+HYUG,HYUG,Leverage Shares Hyundai Group ETF,Cboe BZX ETF,US
 HYUP,HYUP,Xtrackers High Beta High Yield Bond ETF,NYSE Arca ETF,US
 HYXF,HYXF,iShares ESG Advanced High Yield Corporate Bond ETF,NASDAQ ETF,US
 HYZD,HYZD,WisdomTree Interest Rate Hedged High Yield Bond Fund,NASDAQ ETF,US
@@ -10301,9 +10299,6 @@ KBWD,KBWD,Invesco KBW High Dividend Yield Financial ETF,NASDAQ ETF,US
 KBWP,KBWP,Invesco KBW Property & Casualty Insurance ETF,NASDAQ ETF,US
 KBWY,KBWY,Invesco KBW Premium Yield Equity REIT ETF,NASDAQ ETF,US
 KC,KC,Kingsoft Cloud Holdings Limited - American Depositary Shares,NASDAQ,US
-KCA-U,KCA.U,"Kensington Capital Acquisition Corp. VI New Units, each consisting of one Class A Ordinary Share and three-quarters of one Class 2 Redeemable Warrant",NYSE,US
-KCAC-U,KCAC.U,"Kensington Capital Acquisition Corp. VI Units, each consisting of one Class A ordinary share, one-quarter of one Class 1 redeemable warrant and three-quarters of one Class 2 redeemable warrant",NYSE,US
-KCAC-W,KCAC.W,"Kensington Capital Acquisition Corp. VI Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50",NYSE,US
 KCCA,KCCA,KraneShares California Carbon Allowance Strategy ETF,NYSE Arca ETF,US
 KCE,KCE,State Street SPDR S&P Capital Markets ETF,NYSE Arca ETF,US
 KCHP,KCHP,KICK Korea Semiconductor Index ETF,NYSE Arca ETF,US
@@ -11996,6 +11991,8 @@ NTCR,NTCR,Nuveen Technology & Infrastructure Credit ETF,NASDAQ ETF,US
 NTCT,NTCT,"NetScout Systems, Inc. - Common Stock",NASDAQ,US
 NTES,NTES,"NetEase, Inc. - American Depositary Shares, each representing 5 ordinary shares",NASDAQ,US
 NTGR,NTGR,"NETGEAR, Inc. - Common Stock",NASDAQ,US
+NTH,NTH,"Nth Cycle Holdings, Inc. Common Stock",NYSE,US
+NTH-W,NTH.W,"Nth Cycle Holdings, Inc. Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50",NYSE,US
 NTHI,NTHI,"NeOnc Technologies Holdings, Inc. - Common Stock",NASDAQ,US
 NTIC,NTIC,Northern Technologies International Corporation - Common Stock,NASDAQ,US
 NTIP,NTIP,"Network-1 Technologies, Inc. Common Stock",NYSE American,US
@@ -12468,7 +12465,6 @@ OXLCL,OXLCL,Oxford Lane Capital Corp. - 6.75% Notes due 2031,NASDAQ,US
 OXLCM,OXLCM,"Oxford Lane Capital Corp. - Preferred Stock Shares, 8.25% Series 2031",NASDAQ,US
 OXLCN,OXLCN,Oxford Lane Capital Corp. - 7.125% Series 2029 Term Preferred Stock,NASDAQ,US
 OXLCO,OXLCO,"Oxford Lane Capital Corp. - Preferred Stock Shares, 6.00% Series 2029",NASDAQ,US
-OXLCZ,OXLCZ,Oxford Lane Capital Corp. - 5.00% Notes due 2027,NASDAQ,US
 OXM,OXM,"Oxford Industries, Inc. Common Stock",NYSE,US
 OXSQ,OXSQ,Oxford Square Capital Corp. - Closed End Fund,NASDAQ,US
 OXSQG,OXSQG,Oxford Square Capital Corp. - 5.50% Notes due 2028,NASDAQ,US
@@ -13967,6 +13963,7 @@ SAMO,SAMO,Samos Energy Acquisition Corporation Class A Ordinary Shares,NYSE,US
 SAMO-U,SAMO.U,"Samos Energy Acquisition Corporation Units, each consisting of one Class A Ordinary Share and one-half of one Warrant",NYSE,US
 SAMO-W,SAMO.W,"Samos Energy Acquisition Corporation Warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50 per share",NYSE,US
 SAMT,SAMT,Strategas Macro Thematic Opportunities ETF,NYSE Arca ETF,US
+SAMU,SAMU,Leverage Shares Samsung Group ETF,Cboe BZX ETF,US
 SAN,SAN,"Banco Santander, S.A. Sponsored ADR (Spain)",NYSE,US
 SANA,SANA,"Sana Biotechnology, Inc. - Common Stock",NASDAQ,US
 SANG,SANG,Sangoma Technologies Corporation - Common Shares,NASDAQ,US
@@ -14321,7 +14318,6 @@ SIO,SIO,Touchstone Strategic Income ETF,NYSE Arca ETF,US
 SION,SION,"Sionna Therapeutics, Inc. - Common Stock",NASDAQ,US
 SIOO,SIOO,VistaShares Target 15 S&P 100 Distribution ETF,NYSE Arca ETF,US
 SIRI,SIRI,SiriusXM Holdings Inc. - Common Stock,NASDAQ,US
-SITC,SITC,SITE Centers Corp. Common Stock,NYSE,US
 SITE,SITE,"SiteOne Landscape Supply, Inc. Common Stock",NYSE,US
 SITM,SITM,SiTime Corporation - Common Stock,NASDAQ,US
 SITX,SITX,Tradr 2X Long SITM Daily ETF,Cboe BZX ETF,US
@@ -14349,6 +14345,7 @@ SK,SK,Corgi SK hynix 2x Daily ETF,Cboe BZX ETF,US
 SKDD,SKDD,GraniteShares 2x Short SK Hynix Daily ETF,NASDAQ ETF,US
 SKE,SKE,Skeena Resources Limited Common Shares,NYSE,US
 SKF,SKF,ProShares UltraShort Financials,NYSE Arca ETF,US
+SKHH,SKHH,Leverage Shares SK Group ETF,Cboe BZX ETF,US
 SKHL,SKHL,Direxion Daily SK Hynix Bull 2X ETF,NYSE Arca ETF,US
 SKHQ,SKHQ,Leverage Shares 2X Short Sk Hynix Daily ETF,Cboe BZX ETF,US
 SKHU,SKHU,ProShares Ultra SK hynix,NYSE Arca ETF,US
@@ -15192,7 +15189,6 @@ THM,THM,"International Tower Hill Mines, Ltd. Ordinary Shares (Canada)",NYSE Ame
 THMR,THMR,THOR AdaptiveRisk Dynamic ETF,NYSE ETF,US
 THMZ,THMZ,Lazard Equity Megatrends ETF,NASDAQ ETF,US
 THNQ,THNQ,ROBO Global Artificial Intelligence ETF,NYSE Arca ETF,US
-THNR,THNR,Amplify Weight Loss Drug & Treatment ETF,NYSE Arca ETF,US
 THO,THO,"Thor Industries, Inc. Common Stock",NYSE,US
 THOR,THOR,Thornburg Premium Income Builder ETF,NYSE Arca ETF,US
 THQ,THQ,abrdn Healthcare Opportunities Fund Shares of Beneficial Interest,NYSE,US
@@ -15682,7 +15678,6 @@ UCRD,UCRD,VictoryShares Corporate Bond ETF,NASDAQ ETF,US
 UCTT,UCTT,"Ultra Clean Holdings, Inc. - Common Stock",NASDAQ,US
 UCTX,UCTX,Corgi UCTT 2x Daily ETF,Cboe BZX ETF,US
 UDEC,UDEC,Innovator U.S. Equity Ultra Buffer ETF - December,Cboe BZX ETF,US
-UDI,UDI,USCF Dividend Income Fund,NYSE Arca ETF,US
 UDIV,UDIV,Franklin U.S. Core Dividend Tilt Index ETF,NYSE Arca ETF,US
 UDN,UDN,Invesco DB USD Index Bearish ETF,NYSE Arca ETF,US
 UDOW,UDOW,ProShares UltraPro Dow30,NYSE Arca ETF,US
