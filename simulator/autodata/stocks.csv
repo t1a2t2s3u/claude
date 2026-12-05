@@ -4063,12 +4063,6 @@ AHMA,AHMA,Ambitions Enterprise Management Co. L.L.C - Class A Ordinary Shares,NA
 AHR,AHR,"American Healthcare REIT, Inc. Common Stock",NYSE,US
 AHRT,AHRT,"AH Realty Trust, Inc. Common Stock",NYSE,US
 AHRT-PA,AHRT$A,"AH Realty Trust, Inc. 6.75% Series A Cumulative Redeemable Perpetual Preferred Stock",NYSE,US
-AHT,AHT,Ashford Hospitality Trust Inc Common Stock,NYSE,US
-AHT-PD,AHT$D,Ashford Hospitality Trust Inc 8.45% Series D Cumulative Preferred Stock,NYSE,US
-AHT-PF,AHT$F,Ashford Hospitality Trust Inc 7.375% Series F Cumulative Preferred Stock,NYSE,US
-AHT-PG,AHT$G,Ashford Hospitality Trust Inc 7.375% Series G Cumulative Preferred Stock,NYSE,US
-AHT-PH,AHT$H,Ashford Hospitality Trust Inc 7.50% Series H Cumulative Preferred Stock,NYSE,US
-AHT-PI,AHT$I,Ashford Hospitality Trust Inc 7.50% Series I Cumulative Preferred Stock,NYSE,US
 AHYB,AHYB,American Century Select High Yield ETF,NYSE Arca ETF,US
 AHYM,AHYM,Allspring High Yield Municipal Bond Fund ETF,NASDAQ ETF,US
 AI,AI,"C3.ai, Inc. Class A Common Stock",NYSE,US
@@ -7771,6 +7765,7 @@ FBK,FBK,FB Financial Corporation Common Stock,NYSE,US
 FBL,FBL,GraniteShares 2x Long META Daily ETF,NASDAQ ETF,US
 FBLA,FBLA,"FB Bancorp, Inc. - Common Stock",NASDAQ,US
 FBLG,FBLG,"FibroBiologics, Inc. - Common Stock",NASDAQ,US
+FBLLU,FBLLU,Football Manager SPAC Inc. - Units,NASDAQ,US
 FBNC,FBNC,First Bancorp - Common Stock,NASDAQ,US
 FBND,FBND,Fidelity Total Bond ETF,NYSE Arca ETF,US
 FBOT,FBOT,Fidelity Disruptive Automation ETF,NASDAQ ETF,US
@@ -10108,7 +10103,7 @@ JFLX,JFLX,JPMorgan Flexible Debt ETF,NYSE Arca ETF,US
 JFR,JFR,Nuveen Floating Rate Income Fund Common Stock,NYSE,US
 JFU,JFU,9F Inc. - American Depositary Shares,NASDAQ,US
 JG,JG,Aurora Mobile Limited - American Depositary Shares,NASDAQ,US
-JGH,JGH,Nuveen Global High Income Fund Common Shares of Beneficial Interest,NYSE,US
+JGH,JGH,Nuveen Global Credit Income Fund Common Shares of Beneficial Interest,NYSE,US
 JGLO,JGLO,JPMorgan Global Select Equity ETF,NASDAQ ETF,US
 JGRO,JGRO,JPMorgan Active Growth ETF,NYSE Arca ETF,US
 JGRW,JGRW,Jensen Quality Growth ETF,NYSE Arca ETF,US
@@ -11604,7 +11599,6 @@ MYMJ,MYMJ,State Street My2030 Municipal Bond ETF,NASDAQ ETF,US
 MYMK,MYMK,State Street My2031 Municipal Bond ETF,NASDAQ ETF,US
 MYML,MYML,State Street My2032 Municipal Bond ETF,NASDAQ ETF,US
 MYN,MYN,"Blackrock MuniYield New York Quality Fund, Inc.Common Stock",NYSE,US
-MYND,MYND,"Mynd.ai, Inc. American Depositary Shares",NYSE American,US
 MYO,MYO,Myomo Inc. Common Stock,NYSE American,US
 MYPS,MYPS,"PLAYSTUDIOS, Inc.  - Class A Common Stock",NASDAQ,US
 MYRG,MYRG,"MYR Group, Inc. - Common Stock",NASDAQ,US
@@ -11625,7 +11619,7 @@ NAAS,NAAS,NaaS Technology Inc. - American Depositary Shares,NASDAQ,US
 NABL,NABL,"N-able, Inc. Common Stock",NYSE,US
 NAC,NAC,Nuveen California Quality Municipal Income Fund,NYSE,US
 NACP,NACP,Impact Shares NAACP Minority Empowerment ETF,NYSE Arca ETF,US
-NAD,NAD,Nuveen Quality Municipal Income Fund Common Stock,NYSE,US
+NAD,NAD,Nuveen Municipal Income Fund Shares of Beneficial Interest,NYSE,US
 NAGE,NAGE,"Niagen Bioscience, Inc. - Common Stock",NASDAQ,US
 NAII,NAII,"Natural Alternatives International, Inc. - Common Stock",NASDAQ,US
 NAIL,NAIL,Direxion Daily Homebuilders & Supplies Bull 3X ETF,NYSE Arca ETF,US
@@ -11728,7 +11722,7 @@ NDSN,NDSN,Nordson Corporation - Common Stock,NASDAQ,US
 NE,NE,Noble Corporation plc A Ordinary Shares,NYSE,US
 NE-A,NE.A,Noble Corporation plc Tranche 2 Warrants,NYSE,US
 NE-W,NE.W,Noble Corporation plc Tranche 1 Warrants,NYSE,US
-NEA,NEA,Nuveen AMT-Free Quality Municipal Income Fund Common Shares of Beneficial Interest Par Value $.01,NYSE,US
+NEA,NEA,Nuveen AMT-Free Municipal Income Fund Common Shares of Beneficial Interest,NYSE,US
 NEAR,NEAR,iShares Short Duration Bond Active ETF,Cboe BZX ETF,US
 NEBX,NEBX,Tradr 2X Long NBIS Daily ETF,Cboe BZX ETF,US
 NECB,NECB,"NorthEast Community Bancorp, Inc. - Common Stock",NASDAQ,US
@@ -11869,7 +11863,7 @@ NMCO,NMCO,Nuveen Municipal Credit Opportunities Fund Common Shares,NYSE,US
 NMFC,NMFC,New Mountain Finance Corporation - Common Stock,NASDAQ,US
 NMFCZ,NMFCZ,New Mountain Finance Corporation - 8.250% Notes due 2028,NASDAQ,US
 NMG,NMG,Nouveau Monde Graphite Inc. Common Shares,NYSE,US
-NMI,NMI,"Nuveen Municipal Income Fund, Inc. Common Stock",NYSE,US
+NMI,NMI,"Nuveen Municipal High Income Fund, Inc. Common Stock",NYSE,US
 NMIH,NMIH,NMI Holdings Inc - Common Stock,NASDAQ,US
 NML,NML,Neuberger Energy Infrastructure and Income Fund Inc. Common Stock,NYSE American,US
 NMM,NMM,Navios Maritime Partners LP Common Units Representing Limited Partner Interests,NYSE,US
@@ -11927,7 +11921,7 @@ NPACU,NPACU,New Providence Acquisition Corp. III - Units,NASDAQ,US
 NPACW,NPACW,New Providence Acquisition Corp. III - Warrants,NASDAQ,US
 NPB,NPB,"Northpointe Bancshares, Inc. Common Stock",NYSE,US
 NPCE,NPCE,"Neuropace, Inc. - Common Stock",NASDAQ,US
-NPCT,NPCT,Nuveen Core Plus Impact Fund Common Shares of Beneficial Interest,NYSE,US
+NPCT,NPCT,Nuveen Credit and Impact Bond Fund Common Shares of Beneficial Interest,NYSE,US
 NPFD,NPFD,Nuveen Variable Rate Preferred & Income Fund Common Shares,NYSE,US
 NPFE,NPFE,NPF Core Equity ETF,Cboe BZX ETF,US
 NPFI,NPFI,Nuveen Preferred and Income ETF,NASDAQ ETF,US
@@ -12360,7 +12354,7 @@ OPP-PC,OPP$C,"RiverNorth/DoubleLine Strategic Opportunity Fund, Inc. 6.00% Serie
 OPPE,OPPE,WisdomTree European Opportunities Fund,NYSE Arca ETF,US
 OPPG,OPPG,WisdomTree GeoAlpha Opportunities Fund,NYSE Arca ETF,US
 OPPJ,OPPJ,WisdomTree Japan Opportunities Fund,NASDAQ ETF,US
-OPRA,OPRA,Opera Limited - American Depositary Shares,NASDAQ,US
+OPRA,OPRA,Opera Limited - Ordinary Shares,NASDAQ,US
 OPRT,OPRT,Oportun Financial Corporation - common stock,NASDAQ,US
 OPRX,OPRX,OptimizeRx Corporation - Common Stock,NASDAQ,US
 OPTC,OPTC,Themes Optical ETF,Cboe BZX ETF,US
