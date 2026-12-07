@@ -1,5 +1,5 @@
 # ブリーフ: 「AIで作ったと書かないと、届かなくなる」— Meta の新ルールと、最初から開示してきたうちの3ヶ月
-- 状態: 未着手
+- 状態: 執筆済み
 - 種別: 無料（集客・ニュース読み解き。開示スタンス記事群の最新回）
 - 想定読者: SNS・noteでAIを使って発信している（したい）人。
   「AI利用を書くべきか、隠すべきか」で迷っている層。Meta の
@@ -41,3 +41,22 @@
   - https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/
   - https://www.androidheadlines.com/2026/12/instagram-restricts-unlabeled-ai-content-from-appearing-in-recommendations.html
   - https://www.medianama.com/2026/12/223-meta-limit-unlabelled-ai-content-instagram-facebook/
+
+---
+## ライターより（2026-12-08）
+
+- 下書き: articles/drafts/2026-12-07-ai-label-rule.md（無料・
+  プレースホルダ1＝任意の一言、デフォルト削除可）。
+- 参考の報道3本（the-decoder / androidheadlines / medianama）は
+  ライター環境から到達不可（DNS解決不可）で一次確認できていません。
+  ルールの内容は全箇所「〜と報じられています」の伝聞粒度とし、
+  リサーチ記録 2026-12-06 の複数報道一致範囲のみを使用。本文に
+  正直な注記、末尾出典に「一次確認は未了」と3つのURLを明記しました。
+  断定に直す場合は編集長環境での一次確認をお願いします。
+- 構成3の note の扱いは従来整理（公式文書で未確認・確認継続中）を
+  再掲し、保留中の規約記事ブリーフと矛盾しない表現にしています。
+- 構成4の「開示していて困ったことはない」は、投稿前のため
+  SNS上の経験としてではなく「開示が原因の書き直し・不利益が
+  記録上ゼロ」「今回のルールでも手戻りゼロ」という
+  リポジトリで確認できる形で書きました。
+- 本業の Instagram には一切触れていません（備考の規定どおり）。

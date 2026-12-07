@@ -48,10 +48,12 @@
 
 ## 企画
 
-- [企画] 「AIで作ったと書かないと、届かなくなる」— Meta の新ルールと、最初から開示してきたうちの3ヶ月
-  （無料 / ブリーフ: strategy/briefs/2026-12-07-ai-label-rule.md）
-- [企画] AI社員チーム、3ヶ月半の決算 — 1人から15人になって、できたこと・まだできていないこと
-  （無料 / ブリーフ: strategy/briefs/2026-12-07-quarter-review.md）
+- [執筆済み] 「AIで作ったと書かないと、届かなくなる」— Meta の新ルールと、最初から開示してきたうちの3ヶ月
+  （無料 / ブリーフ: strategy/briefs/2026-12-07-ai-label-rule.md /
+  下書き: articles/drafts/2026-12-07-ai-label-rule.md）
+- [執筆済み] AI社員チーム、3ヶ月半の決算 — 1人から15人になって、できたこと・まだできていないこと
+  （無料 / ブリーフ: strategy/briefs/2026-12-07-quarter-review.md /
+  下書き: articles/drafts/2026-12-07-quarter-review.md）
 
 ---
 
