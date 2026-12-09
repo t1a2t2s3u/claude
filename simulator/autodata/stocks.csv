@@ -4573,9 +4573,6 @@ ASMU,ASMU,Direxion Daily ASML Bull 2X ETF,NASDAQ ETF,US
 ASMZ,ASMZ,Corgi ASML 2x Daily ETF,Cboe BZX ETF,US
 ASND,ASND,Ascendis Pharma A/S - Ordinary Share,NASDAQ,US
 ASO,ASO,"Academy Sports and Outdoors, Inc. - Common Stock",NASDAQ,US
-ASPC,ASPC,A SPAC III Acquisition Corp. - Class A Ordinary Shares,NASDAQ,US
-ASPCR,ASPCR,A SPAC III Acquisition Corp. - Right,NASDAQ,US
-ASPCU,ASPCU,A SPAC III Acquisition Corp. - Unit,NASDAQ,US
 ASPE,ASPE,"Aspen Neuroscience, Inc. - Common Stock",NASDAQ,US
 ASPI,ASPI,ASP Isotopes Inc. - Common Stock,NASDAQ,US
 ASPN,ASPN,"Aspen Aerogels, Inc. Common Stock",NYSE,US
@@ -5241,7 +5238,7 @@ BLLN,BLLN,"BillionToOne, Inc. - Class A common stock",NASDAQ,US
 BLMN,BLMN,"Bloomin' Brands, Inc. - Common Stock",NASDAQ,US
 BLND,BLND,"Blend Labs, Inc. Class A Common Stock",NYSE,US
 BLNE,BLNE,"Beeline Holdings, Inc. - Common Stock",NASDAQ,US
-BLNK,BLNK,Blink Charging Co. - Common Stock,NASDAQ,US
+BLNK,BLNK,Blink Energy Co. - Common Stock,NASDAQ,US
 BLOK,BLOK,Amplify Blockchain Technology ETF,NYSE Arca ETF,US
 BLOX,BLOX,Nicholas Crypto Income ETF,NYSE Arca ETF,US
 BLRK,BLRK,Bluerock Acquisition Corp. - Class A Ordinary Shares,NASDAQ,US
@@ -7706,6 +7703,7 @@ EYES,EYES,Corgi Data & Surveillance ETF,Cboe BZX ETF,US
 EYLD,EYLD,Cambria Emerging Shareholder Yield ETF,Cboe BZX ETF,US
 EYPT,EYPT,"EyePoint, Inc. - Common Stock",NASDAQ,US
 EZA,EZA,iShares MSCI South Africa Index Fund,NYSE Arca ETF,US
+EZAI,EZAI,AlphaDroid NextGen Defensive Momentum ETF,NASDAQ ETF,US
 EZBC,EZBC,Franklin Templeton Digital Holdings Trust Shares of Franklin Bitcoin ETF,Cboe BZX ETF,US
 EZET,EZET,Franklin Ethereum ETF,Cboe BZX ETF,US
 EZGO,EZGO,EZGO Technologies Ltd. - Ordinary Shares,NASDAQ,US
@@ -7715,6 +7713,7 @@ EZMO,EZMO,AlphaDroid Broad Markets Momentum ETF,NASDAQ ETF,US
 EZPW,EZPW,"EZCORP, Inc. - Class A Non-Voting Common Stock",NASDAQ,US
 EZPZ,EZPZ,Franklin Crypto Index ETF,Cboe BZX ETF,US
 EZRO,EZRO,AlphaDroid Defensive Sector Rotation ETF,NASDAQ ETF,US
+EZSX,EZSX,AlphaDroid Sweet 16 Stocks & Defensive Asset Rotation ETF,NASDAQ ETF,US
 EZU,EZU,iShares MSCI Eurozone ETF,Cboe BZX ETF,US
 F,F,Ford Motor Company Common Stock,NYSE,US
 F-PB,F$B,"Ford Motor Company 6.20% Notes due June 1, 2059",NYSE,US
@@ -8611,6 +8610,7 @@ GIB,GIB,CGI Inc. Common Stock,NYSE,US
 GIBO,GIBO,GIBO Holdings Limited - Class A Ordinary Shares,NASDAQ,US
 GIBOW,GIBOW,GIBO Holdings Limited - Warrants,NASDAQ,US
 GIC,GIC,Global Industrial Company Common Stock,NYSE,US
+GICP,GICP,Guggenheim Core Plus Bond ETF,NYSE Arca ETF,US
 GIEQ,GIEQ,Goldman Sachs Data Enhanced International Equity ETF,NASDAQ ETF,US
 GIFT,GIFT,"Giftify, Inc. - Common Stock",NASDAQ,US
 GIGB,GIGB,Goldman Sachs Access Investment Grade Corporate Bond ETF,NYSE Arca ETF,US
@@ -10043,7 +10043,6 @@ JANW,JANW,AllianzIM U.S. Large Cap Buffer20 Jan ETF,Cboe BZX ETF,US
 JANX,JANX,"Janux Therapeutics, Inc. - Common Stock",NASDAQ,US
 JANZ,JANZ,TrueShares Structured Outcome (January) ETF,Cboe BZX ETF,US
 JAPN,JAPN,Horizon Kinetics Japan Owner Operator ETF,NASDAQ ETF,US
-JATT,JATT,JATT II Acquisition Corp - Ordinary Shares,NASDAQ,US
 JAVA,JAVA,JPMorgan Active Value ETF,NYSE Arca ETF,US
 JAZZ,JAZZ,Jazz Pharmaceuticals plc - Ordinary Shares,NASDAQ,US
 JBBB,JBBB,Janus Henderson B-BBB CLO ETF,Cboe BZX ETF,US
@@ -10507,7 +10506,6 @@ KYNB,KYNB,"Kyntra Bio, Inc. - Common Stock",NASDAQ,US
 KYTX,KYTX,"Kyverna Therapeutics, Inc. - Common Stock",NASDAQ,US
 KZIA,KZIA,Kazia Therapeutics Limited - American Depositary Shares,NASDAQ,US
 L,L,Loews Corporation Common Stock,NYSE,US
-LAB,LAB,Standard BioTools Inc. - Common Stock,NASDAQ,US
 LABD,LABD,Direxion Daily S&P Biotech Bear 3X ETF,NYSE Arca ETF,US
 LABT,LABT,Lakewood-Amedex Biotherapeutics Inc. - Common Stock,NASDAQ,US
 LABU,LABU,Direxion Daily S&P Biotech Bull 3X ETF,NYSE Arca ETF,US
@@ -13660,6 +13658,7 @@ RITM-PC,RITM$C,Rithm Capital Corp. 6.375% Series C Fixed-to-Floating Rate Cumula
 RITM-PD,RITM$D,Rithm Capital Corp. 7.00% Fixed-Rate Reset Series D Cumulative Redeemable Preferred Stock,NYSE,US
 RITM-PE,RITM$E,Rithm Capital Corp. 8.75% Series E Fixed-Rate Cumulative Redeemable Preferred Stock,NYSE,US
 RITM-PF,RITM$F,Rithm Capital Corp. 8.750% Series F Fixed-Rate Reset Cumulative Redeemable Preferred Stock,NYSE,US
+RITR,RITR,Reitar Logtech Holdings Limited - Class A Ordinary Shares,NASDAQ,US
 RIV,RIV,"RiverNorth Opportunities Fund, Inc. Common Stock",NYSE,US
 RIV-PA,RIV$A,"RiverNorth Opportunities Fund, Inc. 6.00% Series A Perpetual Preferred Stock",NYSE,US
 RIVC,RIVC,Corgi RIVN 2x Daily ETF,Cboe BZX ETF,US
@@ -15421,6 +15420,7 @@ TRIN,TRIN,Trinity Capital Inc. Common Stock,NYSE,US
 TRIO,TRIO,MC Trio Equity Buffered ETF,Cboe BZX ETF,US
 TRIP,TRIP,"TripAdvisor, Inc. - Common Stock",NASDAQ,US
 TRLL,TRLL,Direxion Trillions ETF,NYSE Arca ETF,US
+TRLN,TRLN,"Treeline Biosciences, Inc.  - Common Stock",NASDAQ,US
 TRLV,TRLV,Trulieve Cannabis Corp. Subordinate Voting Shares,NYSE,US
 TRMB,TRMB,Trimble Inc. - Common Stock,NASDAQ,US
 TRMD,TRMD,TORM plc - Class A Common Stock,NASDAQ,US
