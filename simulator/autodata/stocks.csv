@@ -4367,6 +4367,7 @@ AOD,AOD,abrdn Total Dynamic Dividend Fund Common Shares of Beneficial Interest,N
 AOHY,AOHY,Angel Oak High Yield Opportunities ETF,NASDAQ ETF,US
 AOK,AOK,iShares Core 30/70 Conservative Allocation ETF,NYSE Arca ETF,US
 AOM,AOM,iShares Core 40/60 Moderate Allocation ETF,NYSE Arca ETF,US
+AOMC,AOMC,American Ocean Minerals Corporation - Common Stock,NASDAQ,US
 AOMD,AOMD,"Angel Oak Mortgage REIT, Inc. 9.750% Senior Notes due 2030",NYSE,US
 AOMN,AOMN,"Angel Oak Mortgage REIT, Inc. 9.500% Senior Notes due 2029",NYSE,US
 AOMR,AOMR,"Angel Oak Mortgage REIT, Inc. Common Stock",NYSE,US
@@ -5095,6 +5096,8 @@ BGX,BGX,Blackstone Long Short Credit Income Fund Common Shares,NYSE,US
 BGY,BGY,Blackrock Enhanced International Dividend Trust,NYSE,US
 BH,BH,Biglari Holdings Inc. Class B Common Stock,NYSE,US
 BH-A,BH.A,Biglari Holdings Inc. Class A Common Stock,NYSE,US
+BHAI,BHAI,BHAV Acquisition Corp II - Class A Ordinary Shares,NASDAQ,US
+BHAIR,BHAIR,BHAV Acquisition Corp II - Rights,NASDAQ,US
 BHAIU,BHAIU,BHAV Acquisition Corp II - Units,NASDAQ,US
 BHAV,BHAV,BHAV Acquisition Corp - Class A Ordinary Shares,NASDAQ,US
 BHAVR,BHAVR,BHAV Acquisition Corp - Rights,NASDAQ,US
@@ -5659,6 +5662,7 @@ CAFG,CAFG,Pacer US Small Cap Cash Cows Growth Leaders ETF,NASDAQ ETF,US
 CAFX,CAFX,Congress Intermediate Bond ETF,NYSE Arca ETF,US
 CAG,CAG,"ConAgra Brands, Inc. Common Stock",NYSE,US
 CAGE,CAGE,Calamos Autocallable Growth ETF,NYSE Arca ETF,US
+CAGQ,CAGQ,Calamos Nasdaq Autocallable Growth ETF,NASDAQ ETF,US
 CAH,CAH,"Cardinal Health, Inc. Common Stock",NYSE,US
 CAI,CAI,"Caris Life Sciences, Inc. - Common Stock",NASDAQ,US
 CAIE,CAIE,Calamos Autocallable Income ETF,NYSE Arca ETF,US
@@ -5804,6 +5808,7 @@ CCJ,CCJ,Cameco Corporation Common Stock,NYSE,US
 CCK,CCK,"Crown Holdings, Inc.",NYSE,US
 CCL,CCL,Carnival Corporation Ltd. Common Shares,NYSE,US
 CCLD,CCLD,"CareCloud, Inc. - Common Stock",NASDAQ,US
+CCLO,CCLO,Carbon Collective Long Horizon Core Equity ETF,NASDAQ ETF,US
 CCM,CCM,Concord Medical Services Holdings Limited American Depositary Shares (Each represents thirty (30) Class A ordinary shares),NYSE,US
 CCML,CCML,Roundhill MLCC & Electronic Components ETF,NASDAQ ETF,US
 CCNE,CCNE,CNB Financial Corporation - Common Stock,NASDAQ,US
@@ -10114,6 +10119,7 @@ JHI,JHI,John Hancock Investors Trust Common Stock,NYSE,US
 JHID,JHID,John Hancock International High Dividend ETF,NYSE Arca ETF,US
 JHLN,JHLN,John Hancock Global Senior Loan ETF,NYSE Arca ETF,US
 JHMB,JHMB,John Hancock Mortgage-Backed Securities ETF,NYSE Arca ETF,US
+JHMC,JHMC,John Hancock Multi Asset Credit ETF,NYSE Arca ETF,US
 JHMD,JHMD,John Hancock Multifactor Developed International ETF,NYSE Arca ETF,US
 JHML,JHML,John Hancock Multifactor Large Cap ETF,NYSE Arca ETF,US
 JHMM,JHMM,John Hancock Multifactor Mid Cap ETF,NYSE Arca ETF,US
@@ -11562,7 +11568,6 @@ MXF,MXF,"Mexico Fund, Inc. (The) Common Stock",NYSE,US
 MXI,MXI,iShares Global Materials ETF,NYSE Arca ETF,US
 MXL,MXL,"MaxLinear, Inc - Common Stock",NASDAQ,US
 MXLL,MXLL,Leverage Shares 2X Long MXL Daily ETF,Cboe BZX ETF,US
-MYCF,MYCF,State Street My2026 Corporate Bond ETF,NASDAQ ETF,US
 MYCG,MYCG,State Street My2027 Corporate Bond ETF,NASDAQ ETF,US
 MYCH,MYCH,State Street My2028 Corporate Bond ETF,NASDAQ ETF,US
 MYCI,MYCI,State Street My2029 Corporate Bond ETF,NASDAQ ETF,US
@@ -11584,7 +11589,6 @@ MYHE,MYHE,State Street My2031 High Yield Corporate Bond ETF,NASDAQ ETF,US
 MYHF,MYHF,State Street My2032 High Yield Corporate Bond ETF,NASDAQ ETF,US
 MYI,MYI,"Blackrock MuniYield Quality Fund III, Inc Common Stock",NYSE,US
 MYLD,MYLD,Cambria Micro and SmallCap Shareholder Yield ETF,Cboe BZX ETF,US
-MYMF,MYMF,State Street My2026 Municipal Bond ETF,NASDAQ ETF,US
 MYMG,MYMG,State Street My2027 Municipal Bond ETF,NASDAQ ETF,US
 MYMH,MYMH,State Street My2028 Municipal Bond ETF,NASDAQ ETF,US
 MYMI,MYMI,State Street My2029 Municipal Bond ETF,NASDAQ ETF,US
@@ -11612,6 +11616,7 @@ NA,NA,Nano Labs Ltd - Class A Ordinary Shares,NASDAQ,US
 NAAS,NAAS,NaaS Technology Inc. - American Depositary Shares,NASDAQ,US
 NABL,NABL,"N-able, Inc. Common Stock",NYSE,US
 NAC,NAC,Nuveen California Quality Municipal Income Fund,NYSE,US
+NACB,NACB,"National Capital Bancorp, Inc. - Common Stock",NASDAQ,US
 NACP,NACP,Impact Shares NAACP Minority Empowerment ETF,NYSE Arca ETF,US
 NAD,NAD,Nuveen Municipal Income Fund Shares of Beneficial Interest,NYSE,US
 NAGE,NAGE,"Niagen Bioscience, Inc. - Common Stock",NASDAQ,US
@@ -12281,7 +12286,6 @@ OMC,OMC,Omnicom Group Inc. Common Stock,NYSE,US
 OMCL,OMCL,"Omnicell, Inc. - Common Stock",NASDAQ,US
 OMDA,OMDA,"Omada Health, Inc. - Common Stock",NASDAQ,US
 OMER,OMER,Omeros Corporation - Common Stock,NASDAQ,US
-OMEX,OMEX,"Odyssey Marine Exploration, Inc. - Common Stock",NASDAQ,US
 OMF,OMF,"OneMain Holdings, Inc. Common Stock",NYSE,US
 OMFL,OMFL,Invesco Russell 1000 Dynamic Multifactor ETF,Cboe BZX ETF,US
 OMFS,OMFS,Invesco Russell 2000 Dynamic Multifactor ETF,Cboe BZX ETF,US
@@ -13234,6 +13238,7 @@ QBTZ,QBTZ,Defiance Daily Target 2x Short QBTS ETF,NASDAQ ETF,US
 QBUF,QBUF,Innovator Nasdaq-100 10 Buffer ETF Quarterly,NASDAQ ETF,US
 QBUL,QBUL,TrueShares Quarterly Bull Hedge ETF,Cboe BZX ETF,US
 QBY,QBY,GraniteShares YieldBoost QBTS ETF,NASDAQ ETF,US
+QC,QC,Roundhill Quantum Computing ETF,Cboe BZX ETF,US
 QCAP,QCAP,FT Vest Nasdaq-100 Conservative Buffer ETF - April,Cboe BZX ETF,US
 QCJA,QCJA,FT Vest Nasdaq-100 Conservative Buffer ETF - January,Cboe BZX ETF,US
 QCJL,QCJL,FT Vest Nasdaq-100 Conservative Buffer ETF - July,Cboe BZX ETF,US
@@ -13774,7 +13779,6 @@ RPC,RPC,"Ridgepost Capital, Inc. Class A Common Stock",NYSE,US
 RPD,RPD,"Rapid7, Inc. - Common Stock",NASDAQ,US
 RPG,RPG,Invesco S&P 500 Pure Growth ETF,NYSE Arca ETF,US
 RPGL,RPGL,Republic Power Group Limited - Class A Ordinary Shares,NASDAQ,US
-RPID,RPID,"Rapid Micro Biosystems, Inc. - Class A Common Stock",NASDAQ,US
 RPM,RPM,RPM International Inc. Common Stock,NYSE,US
 RPRX,RPRX,Royalty Pharma plc - Class A Ordinary Shares,NASDAQ,US
 RPT,RPT,Rithm Property Trust Inc. Common stock,NYSE,US
@@ -14835,6 +14839,7 @@ STRRP,STRRP,"Star Equity Holdings, Inc. - 10% Series A Cumulative Perpetual Pref
 STRT,STRT,STRATTEC SECURITY CORPORATION - Common Stock,NASDAQ,US
 STRW,STRW,"Strawberry Fields REIT, Inc. Common Stock",NYSE American,US
 STRZ,STRZ,Starz Entertainment Corp. - Common Shares,NASDAQ,US
+STSY,STSY,iShares Systematic Treasury Active ETF,Cboe BZX ETF,US
 STT,STT,State Street Corporation Common Stock,NYSE,US
 STT-PG,STT$G,"State Street Corporation Depositary shares, each representing a 1/4,000th ownership interest in a share of Fixed-to-Floating Rate Non-Cumulative",NYSE,US
 STTK,STTK,"Shattuck Labs, Inc. - Common Stock",NASDAQ,US
@@ -15153,7 +15158,6 @@ TGB,TGB,Trekor Metals Limited Common Shares,NYSE American,US
 TGE,TGE,The Generation Essentials Group Class A Ordinary Shares,NYSE,US
 TGE-W,TGE.W,"The Generation Essentials Group Warrants, each whole warrant exercisable for one Class A Ordinary Share",NYSE American,US
 TGEN,TGEN,Tecogen Inc. Common Stock,NYSE American,US
-TGHL,TGHL,The GrowHub Limited - Class A Ordinary Shares,NASDAQ,US
 TGLB,TGLB,T. Rowe Price Global Equity ETF,NYSE Arca ETF,US
 TGLR,TGLR,Wedbush LAFFER TENGLER New Era Value ETF,NYSE Arca ETF,US
 TGLS,TGLS,Tecnoglass Holdings Inc. Common Stock,NYSE,US
@@ -15270,6 +15274,7 @@ TLTI,TLTI,NEOS Enhanced Income 20+ Year Treasury Bond ETF,Cboe BZX ETF,US
 TLTP,TLTP,Amplify TLT U.S. Treasury 12% Option Income ETF,Cboe BZX ETF,US
 TLTW,TLTW,iShares TLT Premium Income+ ETF,Cboe BZX ETF,US
 TLTX,TLTX,Global X Treasury Bond Enhanced Income ETF,Cboe BZX ETF,US
+TLWR,TLWR,Talawar Tx Inc. - Common stock,NASDAQ,US
 TLX,TLX,Telix Pharmaceuticals Limited - American Depositary Shares,NASDAQ,US
 TLYS,TLYS,"Tilly's, Inc. Common Stock",NYSE,US
 TM,TM,Toyota Motor Corporation Common Stock,NYSE,US
@@ -16427,6 +16432,7 @@ WPC,WPC,W. P. Carey Inc. REIT,NYSE,US
 WPM,WPM,Wheaton Precious Metals Corp Common Shares (Canada),NYSE,US
 WPP,WPP,WPP plc American Depositary Shares,NYSE,US
 WQEY,WQEY,WISeQey Corp - Ordinary Shares,NASDAQ,US
+WQLC,WQLC,Wermers Quantitative U.S. Large Cap ETF,NYSE Arca ETF,US
 WQTM,WQTM,WisdomTree Quantum Computing Fund,Cboe BZX ETF,US
 WR,WR,Corgi U.S. War Machine ETF,Cboe BZX ETF,US
 WRAP,WRAP,"Wrap Technologies, Inc. - Common Stock",NASDAQ,US
