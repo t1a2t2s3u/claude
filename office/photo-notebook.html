@@ -211,13 +211,7 @@
         </label>
 
         <div class="privacy">
-          <div class="field"><span>表札・車のナンバー・郵便物・隣の家・窓に映った室内</span>
-            <div class="seg" id="f-clear">
-              <label><input type="radio" name="clear" value="clear"><span>写っていない</span></label>
-              <label><input type="radio" name="clear" value="crop"><span>写っているかも（切り取りが必要）</span></label>
-            </div>
-          </div>
-          <p class="note">「写っているかも」でも入れてかまいません。<b>その写真はブログに使わず</b>、確認がとれるまで写真庫で待たせます。</p>
+          <p class="note" style="margin:0">表札・車のナンバー・郵便物・隣の家・窓に映った室内などの<b>写り込みはジャービスが確認します</b>。確認が終わるまで「確認待ち」になり、ブログなどには使いません。</p>
         </div>
 
         <button type="submit" class="btn" id="save">写真庫に入れる</button>
@@ -228,7 +222,7 @@
 
   <!-- 写真庫 -->
   <h2 class="sec" id="library">写真庫</h2>
-  <p class="sec-why">緑の「ブログに使える」が付いた写真だけを、ブログ・Googleの投稿・インスタで使います。写真をタップすると、項目を直したり削除したりできます。</p>
+  <p class="sec-why">写り込みはジャービスが確認します。緑の「ブログに使える」（確認済み）が付いた写真だけを、ブログ・Googleの投稿・インスタで使います。「確認待ち」の写真は使いません。写真をタップすると、項目を直したり削除したりできます。</p>
   <div class="filters">
     <select id="q-stage" aria-label="工程で絞る"><option value="">工程: すべて</option></select>
     <select id="q-part" aria-label="部位で絞る"><option value="">部位: すべて</option></select>
@@ -246,9 +240,13 @@
         <label class="field"><span>部位</span><select id="d-part"></select></label>
       </div>
       <label class="field"><span>ひとこと</span><textarea id="d-note"></textarea></label>
-      <label class="field"><span>表札・ナンバー・隣家など</span>
-        <select id="d-clear"><option value="clear">写っていない</option><option value="crop">写っているかも（切り取りが必要）</option></select>
-      </label>
+      <div class="field"><span>写り込み確認（ジャービス用）</span>
+        <p class="note" id="d-clear-status" style="margin:.2rem 0 .5rem"></p>
+        <span style="display:flex;gap:.5rem;flex-wrap:wrap">
+          <button type="button" class="btn ghost" id="d-clear-ok">確認済み：写り込みなし</button>
+          <button type="button" class="btn ghost" id="d-clear-crop">切り取りが必要</button>
+        </span>
+      </div>
       <p class="note" id="d-used"></p>
       <p class="note" id="d-note-msg" hidden></p>
       <div class="dlg-actions">
@@ -277,7 +275,7 @@
     <ul>
       <li>明るいうちに撮る（曇りでよい。夕方以降は避ける）</li>
       <li><strong>寄りと引きの2枚。</strong>寄りだけだと何の部位か伝わらない</li>
-      <li>表札・車のナンバー・近隣の家が写っていないか確認する</li>
+      <li>表札・車のナンバー・近隣の家の写り込みはジャービスが確認する（入れる側の確認は不要）</li>
       <li>前後の比較は<strong>同じ位置・同じ角度</strong>で</li>
     </ul>
   </div>
@@ -286,7 +284,7 @@
   <footer class="end">
     <h2>この写真庫のしくみ</h2>
     <p>写真は撮影データ（位置情報など）を消し、横1600pxに縮めてから保存しています。元の写真はスマホに残ります。</p>
-    <p>「写っているかも」の写真は、ブログの担当が使いません。切り取りが必要な写真は、担当が切り取ってから使います（隣の家が写っている場合など）。</p>
+    <p>写り込みはジャービスが確認します。「確認待ち」「切り取りが必要」の写真は、ブログの担当が使いません。切り取りが必要な写真は、担当が切り取ってから使います（隣の家が写っている場合など）。</p>
     <p>写真庫はこのページの持ち主（あなた）と、AI社員だけが見られます。一般には公開されません。</p>
     <p>撮影リスト最終更新 2026年11月26日</p>
   </footer>
@@ -451,11 +449,11 @@
   $("meta").addEventListener("submit", function (e) {
     e.preventDefault();
     if (!assets || !db || !picked.length) return;
-    var stage = radioVal("stage"), part = radioVal("part"), clear = radioVal("clear");
-    if (!stage || !part || !clear) { note("save-note", "工程・部位・写り込みの3つを選んでください。", true); return; }
+    var stage = radioVal("stage"), part = radioVal("part");
+    if (!stage || !part) { note("save-note", "工程と部位を選んでください。", true); return; }
     var meta = {
       stage: stage, part: part,
-      note: $("f-note").value.trim().slice(0, 500), shot: $("f-shot").value, clear: clear
+      note: $("f-note").value.trim().slice(0, 500), shot: $("f-shot").value, clear: "pending"
     };
     var btn = $("save"); btn.disabled = true;
     var files = picked.slice(), okN = 0, ngN = 0;
@@ -513,7 +511,8 @@
       if (p.note) cap.appendChild(el("span", "s", p.note));
       if (p.used_in && p.used_in.length) cap.appendChild(el("span", "badge b-used", "使用済み " + p.used_in.length));
       else if (usable(p)) cap.appendChild(el("span", "badge b-ok", "ブログに使える"));
-      else cap.appendChild(el("span", "badge b-hold", "切り取りが必要"));
+      else if (p.clear === "crop") cap.appendChild(el("span", "badge b-hold", "切り取りが必要"));
+      else cap.appendChild(el("span", "badge b-hold", "確認待ち"));
       b.appendChild(cap);
       b.addEventListener("click", function () { openDlg(p.id); });
       g.appendChild(b);
@@ -530,12 +529,12 @@
     cur = p;
     $("d-img").src = "/_blob/" + p.asset;
     $("d-stage").value = p.stage || "その他"; $("d-part").value = p.part || "その他";
-    $("d-note").value = p.note || ""; $("d-clear").value = p.clear || "crop";
+    $("d-note").value = p.note || ""; paintClearStatus(p);
     var used = (p.used_in || []).map(function (u) { return typeof u === "string" ? u : (u && u.where) || ""; }).filter(Boolean);
     $("d-used").textContent = (p.shot && NAME_OF[p.shot] ? "撮影リスト: " + NAME_OF[p.shot] + "。" : "") + (used.length ? "使っている場所: " + used.join("、") : "まだどこにも使っていません。");
     note("d-note-msg", "");
     var canEdit = !!db;
-    ["d-stage", "d-part", "d-note", "d-clear", "d-save"].forEach(function (k) { $(k).disabled = !canEdit; });
+    ["d-stage", "d-part", "d-note", "d-clear-ok", "d-clear-crop", "d-save"].forEach(function (k) { $(k).disabled = !canEdit; });
     $("d-del").hidden = !assets;
     if ($("dlg").showModal) $("dlg").showModal(); else $("dlg").setAttribute("open", "");
   }
@@ -545,10 +544,24 @@
     if (!cur || !db) return;
     var upd = {
       stage: $("d-stage").value, part: $("d-part").value,
-      note: $("d-note").value.trim().slice(0, 500), clear: $("d-clear").value, edited_at: new Date().toISOString()
+      note: $("d-note").value.trim().slice(0, 500), edited_at: new Date().toISOString()
     };
     db.doc("photos/" + cur.id).update(upd).then(closeDlg, function () { note("d-note-msg", "保存できませんでした。もう一度押してください。", true); });
   });
+  function paintClearStatus(p) {
+    $("d-clear-status").textContent = p.clear === "clear" ? "状態: 確認済み（写り込みなし・ブログに使える）"
+      : p.clear === "crop" ? "状態: 切り取りが必要（このままでは使わない）"
+      : "状態: 確認待ち（ジャービスの確認が終わるまで使わない）";
+  }
+  function setClear(v) {
+    if (!cur || !db) return;
+    db.doc("photos/" + cur.id).update({ clear: v, clear_checked_at: new Date().toISOString(), edited_at: new Date().toISOString() }).then(function () {
+      cur.clear = v; paintClearStatus(cur); renderGrid();
+      note("d-note-msg", v === "clear" ? "確認済みにしました。" : "「切り取りが必要」にしました。");
+    }, function () { note("d-note-msg", "保存できませんでした。もう一度押してください。", true); });
+  }
+  $("d-clear-ok").addEventListener("click", function () { setClear("clear"); });
+  $("d-clear-crop").addEventListener("click", function () { setClear("crop"); });
   $("d-del").addEventListener("click", function () {
     if (!cur || !db || !assets) return;
     if ((cur.used_in || []).length && !confirm("この写真はもう記事などに使われています。写真庫から消しても、記事の写真は消えません。削除しますか？")) return;
