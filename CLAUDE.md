@@ -140,6 +140,10 @@ placeholders for these — fabricating experiences or earnings is forbidden).
 A live status dashboard ("AI社員オフィス") is published as a Claude
 artifact: https://claude.ai/code/artifact/c7d8805a-a816-41b8-b2f8-f8c401d90f6c
 
+Source: `office/office-v2.html` (live since 2026-12-12; republish with
+capabilities `db`). `office-map.html` is the previous design — publishing it
+would revert the board.
+
 Each employee's skill includes a reporting step that updates the board's
 database (via the `ArtifactData` tool) at the end of a run. Creating a
 document needs nothing extra; changing or deleting an existing one needs the
