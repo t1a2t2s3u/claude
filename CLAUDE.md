@@ -229,8 +229,11 @@ https://claude.ai/artifact/AX7QcYyqznpZ1vxoJRnqBz
 
 Source: `office/photo-notebook.html`. Index is the db `photos` collection;
 files are artifact assets (fetch with an Artifact `read` and `path` = asset
-id). Only photos with `perm` own/ok and `clear` = clear may be published;
-staff record each use in `used_in`. Rules in `seo/photo-requests.md`.
+id). Only photos with `clear` = clear (jarvis checks each new photo for
+nameplates, plates, neighbours; new uploads start as `pending`) may be
+published; the date / area / `perm` fields were dropped on 2026-12-12 and are
+ignored where old documents still carry them. Staff record each use in
+`used_in`. Rules in `seo/photo-requests.md`.
 
 ## Conventions
 
