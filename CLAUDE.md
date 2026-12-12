@@ -169,8 +169,10 @@ re-created.
 
 ## Delivery board
 
-A copy-ready page of the SNS employee's unposted drafts (X and Threads
-versions, each with a copy button):
+A copy-ready page of the SNS employee's unposted X drafts (X only since
+2026-12-12 — Threads @tatsunoko_ai is run by Jarvis/Muse in three daily
+operation packs, so the sns employee no longer writes or boards Threads
+versions; each draft has a copy button):
 https://claude.ai/code/artifact/57204c23-dcaa-4df7-93db-6d67648fb985
 
 The sns skill refreshes it at the end of each run from `sns/queue.md`
