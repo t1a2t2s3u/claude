@@ -124,3 +124,17 @@ git push -u origin claude/ai-employee-claude-code-d99jvr
 - ユーザーが書いたタスクを、指示なく削除・改変しない（整理のための移動と
   メタ情報の追記は除く）。
 - ボードの書式を独自に変更しない。
+
+### note記事ボードの反映（定期稼働時・必須）
+
+note記事ボード（https://claude.ai/code/artifact/787b2d97-717a-4449-bfc4-5563957d94c9）は
+`articles/` の状態を映すもの。稼働のたびに次を確認し、ズレがあれば直してから
+ボードを再公開する（2026-12-13 オーナー指示「公開したら反映されるように」）。
+
+1. `articles/published/` の記事は「公開済み」として、ファイル先頭の公開URL・公開日付きで表示する。
+2. `articles/ready/` は「投稿待ち」、`articles/drafts/` は「下書き」として表示する。
+3. 公開済みなのに ready/ に残っている記事を見つけたら、published/ へ移動し
+   先頭に公開URLと公開日を追記する（articles/README.md のルール）。
+4. ボードのソースは `office/note-board.html`。articles/ の現況に合わせて書き直し、
+   同じURLに republish する。Artifactツールが使えないセッションでは、
+   TASKS.md に「note記事ボード再公開待ち」と1行残す。
