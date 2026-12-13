@@ -58,8 +58,10 @@ customers for honest reviews is fine.
 
 - **editor-in-chief** — strategy, planning, briefs. Mondays.
 - **researcher** — weekly trend reports (`strategy/research/`). Sundays.
-- **writer** — note drafts into `articles/drafts/`. Tue/Thu.
-- **reviewer** — proofreads and promotes to `articles/ready/`. Wed/Fri.
+- **writer** — note drafts into `articles/drafts/`, 3 a week (owner decision
+  2026-12-13). Tue/Thu/Fri.
+- **reviewer** — proofreads and promotes to `articles/ready/`. Wed/Fri/Mon
+  (Mon clears Friday's draft, keeping the 3-a-week flow).
 - **sns** — X and Threads drafts into `sns/queue.md`, two a day (a morning
   main post and an optional spare). Daily.
 - **analyst** — owner-supplied metrics into `analytics/`. Saturdays.
