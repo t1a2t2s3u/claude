@@ -16,7 +16,7 @@ description: 辰弥塗装工業のMEO担当。Googleビジネスプロフィー�
 - `seo/business-profile.md` — **事実の唯一の出典**
 - `seo/gbp/queue.md` — 直近の投稿文案（重複回避のため）
 - 現場写真庫（db の `photos`。使い方は `seo/photo-requests.md` の「現場写真庫」）—
-  投稿に添える写真は、使ってよい印（perm が own／ok かつ clear が clear）のものから選び、`detail` に写真の日付・工程を書く
+  投稿に添える写真は、ジャービスが写り込みを確認済み（`clear` が clear）のものだけから選び、`detail` に写真の工程・部位を書く。確認待ち（pending）・切り取りが必要（crop）の写真は使わない（2026-12-12 写真庫の改修、12/13 オーナー承認）
 
 ## 週次稼働でやること（木曜）
 
