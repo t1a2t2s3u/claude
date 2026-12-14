@@ -44,8 +44,9 @@
 
 ## 企画（週3本・すべて無料）
 
-- [企画] 右腕、2人目。日本で使えるようになった Claude Duet を雇ってみた — Muse と並べてどうだったか
-  （無料 / ブリーフ: strategy/briefs/2026-12-14-duet-hands-on.md）
+- [執筆済み] 右腕、2人目。日本で使えるようになった Claude Duet を雇ってみた — Muse と並べてどうだったか
+  （無料 / ブリーフ: strategy/briefs/2026-12-14-duet-hands-on.md /
+  下書き: articles/drafts/2026-12-14-duet-hands-on.md）
 - [企画] 公開したnoteを、うちのAI監査役がもう一度疑った — 公開後に2文直した話
   （無料 / ブリーフ: strategy/briefs/2026-12-14-post-publish-audit.md）
 - [企画] 書きためた31本を、全部捨てた — 3ヶ月半の在庫が教えてくれたこと

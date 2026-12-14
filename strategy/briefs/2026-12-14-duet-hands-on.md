@@ -1,5 +1,5 @@
 # ブリーフ: 右腕、2人目。日本で使えるようになった Claude Duet を雇ってみた — Muse と並べてどうだったか
-- 状態: 未着手
+- 状態: 執筆済み
 - 種別: 無料（集客・連載「AI社員日誌」の1回。Duet 検索層＋連載読者）
 - 想定読者: Duet の日本提供のニュースを見て「Muse や Dots と何が
   違うのか」「自分の使い方に合うのはどれか」を知りたい人。
@@ -41,3 +41,24 @@
   - https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/
   - https://www.xda-developers.com/you-no-longer-have-to-wait-for-claude-duet-as-anthropic-expands-access/
   - https://www.androidauthority.com/claude-duet-waitlist-3745442/
+
+---
+## ライターより（2026-12-15）
+
+- 下書き: articles/drafts/2026-12-14-duet-hands-on.md。語り口は #1・#2 に
+  合わせてタツノコ・くだけた常体・短文改行（ライター指示書の
+  「です・ます調」規定と食い違うため、指示書の改訂はオーナー承認事項
+  として申し送り。本稿はブリーフの明示指示を優先）。
+- 提供状況は公式ページ（12/10付更新）を確認日2026-12-15で再確認:
+  研究プレビュー終了・ウェイトリスト廃止・Pro/Max/Ultra/Team・
+  EEA/英国/スイス対象外・"uses the same usage limits as the rest of
+  Claude"。**日本が対象かはページに明記がなく**、「150か国以上」は
+  公式関連記事の紹介文——どちらも本文にその粒度で明記。参考の報道3本
+  （siliconangle等）は公式で足りたため未使用（執筆環境からの到達も未確認）。
+- 体験部分はプレースホルダ4箇所（有効化・初期設定と最初の仕事・
+  Muse比較・結論）。冒頭メモに「実際に触るまで公開不可・触れなければ
+  持ち越しで残り2本を先に」を明記（ブリーフの規定どおり）。
+- 構成4の観察: 運行管理台帳で12/10〜14の定期稼働に欠勤なしを確認し、
+  「Duet本格稼働後に見張る」の形で記載（導入済みとは書いていない）。
+- 連載番号は公開順確定のため「#◯」のまま（カレンダーの決まり）。
+  #1・#2への誘導は公開済みの実URLを使用。
