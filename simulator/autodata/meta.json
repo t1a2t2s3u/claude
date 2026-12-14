@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-12T12:19:32+00:00",
+  "generated_at": "2026-12-14T09:54:11+00:00",
   "jp_count": 3696,
-  "us_count": 13292,
-  "fundamentals_count": 10793,
-  "fetched_now": 6908,
-  "fundamentals_errors": 1,
-  "scope": "us"
+  "us_count": 13278,
+  "fundamentals_count": 10795,
+  "fetched_now": 1553,
+  "fundamentals_errors": 2,
+  "scope": "prime"
 }

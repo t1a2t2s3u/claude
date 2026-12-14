@@ -4723,6 +4723,7 @@ AVOS,AVOS,Avos Global Equities ETF,NASDAQ ETF,US
 AVPT,AVPT,"AvePoint, Inc. - Class A Common Stock",NASDAQ,US
 AVR,AVR,Anteris Technologies Global Corp. - Common Stock,NASDAQ,US
 AVRE,AVRE,Avantis Real Estate ETF,NYSE Arca ETF,US
+AVRX,AVRX,"Avere Therapeutics, Inc. - Common Stock",NASDAQ,US
 AVRY,AVRY,Avory Foundational ETF,Cboe BZX ETF,US
 AVS,AVS,Direxion Daily AVGO Bear 1X ETF,NASDAQ ETF,US
 AVSC,AVSC,Avantis U.S Small Cap Equity ETF,NYSE Arca ETF,US
@@ -4913,7 +4914,6 @@ BBVA,BBVA,Banco Bilbao Vizcaya Argentaria S.A. Common Stock,NYSE,US
 BBW,BBW,"Build-A-Bear Workshop, Inc. Common Stock",NYSE,US
 BBWI,BBWI,"Bath & Body Works, Inc.",NYSE,US
 BBY,BBY,"Best Buy Co., Inc. Common Stock",NYSE,US
-BBYY,BBYY,GraniteShares YieldBOOST BABA ETF,NASDAQ ETF,US
 BC,BC,Brunswick Corporation Common Stock,NYSE,US
 BC-PC,BC$C,Brunswick Corporation 6.375% Notes due 2049,NYSE,US
 BCAL,BCAL,California BanCorp - Common Stock,NASDAQ,US
@@ -6580,7 +6580,6 @@ CWS,CWS,AdvisorShares Focused Equity ETF,NYSE Arca ETF,US
 CWST,CWST,"Casella Waste Systems, Inc. - Class A Common Stock",NASDAQ,US
 CWT,CWT,Watermark Utilities Common Stock,NYSE,US
 CWVX,CWVX,Tradr 2X Long CRWV Daily ETF,Cboe BZX ETF,US
-CWY,CWY,GraniteShares YieldBOOST CRWV ETF,NASDAQ ETF,US
 CX,CX,"Cemex, S.A.B. de C.V. Sponsored ADR",NYSE,US
 CXAI,CXAI,CXApp Inc. - Class A Common Stock,NASDAQ,US
 CXAIW,CXAIW,CXApp Inc. - Warrant,NASDAQ,US
@@ -7788,7 +7787,6 @@ FBY,FBY,YieldMax META Option Income Strategy ETF,NYSE Arca ETF,US
 FBYD,FBYD,"Falcon's Beyond Global, Inc. - Class A Common Stock",NASDAQ,US
 FBYDP,FBYDP,"Falcon's Beyond Global, Inc. - 11% Series B Cumulative Convertible Preferred Stock",NASDAQ,US
 FBYDW,FBYDW,"Falcon's Beyond Global, Inc. - Warrants",NASDAQ,US
-FBYY,FBYY,GraniteShares YieldBOOST META ETF,NASDAQ ETF,US
 FC,FC,Franklin Covey Company Common Stock,NYSE,US
 FCA,FCA,First Trust China AlphaDEX Fund,NASDAQ ETF,US
 FCAL,FCAL,First Trust California Municipal High income ETF,NASDAQ ETF,US
@@ -8003,7 +8001,6 @@ FINT,FINT,Frontier Asset Total International Equity ETF,NYSE Arca ETF,US
 FINV,FINV,FinVolution Group American Depositary Shares,NYSE,US
 FINW,FINW,FinWise Bancorp - Common Stock,NASDAQ,US
 FINX,FINX,Global X FinTech ETF,NASDAQ ETF,US
-FINY,FINY,GraniteShares YieldBOOST Financials ETF,NASDAQ ETF,US
 FIP,FIP,FTAI Infrastructure Inc. - Common Stock,NASDAQ,US
 FIRY,FIRY,Firy Inc. Class A Common Stock,NYSE,US
 FIS,FIS,"Fidelity National Information Services, Inc. Common Stock",NYSE,US
@@ -8028,7 +8025,6 @@ FIXD,FIXD,First Trust Smith Opportunistic Fixed Income ETF,NASDAQ ETF,US
 FIXP,FIXP,FolioBeyond Enhanced Fixed Income Premium ETF,NYSE Arca ETF,US
 FIXT,FIXT,TCW Core Plus Bond ETF,NYSE ETF,US
 FIXX,FIXX,Leverage Shares 2X Long FIX Daily ETF,Cboe BZX ETF,US
-FIYY,FIYY,GraniteShares YieldBOOST 20Y Treasuries ETF,NASDAQ ETF,US
 FIZY,FIZY,Fitz-Gerald Must Have Portfolio and Options Overlay ETF,NYSE Arca ETF,US
 FIZZ,FIZZ,National Beverage Corp. - Common Stock,NASDAQ,US
 FJAN,FJAN,FT Vest U.S. Equity Buffer ETF - January,Cboe BZX ETF,US
@@ -8149,6 +8145,7 @@ FMIG,FMIG,FMI Global Equity ETF,NYSE Arca ETF,US
 FMKT,FMKT,The Free Markets ETF,NYSE Arca ETF,US
 FMN,FMN,Federated Hermes Premier Municipal Income Fund,NYSE,US
 FMNB,FMNB,Farmers National Banc Corp. - Common Stock,NASDAQ,US
+FMND,FMND,Formind Group Inc. - Class A Ordinary Shares,NASDAQ,US
 FMNY,FMNY,First Trust New York Municipal High Income ETF,NYSE Arca ETF,US
 FMQQ,FMQQ,FMQQ The Next Frontier Internet ETF,NYSE Arca ETF,US
 FMS,FMS,Fresenius Medical Care AG American Depositary Shares (Each representing 1/2 of an Ordinary Share),NYSE,US
@@ -9201,7 +9198,6 @@ HMN,HMN,Horace Mann Educators Corporation Common Stock,NYSE,US
 HMOP,HMOP,Hartford Municipal Opportunities ETF,NYSE Arca ETF,US
 HMR,HMR,Heidmar Maritime Holdings Corp. - Common Stock,NASDAQ,US
 HMY,HMY,Harmony Gold Mining Company Limited,NYSE,US
-HMYY,HMYY,GraniteShares YieldBoost HIMS ETF,NASDAQ ETF,US
 HNDL,HNDL,Strategy Shares Nasdaq 7HANDL Index ETF,NASDAQ ETF,US
 HNGE,HNGE,"Hinge Health, Inc. Class A Common Stock",NYSE,US
 HNI,HNI,HNI Corporation Common Stock,NYSE,US
@@ -9253,7 +9249,6 @@ HPQ,HPQ,HP Inc. Common Stock,NYSE,US
 HPS,HPS,John Hancock Preferred Income Fund III Preferred Income Fund III,NYSE,US
 HQ,HQ,Horizon Quantum Holdings Ltd. - Class A Ordinary Shares,NASDAQ,US
 HQDG,HQDG,Raub Brock Dividend Growth ETF,NASDAQ ETF,US
-HQGO,HQGO,Hartford US Quality Growth ETF,NASDAQ ETF,US
 HQH,HQH,abrdn Healthcare Investors Shares of Beneficial Interest,NYSE,US
 HQI,HQI,"HireQuest, Inc. - Common Stock",NASDAQ,US
 HQL,HQL,abrdn Life Sciences Investors Shares of Beneficial Interest,NYSE,US
@@ -11517,7 +11512,6 @@ MTUS,MTUS,Metallus Inc. Common Shares,NYSE,US
 MTVA,MTVA,MetaVia Inc.  - Common Stock,NASDAQ,US
 MTW,MTW,"Manitowoc Company, Inc. (The) Common Stock",NYSE,US
 MTX,MTX,Minerals Technologies Inc. Common Stock,NYSE,US
-MTYY,MTYY,GraniteShares YieldBOOST MSTR ETF,NASDAQ ETF,US
 MTZ,MTZ,"MasTec, Inc. Common Stock",NYSE,US
 MU,MU,"Micron Technology, Inc. - Common Stock",NASDAQ,US
 MUA,MUA,"Blackrock MuniAssets Fund, Inc Common Stock",NYSE,US
@@ -12135,7 +12129,6 @@ NXPL,NXPL,NextPlat Corp - Common Stock,NASDAQ,US
 NXRT,NXRT,"NexPoint Residential Trust, Inc. Common Stock",NYSE,US
 NXST,NXST,"Nexstar Media Group, Inc. - Common Stock",NASDAQ,US
 NXT,NXT,Nextpower Inc. - Common Stock,NASDAQ,US
-NXTC,NXTC,"NextCure, Inc. - Common Stock",NASDAQ,US
 NXTE,NXTE,AXS Green Alpha ETF,NYSE Arca ETF,US
 NXTG,NXTG,First Trust Indxx NextG ETF,NASDAQ ETF,US
 NXTS,NXTS,Nexentis Technologies Inc. - Common Stock,NASDAQ,US
@@ -13914,7 +13907,6 @@ RYAAY,RYAAY,"Ryanair Holdings plc - American Depositary Shares, each representin
 RYAM,RYAM,Rayonier Advanced Materials Inc. Common Stock,NYSE,US
 RYAN,RYAN,"Ryan Specialty Holdings, Inc. Class A Common Stock",NYSE,US
 RYDE,RYDE,Ryde Group Ltd. Class A Ordinary Shares,NYSE American,US
-RYET,RYET,Ruanyun Edai Technology Inc. - Class A Ordinary Shares,NASDAQ,US
 RYLD,RYLD,Global X Russell 2000 Covered Call ETF,NYSE Arca ETF,US
 RYLG,RYLG,Global X Russell 2000 Covered Call & Growth ETF,NYSE Arca ETF,US
 RYM,RYM,"RYTHM, Inc. - Common Stock",NASDAQ,US
@@ -15111,7 +15103,6 @@ TECK,TECK,Teck Resources Ltd Ordinary Shares,NYSE,US
 TECL,TECL,Direxion Daily Technology Bull 3X ETF,NYSE Arca ETF,US
 TECS,TECS,Direxion Technology Bear 3X ETF,NYSE Arca ETF,US
 TECX,TECX,"Tectonic Therapeutic, Inc. - Common Stock",NASDAQ,US
-TECY,TECY,GraniteShares YieldBOOST Technology ETF,NASDAQ ETF,US
 TEI,TEI,"Templeton Emerging Markets Income Fund, Inc. Common Stock",NYSE,US
 TEK,TEK,iShares Technology Opportunities Active ETF,NYSE Arca ETF,US
 TEKX,TEKX,State Street Galaxy Transformative Tech Accelerators ETF,NASDAQ ETF,US
@@ -15321,7 +15312,6 @@ TMQ,TMQ,Trilogy Metals Inc. Common Stock,NYSE American,US
 TMS,TMS,Teamshares Inc. - Common Stock,NASDAQ,US
 TMSF,TMSF,T. Rowe Price Multi-Sector Income ETF,NASDAQ ETF,US
 TMSL,TMSL,T. Rowe Price Small-Mid Cap ETF,NYSE Arca ETF,US
-TMSWW,TMSWW,Teamshares Inc. - Warrants,NASDAQ,US
 TMTS,TMTS,Spartacus Acquisition Corp. II - Class A Ordinary Shares,NASDAQ,US
 TMTSU,TMTSU,Spartacus Acquisition Corp. II - Unit,NASDAQ,US
 TMTSW,TMTSW,Spartacus Acquisition Corp. II - Warrants,NASDAQ,US
@@ -15331,7 +15321,6 @@ TMUSL,TMUSL,"T-Mobile US, Inc. - 6.250% Senior Notes due 2069",NASDAQ,US
 TMUSZ,TMUSZ,"T-Mobile US, Inc. - 5.500% Senior Notes due March 2070",NASDAQ,US
 TMV,TMV,Direxion Daily 20-Year Treasury Bear 3X,NYSE Arca ETF,US
 TMVE,TMVE,Thrivent Mid Cap Value ETF,NYSE Arca ETF,US
-TMYY,TMYY,GraniteShares YieldBOOST TSM ETF,NASDAQ ETF,US
 TNA,TNA,Direxion Small Cap Bull 3X ETF,NYSE Arca ETF,US
 TNC,TNC,Tennant Company Common Stock,NYSE,US
 TNDM,TNDM,"Tandem Diabetes Care, Inc. - Common Stock",NASDAQ,US
@@ -16590,7 +16579,6 @@ XENE,XENE,Xenon Pharmaceuticals Inc. - Common Shares,NASDAQ,US
 XERS,XERS,"Xeris Biopharma Holdings, Inc. - Common Stock",NASDAQ,US
 XES,XES,State Street SPDR S&P Oil & Gas Equipment & Services ETF,NYSE Arca ETF,US
 XEUR,XEUR,Corgi Europe Equities 2x Daily ETF,Cboe BZX ETF,US
-XEY,XEY,GraniteShares YieldBOOST Ether ETF,NASDAQ ETF,US
 XFEB,XFEB,FT Vest U.S. Equity Enhance & Moderate Buffer ETF - February,Cboe BZX ETF,US
 XFIV,XFIV,BondBloxx Bloomberg Five Year Target Duration US Treasury ETF,NYSE Arca ETF,US
 XFLH,XFLH,XFLH Capital Corporation Ordinary Shares,NYSE,US
@@ -16819,9 +16807,7 @@ YARW,YARW,"Yarrow Bioscience, Inc. - Common Stock",NASDAQ,US
 YASX,YASX,Yorkville America Space Index ETF,NYSE Arca ETF,US
 YB,YB,Yuanbao Inc. - American Depositary Shares,NASDAQ,US
 YBIT,YBIT,YieldMax Bitcoin Option Income Strategy ETF,NYSE Arca ETF,US
-YBST,YBST,GraniteShares YieldBoost Single Stock Universe ETF,NASDAQ ETF,US
 YBTC,YBTC,Roundhill Bitcoin Covered Call Strategy ETF,Cboe BZX ETF,US
-YBTY,YBTY,GraniteShares YieldBoost TopYielders ETF,NASDAQ ETF,US
 YCBD,YCBD,"cbdMD, Inc. Common Stock",NYSE American,US
 YCL,YCL,ProShares Ultra Yen,NYSE Arca ETF,US
 YCLO,YCLO,Franklin BSP CLO ETF,NYSE Arca ETF,US
