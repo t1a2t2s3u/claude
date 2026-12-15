@@ -3742,6 +3742,7 @@ AAPW,AAPW,Roundhill AAPL WeeklyPay ETF,Cboe BZX ETF,US
 AAPX,AAPX,T-Rex 2X Long Apple Daily Target ETF,Cboe BZX ETF,US
 AAPY,AAPY,Kurv Yield Premium Strategy Apple (AAPL) ETF,Cboe BZX ETF,US
 AARD,AARD,"Aardvark Therapeutics, Inc. - Common Stock",NASDAQ,US
+AASE,AASE,Agassi Sports Entertainment Corp. - Common stock,NASDAQ,US
 AAT,AAT,"American Assets Trust, Inc. Common Stock",NYSE,US
 AAUA,AAUA,Alpha Architect US Equity 3 ETF,Cboe BZX ETF,US
 AAUB,AAUB,Alpha Architect US Equity 4 ETF,NASDAQ ETF,US
@@ -4484,7 +4485,6 @@ ARGX,ARGX,argenx SE - American Depositary Shares,NASDAQ,US
 ARHS,ARHS,"Arhaus, Inc. - Class A Common Stock",NASDAQ,US
 ARIA,ARIA,ARIA Opportunities ETF,NYSE Arca ETF,US
 ARIS,ARIS,Aris Mining Corporation Common Shares,NYSE,US
-ARKB,ARKB,ARK 21Shares Bitcoin ETF ,Cboe BZX ETF,US
 ARKD,ARKD,ARK DIET Q1 Buffer ETF,Cboe BZX ETF,US
 ARKE,ARKE,ARK DIET Q3 Buffer ETF,Cboe BZX ETF,US
 ARKF,ARKF,ARK Blockchain & Fintech Innovation ETF,Cboe BZX ETF,US
@@ -5133,6 +5133,7 @@ BIDG,BIDG,Leverage Shares 2X Long BIDU Daily ETF,NASDAQ ETF,US
 BIDU,BIDU,"Baidu, Inc. - American Depositary Shares, each representing 8 ordinary share",NASDAQ,US
 BIDWR,BIDWR,Tribeca Strategic Acquisition Corp. - Rights,NASDAQ,US
 BIDWU,BIDWU,Tribeca Strategic Acquisition Corp. - Unit,NASDAQ,US
+BIEQ,BIEQ,BNY Mellon Active International Equity ETF,Cboe BZX ETF,US
 BIGY,BIGY,YieldMax Target 12 Big 50 Option Income ETF,NYSE Arca ETF,US
 BIIB,BIIB,Biogen Inc. - Common Stock,NASDAQ,US
 BIII,BIII,Black Spade Acquisition III Co Class A Ordinary Shares,NYSE,US
@@ -5486,6 +5487,7 @@ BSL,BSL,Blackstone Senior Floating Rate 2027 Term Fund Common Shares of Benefici
 BSM,BSM,"Black Stone Minerals, L.P. Common units representing limited partner interests",NYSE,US
 BSMA,BSMA,Invesco BulletShares 2036 Municipal Bond ETF,NASDAQ ETF,US
 BSMC,BSMC,Brandes U.S. Small-Mid Cap Value ETF,Cboe BZX ETF,US
+BSML,BSML,BNY Mellon Small Cap ETF,NASDAQ ETF,US
 BSMQ,BSMQ,Invesco BulletShares 2026 Municipal Bond ETF,NASDAQ ETF,US
 BSMR,BSMR,Invesco BulletShares 2027 Municipal Bond ETF,NASDAQ ETF,US
 BSMS,BSMS,Invesco BulletShares 2028 Municipal Bond ETF,NASDAQ ETF,US
@@ -5583,7 +5585,7 @@ BUSE,BUSE,First Busey Corporation - Common Stock,NASDAQ,US
 BUSEP,BUSEP,"First Busey Corporation - Depositary Shares, Each Representing a 1/40th Interest in a Share of 8.25% Fixed-Rate Series B Non-Cumulative Perpetual Preferred Stock, $0.001 par value",NASDAQ,US
 BUSM,BUSM,EA Bridgeway Ultra-Small Company Market ETF,Cboe BZX ETF,US
 BUUU,BUUU,BUUU Group Limited - Class A Ordinary Share,NASDAQ,US
-BUXX,BUXX,Strive Enhanced Income Short Maturity ETF,NYSE ETF,US
+BUXX,BUXX,Strive Enhanced Income Short Maturity ETF,NYSE Arca ETF,US
 BUYB,BUYB,ProShares S&P 500 Buyback Aristocrats ETF,NYSE Arca ETF,US
 BUYO,BUYO,KraneShares Man Buyout Beta Index ETF,NYSE Arca ETF,US
 BUYW,BUYW,Main BuyWrite ETF,Cboe BZX ETF,US
@@ -7007,8 +7009,7 @@ DRIP,DRIP,Direxion Daily S&P Oil & Gas Exp. & Prod. Bear 2X ETF,NYSE Arca ETF,US
 DRIV,DRIV,Global X Autonomous & Electric Vehicles ETF,NASDAQ ETF,US
 DRK,DRK,DarkHorse Technologies Inc. - Common Shares,NASDAQ,US
 DRKY,DRKY,VistaShares Target 15 DRUKMacro Distribution ETF,NYSE Arca ETF,US
-DRLL,DRLL,Strive U.S. Energy ETF,NYSE ETF,US
-DRMA,DRMA,"Dermata Therapeutics, Inc. - Common Stock",NASDAQ,US
+DRLL,DRLL,Strive U.S. Energy ETF,NYSE Arca ETF,US
 DRMP,DRMP,Tuttle Capital Memory Stack Income Blast ETF,Cboe BZX ETF,US
 DRMY,DRMY,XFUNDS Memory Income ETF,NYSE Arca ETF,US
 DRN,DRN,Direxion Daily Real Estate Bull 3X ETF,NYSE Arca ETF,US
@@ -7772,7 +7773,9 @@ FBK,FBK,FB Financial Corporation Common Stock,NYSE,US
 FBL,FBL,GraniteShares 2x Long META Daily ETF,NASDAQ ETF,US
 FBLA,FBLA,"FB Bancorp, Inc. - Common Stock",NASDAQ,US
 FBLG,FBLG,"FibroBiologics, Inc. - Common Stock",NASDAQ,US
+FBLL,FBLL,Football Manager SPAC Inc. - Class A ordinary shares,NASDAQ,US
 FBLLU,FBLLU,Football Manager SPAC Inc. - Units,NASDAQ,US
+FBLLW,FBLLW,Football Manager SPAC Inc. - Warrants,NASDAQ,US
 FBNC,FBNC,First Bancorp - Common Stock,NASDAQ,US
 FBND,FBND,Fidelity Total Bond ETF,NYSE Arca ETF,US
 FBOT,FBOT,Fidelity Disruptive Automation ETF,NASDAQ ETF,US
@@ -8355,7 +8358,7 @@ FTSM,FTSM,First Trust Enhanced Short Maturity ETF,NASDAQ ETF,US
 FTV,FTV,Fortive Corporation Common Stock ,NYSE,US
 FTW,FTW,Presidio Production Company Class A Common Stock,NYSE,US
 FTW-W,FTW.W,"Presidio Production Company Warrants, each whole warrant exercisable for one share of Class A common stock at an exercise price of $11.50 per share",NYSE,US
-FTWO,FTWO,Strive Natural Resources and Security ETF,NYSE ETF,US
+FTWO,FTWO,Strive Natural Resources and Security ETF,NYSE Arca ETF,US
 FTXG,FTXG,First Trust Nasdaq Food & Beverage ETF,NASDAQ ETF,US
 FTXH,FTXH,First Trust Nasdaq Pharmaceuticals ETF,NASDAQ ETF,US
 FTXL,FTXL,First Trust Nasdaq Semiconductor ETF,NASDAQ ETF,US
@@ -8366,7 +8369,6 @@ FUBO,FUBO,FuboTV Inc. Class A Common Stock,NYSE,US
 FUFU,FUFU,BitFuFu Inc. - Class A Ordinary Shares,NASDAQ,US
 FUFUW,FUFUW,BitFuFu Inc. - Warrant,NASDAQ,US
 FUL,FUL,H. B. Fuller Company Common Stock,NYSE,US
-FULC,FULC,"Fulcrum Therapeutics, Inc. - Common Stock",NASDAQ,US
 FULT,FULT,Fulton Financial Corporation - Common Stock,NASDAQ,US
 FULTP,FULTP,"Fulton Financial Corporation - Depositary Shares Each Representing a 1/40th Interest in a Share of Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series A",NASDAQ,US
 FUMB,FUMB,First Trust Ultra Short Duration Municipal ETF,NYSE Arca ETF,US
@@ -8462,6 +8464,7 @@ GARP,GARP,iShares MSCI USA Quality GARP ETF,Cboe BZX ETF,US
 GARY,GARY,Mango Growth ETF,NASDAQ ETF,US
 GASS,GASS,"StealthGas, Inc. - common stock",NASDAQ,US
 GASZ,GASZ,Corgi Natural Gas Power & Turbines ETF,Cboe BZX ETF,US
+GATR,GATR,Gator Capital Long/Short ETF,NYSE Arca ETF,US
 GATX,GATX,GATX Corporation Common Stock,NYSE,US
 GAU,GAU,Galiano Gold Inc.,NYSE American,US
 GAUG,GAUG,FT Vest U.S. Equity Moderate Buffer ETF - August,Cboe BZX ETF,US
@@ -10029,9 +10032,6 @@ JA,JA,Janus Henderson AA-A CLO ETF,NYSE Arca ETF,US
 JAAA,JAAA,Janus Henderson AAA CLO ETF,NYSE Arca ETF,US
 JABS,JABS,Janus Henderson Asset-Backed Securities ETF,NYSE Arca ETF,US
 JACK,JACK,Jack In The Box Inc. - Common Stock,NASDAQ,US
-JACS,JACS,Jackson Acquisition Company II Class A Ordinary Shares,NYSE,US
-JACS-R,JACS.R,"Jackson Acquisition Company II Rights, each right to acquire one-tenth (1/10) of one Class A ordinary share",NYSE,US
-JACS-U,JACS.U,"Jackson Acquisition Company II Units, each consisting of one Class A ordinary share and one right to acquire one-tenth (1/10) of one Class A ordinary share",NYSE,US
 JADB,JADB,Aptus January Deep Buffer ETF,Cboe BZX ETF,US
 JADE,JADE,JPMorgan Active Developing Markets Equity ETF,NYSE Arca ETF,US
 JAGU,JAGU,Jaguar Uranium Corp. Class A Common Shares,NYSE American,US
@@ -10054,6 +10054,7 @@ JANZ,JANZ,TrueShares Structured Outcome (January) ETF,Cboe BZX ETF,US
 JAPN,JAPN,Horizon Kinetics Japan Owner Operator ETF,NASDAQ ETF,US
 JAVA,JAVA,JPMorgan Active Value ETF,NYSE Arca ETF,US
 JAZZ,JAZZ,Jazz Pharmaceuticals plc - Ordinary Shares,NASDAQ,US
+JBAI,JBAI,Bitwise Janus Henderson AI Infrastructure Credit ETF,NYSE Arca ETF,US
 JBBB,JBBB,Janus Henderson B-BBB CLO ETF,Cboe BZX ETF,US
 JBGS,JBGS,JBG SMITH Properties Common Shares ,NYSE,US
 JBHT,JBHT,"J.B. Hunt Transport Services, Inc. - Common Stock",NASDAQ,US
@@ -10327,7 +10328,6 @@ KEP,KEP,Korea Electric Power Corporation Common Stock,NYSE,US
 KEQU,KEQU,Kewaunee Scientific Corporation - Common Stock,NASDAQ,US
 KEX,KEX,Kirby Corporation Common Stock,NYSE,US
 KEY,KEY,KeyCorp Common Stock,NYSE,US
-KEY-PI,KEY$I,"KeyCorp Depositary Shares Each Representing a 1/40th Ownership Interest in a Share of Fixed-to-Floating Rate Perpetual Non-Cumulative Preferred Stock, Series E",NYSE,US
 KEY-PJ,KEY$J,"KeyCorp Depositary Shares each representing a 1/40th ownership interest in a share of Fixed Rate Perpetual Non-Cumulative Preferred Stock, Series F",NYSE,US
 KEY-PK,KEY$K,"KeyCorp Depositary Shares, each representing a 1/40th ownership interest in a share of Fixed Rate Perpetual Non-Cumulative Preferred Stock, Series G",NYSE,US
 KEY-PL,KEY$L,"KeyCorp Depositary Shares each representing a 1/40th ownership interest in a share of Fixed Rate Perpetual Non-Cumulative Preferred Stock, Series H",NYSE,US
@@ -11017,7 +11017,6 @@ MCHI,MCHI,iShares MSCI China ETF,NASDAQ ETF,US
 MCHP,MCHP,Microchip Technology Incorporated - Common Stock,NASDAQ,US
 MCHPP,MCHPP,Microchip Technology Incorporated - Depositary Shares Each Representing a 1/20th Interest in a Share of 7.50% Series A Mandatory Convertible Preferred Stock,NASDAQ,US
 MCHS,MCHS,Matthews China Innovators Active ETF,NASDAQ ETF,US
-MCHU,MCHU,Tradr 2X Long MCHP Daily ETF,Cboe BZX ETF,US
 MCHX,MCHX,"Marchex, Inc. - Class B Common Stock",NASDAQ,US
 MCI,MCI,Barings Corporate Investors Common Stock,NYSE,US
 MCK,MCK,McKesson Corporation Common Stock,NYSE,US
@@ -11371,7 +11370,6 @@ MQY,MQY,"Blackrock MuniYield Quality Fund, Inc. Common Stock",NYSE,US
 MRA,MRA,GraniteShares Autocallable MARA ETF,NASDAQ ETF,US
 MRAL,MRAL,GraniteShares 2x Long MARA Daily ETF,NASDAQ ETF,US
 MRAM,MRAM,"Everspin Technologies, Inc. - Common Stock",NASDAQ,US
-MRAX,MRAX,Tradr 2X Long MRAM Daily ETF,Cboe BZX ETF,US
 MRBK,MRBK,Meridian Corporation - Common Stock,NASDAQ,US
 MRCO,MRCO,Mercator Acquisition Corp. - Class A Ordinary Shares,NASDAQ,US
 MRCOU,MRCOU,Mercator Acquisition Corp. - Units,NASDAQ,US
@@ -12246,7 +12244,6 @@ OGG,OGG,Osisko Gold Group Inc. Common Shares,NYSE,US
 OGGWZ,OGGWZ,Osisko Gold Group Inc. - Warrant,NASDAQ,US
 OGI,OGI,Organigram Global Inc. - Common Shares,NASDAQ,US
 OGIG,OGIG,ALPS O'Shares Global Internet Giants ETF,NYSE Arca ETF,US
-OGN,OGN,Organon & Co. Common Stock ,NYSE,US
 OGS,OGS,"ONE Gas, Inc. Common Stock",NYSE,US
 OGSP,OGSP,Obra High Grade Structured Products ETF,NYSE Arca ETF,US
 OHAC,OHAC,Oceanhawk Acquisition Corp. - Class A Ordinary Shares,NASDAQ,US
@@ -14265,7 +14262,7 @@ SHMDW,SHMDW,SCHMID Group N.V. - Warrants,NASDAQ,US
 SHO,SHO,"Sunstone Hotel Investors, Inc. Sunstone Hotel Investors, Inc. Common Shares",NYSE,US
 SHO-PH,SHO$H,"Sunstone Hotel Investors, Inc. 6.125% Series H Cumulative Redeemable Preferred Stock",NYSE,US
 SHO-PI,SHO$I,"Sunstone Hotel Investors, Inc. 5.70% Series I Cumulative Redeemable Preferred Stock",NYSE,US
-SHOC,SHOC,Strive U.S. Semiconductor ETF,NYSE ETF,US
+SHOC,SHOC,Strive U.S. Semiconductor ETF,NYSE Arca ETF,US
 SHOE,SHOE,"Shoe Station Group, Inc. - Common Stock",NASDAQ,US
 SHOO,SHOO,"Steven Madden, Ltd. - Common Stock",NASDAQ,US
 SHOP,SHOP,Shopify Inc. - Class A Subordinate Voting Shares,NASDAQ,US
@@ -14406,6 +14403,7 @@ SLRC,SLRC,SLR Investment Corp. - Closed End Fund,NASDAQ,US
 SLS,SLS,"SELLAS Life Sciences Group, Inc.  - Common Stock",NASDAQ,US
 SLSN,SLSN,"Solesence, Inc. - Common stock",NASDAQ,US
 SLSR,SLSR,Solaris Resources Inc. Common Shares,NYSE American,US
+SLTE,SLTE,"Slate Medicines, Inc. - Common Stock",NASDAQ,US
 SLTY,SLTY,YieldMax Ultra Short Option Income Strategy ETF,NYSE Arca ETF,US
 SLV,SLV,iShares Silver Trust,NYSE Arca ETF,US
 SLVI,SLVI,NEOS Silver High Income ETF,Cboe BZX ETF,US
@@ -14533,7 +14531,6 @@ SNTG,SNTG,Sentage Holdings Inc. - Class A Ordinary Shares,NASDAQ,US
 SNTH,SNTH,MRP SynthEquity ETF,NYSE Arca ETF,US
 SNTI,SNTI,"Senti Biosciences Holdings, Inc. - Common Stock",NASDAQ,US
 SNTQ,SNTQ,MRP SynthEquity Nasdaq 100 ETF,Cboe BZX ETF,US
-SNUS-PH,SNUS$H,"Santander Holdings USA, Inc. Depositary Shares, Each Representing a 1/1,000th Interest in a Share of Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series H",NYSE,US
 SNWV,SNWV,"SANUWAVE Health, Inc. - Common Stock",NASDAQ,US
 SNX,SNX,TD SYNNEX Corporation Common Stock,NYSE,US
 SNXX,SNXX,Tradr 2X Long SNDK Daily ETF,Cboe BZX ETF,US
@@ -14798,7 +14795,6 @@ STC,STC,Stewart Information Services Corporation Common Stock,NYSE,US
 STCE,STCE,Schwab Crypto Thematic Natural Language Processing ETF,NYSE Arca ETF,US
 STDN,STDN,"Standard Nuclear, Inc. Class A Common Stock",NYSE,US
 STE,STE,STERIS plc (Ireland) Ordinary Shares,NYSE,US
-STEM,STEM,"Stem, Inc. Class A Common Stock",NYSE,US
 STEN,STEN,iShares Large Cap 10% Target Buffer Sep ETF,Cboe BZX ETF,US
 STEP,STEP,StepStone Group Inc. - Class A Common Stock,NASDAQ,US
 STEW,STEW,"SRH Total Return Fund, Inc. Common Stock",NYSE,US
@@ -14852,16 +14848,16 @@ STUB,STUB,"StubHub Holdings, Inc. Class A Common Stock",NYSE,US
 STVN,STVN,Stevanato Group S.p.A. Ordinary Shares,NYSE,US
 STWD,STWD,"STARWOOD PROPERTY TRUST, INC. Starwood Property Trust Inc.",NYSE,US
 STX,STX,Seagate Technology Holdings PLC - Ordinary Shares (Ireland),NASDAQ,US
-STXD,STXD,Strive 1000 Dividend Growth ETF,NYSE ETF,US
-STXE,STXE,Strive Emerging Markets Ex-China ETF,NYSE ETF,US
-STXF,STXF,Strive 500 ETF,NYSE ETF,US
-STXG,STXG,Strive 1000 Growth ETF,NYSE ETF,US
-STXK,STXK,Strive Small-Cap ETF,NYSE ETF,US
+STXD,STXD,Strive 1000 Dividend Growth ETF,NYSE Arca ETF,US
+STXE,STXE,Strive Emerging Markets Ex-China ETF,NYSE Arca ETF,US
+STXF,STXF,Strive 500 ETF,NYSE Arca ETF,US
+STXG,STXG,Strive 1000 Growth ETF,NYSE Arca ETF,US
+STXK,STXK,Strive Small-Cap ETF,NYSE Arca ETF,US
 STXL,STXL,Defiance Daily Target 2x Long STX ETF,Cboe BZX ETF,US
 STXS,STXS,"Stereotaxis, Inc. Common Stock",NYSE American,US
-STXT,STXT,Strive Total Return Bond ETF,NYSE ETF,US
+STXT,STXT,Strive Total Return Bond ETF,NYSE Arca ETF,US
 STXU,STXU,Leverage Shares 2X Long STX Daily ETF,Cboe BZX ETF,US
-STXV,STXV,Strive 1000 Value ETF,NYSE ETF,US
+STXV,STXV,Strive 1000 Value ETF,NYSE Arca ETF,US
 STXX,STXX,Tradr 2X Long STX Daily ETF,Cboe BZX ETF,US
 STYL,STYL,Corgi Lifestyle Brands ETF,Cboe BZX ETF,US
 STZ,STZ,"Constellation Brands, Inc. Common Stock",NYSE,US
@@ -14968,7 +14964,7 @@ TAC,TAC,TransAlta Corporation Ordinary Shares,NYSE,US
 TACH,TACH,Titan Acquisition Corp. - Class A Ordinary Shares,NASDAQ,US
 TACHU,TACHU,Titan Acquisition Corp. - Units,NASDAQ,US
 TACHW,TACHW,Titan Acquisition Corp. - Warrants,NASDAQ,US
-TACK,TACK,Fairlead Tactical Sector ETF,NYSE Arca ETF,US
+TACK,TACK,Amplify Fairlead Tactical Sector ETF,NYSE Arca ETF,US
 TACN,TACN,T. Rowe Price Active Core International Equity ETF,NYSE Arca ETF,US
 TACO,TACO,Berto Acquisition Corp. - Ordinary Shares,NASDAQ,US
 TACOU,TACOU,Berto Acquisition Corp. - unit,NASDAQ,US
@@ -15025,6 +15021,7 @@ TBFG,TBFG,The Brinsmere Fund Growth ETF,NYSE Arca ETF,US
 TBG,TBG,TBG Dividend Focus ETF,NYSE Arca ETF,US
 TBI,TBI,"TrueBlue, Inc. Common Stock",NYSE,US
 TBIL,TBIL,F/m US Treasury 3 Month Bill Fund,NASDAQ ETF,US
+TBIT,TBIT,21shares Bitcoin ETF,Cboe BZX ETF,US
 TBJL,TBJL,Innovator 20  Year Treasury Bond 9 Buffer ETF - July,Cboe BZX ETF,US
 TBLA,TBLA,Taboola.com Ltd. - Ordinary Shares,NASDAQ,US
 TBLD,TBLD,Thornburg Income Builder Opportunities Trust - Closed End Fund,NASDAQ,US
@@ -15734,7 +15731,6 @@ UMAY,UMAY,Innovator U.S. Equity Ultra Buffer ETF - May,Cboe BZX ETF,US
 UMBF,UMBF,UMB Financial Corporation - Common Stock,NASDAQ,US
 UMBFO,UMBFO,"UMB Financial Corporation - Depositary Shares Each Representing a 1/400th Interest in a Share of 7.750% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series B",NASDAQ,US
 UMC,UMC,United Microelectronics Corporation (NEW) Common Stock,NYSE,US
-UMCU,UMCU,Tradr 2X Long UMC Daily ETF,Cboe BZX ETF,US
 UMCX,UMCX,Corgi UMC 2x Daily ETF,Cboe BZX ETF,US
 UMDD,UMDD,UltraPro MidCap400,NYSE Arca ETF,US
 UMH,UMH,"UMH Properties, Inc. Common Stock",NYSE,US
@@ -16091,7 +16087,6 @@ VLYPN,VLYPN,"Valley National Bancorp - 8.250% Fixed-Rate Reset Non-Cumulative Pe
 VLYPO,VLYPO,Valley National Bancorp - 5.5% Fixed to Floating Rate Series B Non-Cumulative Perpetual Preferred Stock,NASDAQ,US
 VLYPP,VLYPP,Valley National Bancorp - 6.25% Fixed-to-Floating Rate Series A Non-Cumulative Perpetual Preferred Stock,NASDAQ,US
 VMAR,VMAR,Vision Marine Technologies Inc. - Common Shares,NASDAQ,US
-VMAX,VMAX,Hartford US Value ETF,Cboe BZX ETF,US
 VMBS,VMBS,Vanguard Mortgage-Backed Securities ETF,NASDAQ ETF,US
 VMC,VMC,Vulcan Materials Company (Holding Company) Common Stock,NYSE,US
 VMD,VMD,"Viemed Healthcare, Inc. - Common Shares",NASDAQ,US
@@ -16365,7 +16360,6 @@ WGS,WGS,GeneDx Holdings Corp. - Class A Common Stock,NASDAQ,US
 WH,WH,"Wyndham Hotels & Resorts, Inc. Common Stock ",NYSE,US
 WHD,WHD,"Cactus, Inc. Class A Common Stock",NYSE,US
 WHF,WHF,"WhiteHorse Finance, Inc. - Closed End Fund",NASDAQ,US
-WHFCL,WHFCL,"WhiteHorse Finance, Inc. - 7.875% Notes due 2028",NASDAQ,US
 WHG,WHG,Westwood Holdings Group Inc Common Stock,NYSE,US
 WHK,WHK,WhiteHawk Minerals Corp Class A Common Stock,NYSE,US
 WHLR,WHLR,"Wheeler Real Estate Investment Trust, Inc. - Common Stock",NASDAQ,US
@@ -16420,6 +16414,7 @@ WMTI,WMTI,REX WMT Growth & Income ETF,Cboe BZX ETF,US
 WNC,WNC,Wabash National Corporation Common Stock,NYSE,US
 WNDR,WNDR,Corgi Travel & Leisure ETF,Cboe BZX ETF,US
 WNEB,WNEB,"Western New England Bancorp, Inc. - Common Stock",NASDAQ,US
+WNTN,WNTN,Winton Managed Futures ETF,NASDAQ ETF,US
 WNTR,WNTR,YieldMax MSTR Short Option Income Strategy ETF,NYSE Arca ETF,US
 WNW,WNW,Meiwu Technology Company Limited - Ordinary Shares,NASDAQ,US
 WOK,WOK,WORK Medical Technology Group LTD - Class A Ordinary Shares,NASDAQ,US
