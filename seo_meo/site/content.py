@@ -150,6 +150,10 @@ class Package:
     # 保証年数は塗料のグレードごとに変わる。パック共通ではない。
     warranty: str = ""
     note: str = ""
+    # 「おすすめ」の印と、その理由の一行。付けるのは1つだけにする
+    # (全部におすすめと書けば、どれも選べなくなる)。
+    recommend: str = ""
+    recommend_note: str = ""
 
     # 以下は durability と price から計算する。手で星の数を決めると、
     # 料金や耐久年数を直したときに食い違う。表示はすべてここから導く。
@@ -522,6 +526,8 @@ def load_packages(root: Path) -> list[Package]:
             price=entry.get("price", ""),
             warranty=entry.get("warranty", ""),
             note=entry.get("note", ""),
+            recommend=entry.get("recommend", ""),
+            recommend_note=entry.get("recommend_note", ""),
         )
         for entry in raw.get("package", [])
     ]

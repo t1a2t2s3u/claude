@@ -14,6 +14,12 @@
         <span class="btn-note">{{ company.business_hours }}</span>
       </a>
       <a class="btn btn-form" href="/contact/">フォームで相談する</a>
+      {% if company.line_url %}
+      <a class="btn btn-line" href="{{ company.line_url }}" rel="noopener">
+        <span class="btn-label">LINEで写真を送って概算を聞く</span>
+        <span class="btn-note">写真2枚と、だいたいの寸法で</span>
+      </a>
+      {% endif %}
     </div>
     <ul class="hero-trust">
       {% if company.license_number %}<li>建設業許可 {{ company.license_number }}</li>{% endif %}
@@ -124,14 +130,25 @@
     {% endif %}
     <div class="price-grid">
       {% for package in packages %}
-      <div class="price-card">
+      {# おすすめの1枚は、狭い画面でいちばん上に来るよう order を下げる #}
+      <div class="price-card{% if package.recommend %} price-card-pick{% endif %}">
+        {% if package.recommend %}<p class="price-pick">{{ package.recommend }}</p>{% endif %}
         <p class="price-name">{{ package.name }}</p>
         <p class="price-amount">{{ package.price }}</p>
         {{ rating_rows(package) }}
+        {% if package.recommend_note %}<p class="price-pick-note">{{ package.recommend_note }}</p>{% endif %}
       </div>
       {% endfor %}
     </div>
     {% if plan and plan.tax_note %}<p class="price-tax">{{ plan.tax_note }}</p>{% endif %}
+    {% if company.line_url %}
+    <p class="price-line">
+      <a class="btn btn-line" href="{{ company.line_url }}" rel="noopener">
+        <span class="btn-label">LINEで写真を送って概算を聞く</span>
+        <span class="btn-note">写真2枚と、だいたいの寸法で</span>
+      </a>
+    </p>
+    {% endif %}
   </div>
 </section>
 {% endif %}
@@ -201,7 +218,7 @@
   <div class="wrap">
     <h2 class="section-title">工事の流れ</h2>
     <ol class="flow">
-      <li><span class="flow-step">1</span><h3>お問い合わせ</h3><p>お電話またはフォームからご連絡ください。ご相談だけでも構いません。</p></li>
+      <li><span class="flow-step">1</span><h3>お電話・フォーム・LINE</h3><p>どの方法でも構いません。LINEなら、お家の写真2枚と建物のだいたいの長さで概算をお返しします。ご相談だけでも構いません。</p></li>
       <li><span class="flow-step">2</span><h3>現地調査・お見積り</h3><p>建物の状態を確認し、必要な工事内容と金額をお出しします。無料です。</p></li>
       <li><span class="flow-step">3</span><h3>ご契約・着工</h3><p>内容にご納得いただいてからの契約です。日程を調整して着工します。</p></li>
       <li><span class="flow-step">4</span><h3>完工・お引き渡し</h3><p>仕上がりをご確認いただき、保証内容をご説明してお引き渡しします。</p></li>

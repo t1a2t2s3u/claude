@@ -69,6 +69,8 @@ name = "フッ素塗料"
 durability = "約15年"
 warranty = "3年"
 price = "140万円"
+recommend = "秋田の家におすすめ"
+recommend_note = "凍る・解けるのくり返しで傷みが進みやすい秋田では、塗り替えの回数が減るぶん、足場代の負担も軽くなります。"
 note = "遮熱オプションも選べます"
 
 [[package]]

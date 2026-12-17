@@ -145,6 +145,16 @@ a { color: var(--brand-text); }
   background: #fff; color: var(--brand-deep); padding: .9rem 1.75rem;
   border: 2px solid var(--brand-deep); align-self: center;
 }
+/* LINE。緑はLINEの色として読み慣れているので、電話(濃紺)・フォーム(白)と
+   並べても押し分けやすい */
+.btn-line {
+  background: #06c755; color: #fff; border: 1px solid #06c755;
+  /* .btn 自体に余白が無いので、.btn-call と同じ余白をここで付ける */
+  padding: .8rem 1.5rem; line-height: 1.35;
+}
+.btn-line:hover { background: #05b34c; transform: translateY(-1px); }
+.btn-line .btn-label { font-size: .95rem; font-weight: 700; opacity: 1; }
+.btn-line .btn-note { color: rgba(255, 255, 255, .85); }
 .btn-form:hover { background: var(--bg-tint); transform: translateY(-1px); }
 
 /* ---------- セクション共通 ---------- */
@@ -494,6 +504,22 @@ table.price-table thead th {
 
 /* トップページのパック料金カード */
 .price-grid { display: grid; gap: .75rem; grid-template-columns: 1fr; }
+/* おすすめの1枚。狭い画面では先頭に出す (order は縦積みのときだけ効けばよい) */
+.price-card-pick { order: -1; border-color: var(--accent); border-width: 2px; }
+@media (min-width: 700px) { .price-card-pick { order: 0; } }
+.price-pick {
+  grid-column: 1 / -1; margin: 0 0 .2rem;
+  align-self: start; justify-self: start;
+  background: var(--accent); color: #fff;
+  font-size: .72rem; font-weight: 700; letter-spacing: .02em;
+  padding: .12rem .5rem; border-radius: 999px;
+}
+.price-pick-note {
+  grid-column: 1 / -1; margin: .45rem 0 0;
+  font-size: .8rem; line-height: 1.55; color: var(--ink-muted);
+}
+/* LINEボタンを料金表の下にも置く。押す先が電話だけにならないように */
+.price-line { margin: 1rem 0 0; }
 .price-card {
   background: var(--bg); border: 1px solid var(--line);
   border-radius: var(--radius); padding: 1rem 1.1rem;
@@ -533,8 +559,10 @@ table.price-table thead th {
 @media (min-width: 700px) {
   .price-grid { grid-template-columns: repeat(2, 1fr); }
 }
-@media (min-width: 900px) {
-  .price-grid { grid-template-columns: repeat(3, 1fr); }
+/* 塗料は4グレード。横一列に並ぶ幅まで来たら4列にする
+   (3列だと1枚だけ次の行に落ちて、並びが読みにくくなる) */
+@media (min-width: 1000px) {
+  .price-grid { grid-template-columns: repeat(4, 1fr); align-items: start; }
 }
 
 /* ---------- お客様の声 ---------- */
