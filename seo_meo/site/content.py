@@ -108,6 +108,11 @@ class SiteSettings:
     hero_image: str = ""
     # 「誰が施工するのか」を見せる、職人の作業写真
     crew_image: str = ""
+    # トップの一番上に出す季節のお知らせ。空にすれば帯ごと消える。
+    # 時期が過ぎたら必ず消すこと (古い案内が残るほうが不信を招く)。
+    notice: str = ""
+    # お知らせの但し書き。できないことは、ここで先に伝える。
+    notice_note: str = ""
 
     @property
     def canonical_base(self) -> str:
@@ -456,6 +461,8 @@ def load_settings(root: Path) -> SiteSettings:
         mark=site.get("mark", ""),
         hero_image=site.get("hero_image", ""),
         crew_image=site.get("crew_image", ""),
+        notice=site.get("notice", ""),
+        notice_note=site.get("notice_note", ""),
     )
 
 

@@ -629,6 +629,21 @@ table.price-table thead th {
 
 /* ---------- Googleのクチコミ帯 ---------- */
 
+/* 季節のお知らせの帯。トップの一番上、見出しより先に出る。
+   できないことを but 書きで添えるため、2行入る前提で組んである。 */
+.notice-band {
+  background: var(--bg-tint);
+  border-bottom: 1px solid var(--line);
+  padding: .8rem 0;
+}
+.notice-inner { text-align: center; }
+.notice-text {
+  margin: 0; font-weight: 700; color: var(--brand-deep); line-height: 1.5;
+}
+.notice-note {
+  margin: .25rem 0 0; font-size: .9rem; color: var(--ink-muted); line-height: 1.5;
+}
+
 .review-band {
   background: var(--brand-deepest);
   color: #fff;

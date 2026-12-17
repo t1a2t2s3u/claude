@@ -2,6 +2,16 @@
 {% from "_macros.html" import work_card, rating_rows %}
 {% block content %}
 
+{% if settings.notice %}
+{# 季節のお知らせ。site.toml の notice を空にすれば帯ごと消える #}
+<aside class="notice-band">
+  <div class="wrap notice-inner">
+    <p class="notice-text">{{ settings.notice }}</p>
+    {% if settings.notice_note %}<p class="notice-note">{{ settings.notice_note }}</p>{% endif %}
+  </div>
+</aside>
+{% endif %}
+
 <section class="hero{% if settings.hero_image %} hero-photo{% endif %}"{% if settings.hero_image %} style="--hero-image: url('/assets/{{ settings.hero_image }}')"{% endif %}>
   <div class="wrap hero-inner">
     <p class="hero-eyebrow">{{ company.areas|join('・') }}の外壁・屋根塗装</p>
