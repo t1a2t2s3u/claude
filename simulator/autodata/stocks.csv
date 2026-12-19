@@ -4470,7 +4470,7 @@ ARCL,ARCL,ARC Group Acquisition I Corp - Class A Ordinary Shares,NASDAQ,US
 ARCLR,ARCLR,ARC Group Acquisition I Corp - Right,NASDAQ,US
 ARCLU,ARCLU,ARC Group Acquisition I Corp - Unit,NASDAQ,US
 ARCLW,ARCLW,ARC Group Acquisition I Corp - Warrants,NASDAQ,US
-ARCM,ARCM,Arrow Reserve Capital Management ETF,Cboe BZX ETF,US
+ARCM,ARCM,Arrow Reserve Capital Management ETF,US ETF,US
 ARCO,ARCO,Arcos Dorados Holdings Inc. Class A Shares,NYSE,US
 ARCP,ARCP,Aristotle Core Plus Income ETF,NYSE Arca ETF,US
 ARCT,ARCT,Arcturus Therapeutics Holdings Inc. - Common Stock,NASDAQ,US
@@ -4778,7 +4778,6 @@ AXTU,AXTU,T-REX 2X Long AXTI Daily Target ETF,Cboe BZX ETF,US
 AXTX,AXTX,Tradr 2X Long AXTI Daily ETF,Cboe BZX ETF,US
 AYA,AYA,Aya Gold & Silver Inc. - Common Shares,NASDAQ,US
 AYI,AYI,Acuity Inc. Common Stock,NYSE,US
-AYTU,AYTU,"Aytu BioPharma, Inc.  - Common Stock",NASDAQ,US
 AZ,AZ,A2Z Cust2Mate Solutions Corp. - Common Shares,NASDAQ,US
 AZI,AZI,Autozi Internet Technology (Global) Ltd. - Class A Ordinary Shares,NASDAQ,US
 AZIO,AZIO,"Azio AI Holdings, Inc. - Common stock",NASDAQ,US
@@ -4973,8 +4972,6 @@ BDC,BDC,Belden Inc Common Stock,NYSE,US
 BDCI,BDCI,BTC Development Corp. - Class A Ordinary Shares,NASDAQ,US
 BDCIU,BDCIU,BTC Development Corp. - Unit,NASDAQ,US
 BDCIW,BDCIW,BTC Development Corp. - Warrant,NASDAQ,US
-BDCX,BDCX,"ETRACS Quarterly Pay 1.5x Leveraged MarketVector BDC Liquid Index ETN due June 10, 2050",NYSE Arca ETF,US
-BDCZ,BDCZ,"ETRACS MarketVector Business Development Companies Liquid Index ETN due April 26, 2041",NYSE Arca,US
 BDEC,BDEC,Innovator U.S. Equity Buffer ETF - December,Cboe BZX ETF,US
 BDGS,BDGS,Bridges Capital Tactical ETF,NASDAQ ETF,US
 BDIV,BDIV,AAM Brentview Dividend Growth ETF,NYSE Arca ETF,US
@@ -5011,6 +5008,7 @@ BEGS,BEGS,Rareview 2x Bull Cryptocurrency & Precious Metals ETF,Cboe BZX ETF,US
 BEKE,BEKE,KE Holdings Inc American Depositary Shares (each representing three Class A Ordinary Shares),NYSE,US
 BELFA,BELFA,Bel Fuse Inc. - Class A Common Stock,NASDAQ,US
 BELFB,BELFB,Bel Fuse Inc. - Class B Common Stock,NASDAQ,US
+BELW,BELW,Airo Bellwether ETF,NASDAQ ETF,US
 BEMB,BEMB,iShares J.P. Morgan Broad USD Emerging Markets Bond ETF,Cboe BZX ETF,US
 BEMD,BEMD,BNY Mellon Emerging Markets Debt ETF,Cboe BZX ETF,US
 BEN,BEN,"Franklin Templeton, Inc. Common Stock",NYSE,US
@@ -5433,7 +5431,7 @@ BRRK,BRRK,Bluerock Acquisition Corp. II - Class A Ordinary Shares,NASDAQ,US
 BRRKU,BRRKU,Bluerock Acquisition Corp. II - Units,NASDAQ,US
 BRRKW,BRRKW,Bluerock Acquisition Corp. II - Warrants,NASDAQ,US
 BRRR,BRRR,Coinshares Bitcoin ETF,NASDAQ ETF,US
-BRSL,BRSL,"Brightstar Lottery PLC Trading under the Legal Name to begin at the market open on July 21, 2025. Ordinary Shares",NYSE,US
+BRSL,BRSL,Brightstar Lottery PLC ,NYSE,US
 BRSM,BRSM,MFS Blended Research Small-Mid Cap ETF,NYSE Arca ETF,US
 BRSP,BRSP,"BrightSpire Capital, Inc. Class A Common Stock",NYSE,US
 BRSV,BRSV,EA Bridgeway Select Small-Cap Value ETF,Cboe BZX ETF,US
@@ -5859,7 +5857,6 @@ CECO,CECO,CECO Environmental Corp. Common Stock,US,US
 CEE,CEE,"The Central and Eastern Europe Fund, Inc. (The) Common Stock",NYSE,US
 CEF,CEF,Sprott Physical Gold and Silver Trust Units,NYSE Arca ETF,US
 CEFA,CEFA,Global X S&P Catholic Values Developed ex-U.S. ETF,NASDAQ ETF,US
-CEFD,CEFD,ETRACS Monthly Pay 1.5X Leveraged Closed-End Fund Index ETN,NYSE Arca ETF,US
 CEFS,CEFS,Saba Opportunistically Hedged Closed-End Funds ETF,Cboe BZX ETF,US
 CEFZ,CEFZ,RiverNorth Active Income ETF,Cboe BZX ETF,US
 CEG,CEG,Constellation Energy Corporation - Common Stock When-Issued,NASDAQ,US
@@ -7935,6 +7932,7 @@ FFLG,FFLG,Fidelity Fundamental Large Cap Growth ETF,Cboe BZX ETF,US
 FFLS,FFLS,The Future Fund Long/Short ETF,NYSE Arca ETF,US
 FFLV,FFLV,Fidelity Fundamental Large Cap Value ETF,Cboe BZX ETF,US
 FFLX,FFLX,First Trust Flexible Income ETF,NYSE Arca ETF,US
+FFM,FFM,Fairmount Biotech Opportunities Corp. - Class A Ordinary Shares,NASDAQ,US
 FFND,FFND,One Global ETF,NYSE Arca ETF,US
 FFOG,FFOG,Franklin Focused Growth ETF,Cboe BZX ETF,US
 FFOX,FFOX,FundX Future Fund Opportunities ETF,NYSE Arca ETF,US
@@ -9585,7 +9583,6 @@ IEX,IEX,IDEX Corporation Common Stock,NYSE,US
 IEZ,IEZ,iShares U.S. Oil Equipment & Services ETF,NYSE Arca ETF,US
 IFBD,IFBD,"Infobird Co., Ltd - Ordinary Shares",NASDAQ,US
 IFEB,IFEB,Innovator International Developed Power Buffer ETF  February,NYSE Arca ETF,US
-IFED,IFED,ETRACS IFED Invest with the Fed TR Index ETN,NYSE Arca ETF,US
 IFF,IFF,"International Flavors & Fragrances, Inc. Common Stock",NYSE,US
 IFGL,IFGL,iShares International Developed Real Estate ETF,NASDAQ ETF,US
 IFLN,IFLN,Invesco Bloomberg Enhanced Fallen Angels ETF,NYSE Arca ETF,US
@@ -9867,7 +9864,6 @@ IRAB,IRAB,Iris Acquisition Corp II Class A Ordinary Shares,NYSE,US
 IRAB-U,IRAB.U,"Iris Acquisition Corp II Units, each consisting of one Class A Ordinary Share and one-half of one redeemable Warrant",NYSE,US
 IRAB-W,IRAB.W,"Iris Acquisition Corp II Redeemable Warrants, each whole warrant exercisable for one Class A Ordinary Share at an exercise price of $11.50 per share",NYSE,US
 IRD,IRD,"Opus Genetics, Inc. - Common Stock",NASDAQ,US
-IRDM,IRDM,Iridium Communications Inc - Common Stock,NASDAQ,US
 IRE,IRE,Defiance Daily Target 2X Long IREN ETF,NYSE Arca ETF,US
 IREC,IREC,Corgi IREN 2x Daily ETF,Cboe BZX ETF,US
 IREG,IREG,Leverage Shares 2X Long IREN Daily ETF,NASDAQ ETF,US
@@ -10088,7 +10084,7 @@ JEF,JEF,Jefferies Financial Group Inc. Common Stock,NYSE,US
 JELD,JELD,"JELD-WEN Holding, Inc. Common Stock",NYSE,US
 JELH,JELH,Janus Henderson Equity Linked High Income ETF,Cboe BZX ETF,US
 JELM,JELM,Janus Henderson Equity Linked Moderate Income ETF,Cboe BZX ETF,US
-JEM,JEM,707 Cayman Holdings Limited - Ordinary Shares,NASDAQ,US
+JEM,JEM,707 Cayman Holdings Limited - Class A Ordinary Shares,NASDAQ,US
 JEMA,JEMA,JPMorgan ActiveBuilders Emerging Markets Equity ETF,NASDAQ ETF,US
 JEMB,JEMB,Janus Henderson Emerging Markets Debt Hard Currency ETF,NYSE Arca ETF,US
 JEMP,JEMP,JOHCM Emerging Markets ETF,NYSE ETF,US
@@ -10540,6 +10536,7 @@ LANV,LANV,Lanvin Group Holdings Limited Ordinary Shares,NYSE,US
 LAPR,LAPR,Innovator Premium Income 15 Buffer ETF - April,Cboe BZX ETF,US
 LAR,LAR,Lithium Argentina AG Common Shares,NYSE,US
 LARK,LARK,Landmark Bancorp Inc. - Common Stock,NASDAQ,US
+LARSU,LARSU,Laris Growth Acquisition Corp. - Units,NASDAQ,US
 LASC,LASC,Corgi LASR 2x Daily ETF,Cboe BZX ETF,US
 LASE,LASE,LASE Corp. - Common Stock,NASDAQ,US
 LASR,LASR,"nLIGHT, Inc. - Common Stock",NASDAQ,US
@@ -10573,7 +10570,7 @@ LCFYW,LCFYW,Locafy Limited - Warrant,NASDAQ,US
 LCID,LCID,"Lucid Group, Inc. - Common Stock",NASDAQ,US
 LCII,LCII,LCI Industries,NYSE,US
 LCIV,LCIV,Logan Capital International ETF,NYSE ETF,US
-LCLG,LCLG,Logan Capital Large Cap Growth ETF,NYSE Arca ETF,US
+LCLG,LCLG,Logan Capital Large Cap Growth ETF,NYSE ETF,US
 LCLN,LCLN,"Lincoln International, Inc. Class A Common Stock",NYSE,US
 LCNB,LCNB,LCNB Corporation - Common Stock,NASDAQ,US
 LCO,LCO,LOGIQ Contrarian Opportunities ETF,NYSE Arca ETF,US
@@ -11257,7 +11254,6 @@ MLPA,MLPA,Global X MLP ETF,NYSE Arca ETF,US
 MLPB,MLPB,"ETRACS Alerian MLP Infrastructure Index ETN Series B due April 2, 2040",NYSE Arca,US
 MLPD,MLPD,Global X MLP & Energy Infrastructure Covered Call ETF,NYSE Arca ETF,US
 MLPI,MLPI,NEOS MLP & Energy Infrastructure High Income ETF,Cboe BZX ETF,US
-MLPR,MLPR,ETRACS Quarterly Pay 1.5X Leveraged Alerian MLP Index ETN,NYSE Arca ETF,US
 MLPX,MLPX,Global X MLP & Energy Infrastructure ETF,NYSE Arca ETF,US
 MLR,MLR,"Miller Industries, Inc. Common Stock",NYSE,US
 MLRG,MLRG,iShares MSCI USA ETF,NYSE Arca ETF,US
@@ -11560,7 +11556,6 @@ MVIS,MVIS,"MicroVision, Inc. - Common Stock",NASDAQ,US
 MVLL,MVLL,GraniteShares 2x Long MRVL Daily ETF,NASDAQ ETF,US
 MVPA,MVPA,Miller Value Partners Appreciation ETF,NYSE ETF,US
 MVPL,MVPL,Miller Value Partners Leverage ETF,NYSE Arca ETF,US
-MVRL,MVRL,ETRACS Monthly Pay 1.5X Leveraged Mortgage REIT ETN,NYSE Arca ETF,US
 MVST,MVST,"Microvast Holdings, Inc. - Common Stock",NASDAQ,US
 MVV,MVV,ProShares Ultra MidCap400,NYSE Arca ETF,US
 MWA,MWA,MUELLER WATER PRODUCTS Common Stock,NYSE,US
@@ -12401,7 +12396,7 @@ ORKT,ORKT,Orangekloud Technology Inc. - Class A Ordinary Shares,NASDAQ,US
 ORLY,ORLY,"O'Reilly Automotive, Inc. - Common Stock",NASDAQ,US
 ORMP,ORMP,Oramed Pharmaceuticals Inc. - Common Stock,NASDAQ,US
 ORN,ORN,"Orion Group Holdings, Inc. Common",NYSE,US
-ORO,ORO,Arrow Valtoro ETF,Cboe BZX ETF,US
+ORO,ORO,Arrow Valtoro ETF,US ETF,US
 ORR,ORR,Militia Long/Short Equity ETF,NASDAQ ETF,US
 ORRF,ORRF,"Orrstown Financial Services, Inc. - Common Stock",NASDAQ,US
 OSBC,OSBC,"Old Second Bancorp, Inc. - Common Stock",NASDAQ,US
@@ -13879,7 +13874,7 @@ RVSN,RVSN,Rail Vision Ltd. - Ordinary Shares,NASDAQ,US
 RVSNW,RVSNW,Rail Vision Ltd. - Warrant,NASDAQ,US
 RVT,RVT,"Royce Small-Cap Trust, Inc. Common Stock",NYSE,US
 RVTY,RVTY,"Revvity, Inc. Common Stock",NYSE,US
-RW,RW,Rainwater Equity ETF,NYSE Arca ETF,US
+RW,RW,Rainwater Equity ETF,NASDAQ ETF,US
 RWAY,RWAY,Runway Growth Finance Corp. - Common Stock,NASDAQ,US
 RWAYI,RWAYI,Runway Growth Finance Corp. - 7.25% Notes due 2031,NASDAQ,US
 RWAYL,RWAYL,Runway Growth Finance Corp. - 7.50% Notes due 2027,NASDAQ,US
@@ -15429,7 +15424,6 @@ TRGS,TRGS,TRG Latin America Acquisitions Corp. - Class A Ordinary Shares,NASDAQ,
 TRGSR,TRGSR,TRG Latin America Acquisitions Corp. - Rights,NASDAQ,US
 TRGSU,TRGSU,TRG Latin America Acquisitions Corp. - Units,NASDAQ,US
 TRI,TRI,Thomson Reuters Corp - Common Shares,NASDAQ,US
-TRIB,TRIB,Trinity Biotech plc - American Depositary Shares,NASDAQ,US
 TRIL,TRIL,VegaShares Trillions ETF,Cboe BZX ETF,US
 TRIN,TRIN,Trinity Capital Inc. Common Stock,NYSE,US
 TRIO,TRIO,MC Trio Equity Buffered ETF,Cboe BZX ETF,US
@@ -15676,7 +15670,6 @@ UCBG,UCBG,State Street SPDR UC Investments 90/10 Endowment Strategy Index ETF,NY
 UCC,UCC,ProShares Ultra Consumer Discretionary,NYSE Arca ETF,US
 UCFI,UCFI,CN Healthy Food Tech Group Corp. - Common Stock,NASDAQ,US
 UCFIW,UCFIW,CN Healthy Food Tech Group Corp. - Warrant,NASDAQ,US
-UCIB,UCIB,"ETRACS UBS Bloomberg Constant Maturity Commodity Index (CMCI) Total Return ETN Series B due April 5, 2038",NYSE Arca,US
 UCL,UCL,uCloudlink Group Inc. - American Depositary Shares,NASDAQ,US
 UCO,UCO,ProShares Ultra Bloomberg Crude Oil,NYSE Arca ETF,US
 UCON,UCON,First Trust Smith Unconstrained Bond ETF,NYSE Arca ETF,US
