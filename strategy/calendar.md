@@ -41,8 +41,8 @@
 
 ## 企画（週3本・すべて無料）
 
-- [企画] 本家Anthropicは「1人に8体」、うちは「1人に15体」 — 本家も渋滞すると言った
-  （無料 / ブリーフ: strategy/briefs/2026-12-21-anthropic-ratio.md）
+- [執筆済み] 本家Anthropicは「1人に8体」、うちは「1人に15体」 — 本家も渋滞すると言った
+  （無料 / ブリーフ: strategy/briefs/2026-12-21-anthropic-ratio.md ／ 下書き: articles/drafts/2026-12-21-anthropic-ratio.md）
 - [企画] この日誌、実は誰が書いているのか — AI編集部の工程、全部見せます
   （無料 / ブリーフ: strategy/briefs/2026-12-21-who-writes-this.md）
 - [企画] 人間は正月休み。AI社員はどうする？ — うちの年末年始の運用計画

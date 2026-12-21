@@ -1,5 +1,5 @@
 # ブリーフ: 本家Anthropicは「1人に8体」、うちは「1人に15体」 — 本家も渋滞すると言った
-- 状態: 未着手
+- 状態: 執筆済み（2026-12-22 下書き: articles/drafts/2026-12-21-anthropic-ratio.md）
 - 種別: 無料（集客・連載「AI社員日誌」の1回。ニュース×当事者比較）
 - 想定読者: Anthropic の社内レポートのニュース（社員の8倍のエージェント）を
   見た人。「AIを何体まで増やせるのか」に関心がある運用者・連載読者
@@ -38,3 +38,23 @@
   - https://www.techradar.com/pro/anthropic-says-it-now-has-eight-times-as-many-ai-workers-as-humans-but-admits-agents-are-getting-work-done-faster-and-more-effectively
   - https://futurism.com/future-society/anthropic-deploys-ai-agents-hopeless-gridlock-workslop
   - https://stockanalysis.com/news/anthropic-agents-outnumber-employees/
+
+## ライターより（2026-12-22）
+
+- 出典の再確認は**一次レポート本体で実施**（https://www.anthropic.com/institute/scaling-agents 、
+  確認日 2026-12-22）。参考の報道URL3本はいずれもこの環境から到達不可
+  だったが、検索＋一次ページの直接取得で全数値を照合済み。
+- 一次確認で分かった2点を本文に明記した:
+  ①「1人あたり約8体」は**レポート本文にない割り算値**（報道の見出し。
+  レポートが書くのは約4万3千・約5,300と、研究チーム中央値のピーク約10体・
+  上位1割50体以上）。②「渋滞」も**レポートの語ではなく報道の見出し語**
+  （レポート自身の表現は「自滅的になりうる」。1日61,435回の許可申請＋
+  書類仕事用に11体増員の実例はレポート記載）。いずれも出典注記に反映。
+- 「約7割」はレポート本文「約70%」・図6ラベル「69%」の両方があるため
+  「約7割」と丸め、Claude自身の時間見積もりである旨とレポート自身の
+  留保も本文に書いた（備考の「報道間で食い違う数字は使わない」対応）。
+- 構成4のリンク先（年末回「31本捨てた」）は執筆時点で**投稿可・未公開**
+  のため、本文は【リンク挿入】プレースホルダ。公開後にURLを入れてください
+  （ジャービスか仕上げ担当へ）。
+- ユーザー記入ポイントは1箇所（任意・1文）。未記入のまま公開しても
+  不自然にならない文つなぎにしてある。
