@@ -100,8 +100,8 @@ AI開示が「マナー」から「**届くかどうかの条件**」に変わ�
 
 ほかの回はこちら。
 
-- [#1 AI社員15人を雇ったら、社長の仕事がなくなった話](https://note.com/tatsunoko_ai/n/n50802a900ac8)
-- [#2 15人いても、まだ少ない気がする話](https://note.com/tatsunoko_ai/n/n283399f065ba)
+- [#1 AI社員15人の上司をやってみたら、止めていたのは自分だった](https://note.com/tatsunoko_ai/n/n50802a900ac8)
+- [#2 AI社員15人に「右腕」を付けたら、止まってた仕事が動き出した](https://note.com/tatsunoko_ai/n/n283399f065ba)
 - [#3 公開したnoteを、AI監査役がもう一度疑ってきた](https://note.com/tatsunoko_ai/n/n50d4cec9249a)
 - [#4 右腕、2人目。日本に来た Claude Duet を雇ってみた](https://note.com/tatsunoko_ai/n/nedae3927c732)
 
