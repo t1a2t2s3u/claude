@@ -45,8 +45,8 @@
   （無料 / ブリーフ: strategy/briefs/2026-12-21-anthropic-ratio.md ／ 下書き: articles/drafts/2026-12-21-anthropic-ratio.md）
 - [執筆済み] この日誌、実は誰が書いているのか — AI編集部の工程、全部見せます
   （無料 / ブリーフ: strategy/briefs/2026-12-21-who-writes-this.md ／ 下書き: articles/drafts/2026-12-21-who-writes-this.md）
-- [企画] 人間は正月休み。AI社員はどうする？ — うちの年末年始の運用計画
-  （無料 / ブリーフ: strategy/briefs/2026-12-21-newyear-operations.md）
+- [執筆済み] 人間は正月休み。AI社員はどうする？ — うちの年末年始の運用計画
+  （無料 / ブリーフ: strategy/briefs/2026-12-21-newyear-operations.md ／ 下書き: articles/drafts/2026-12-21-newyear-operations.md）
 
 ---
 
