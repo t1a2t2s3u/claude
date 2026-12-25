@@ -4921,9 +4921,6 @@ BCAX,BCAX,Bicara Therapeutics Inc. - Common Stock,NASDAQ,US
 BCBP,BCBP,"BCB Bancorp, Inc. (NJ) - Common Stock",NASDAQ,US
 BCC,BCC,"Boise Cascade, L.L.C. Common Stock",NYSE,US
 BCCC,BCCC,Global X Bitcoin Covered Call ETF,Cboe BZX ETF,US
-BCCQ,BCCQ,Inflection Point Mach X Bleichroeder Corp - Class A Ordinary Shares,NASDAQ,US
-BCCQU,BCCQU,Inflection Point Mach X Bleichroeder Corp - Units,NASDAQ,US
-BCCQW,BCCQW,Inflection Point Mach X Bleichroeder Corp - Warrant,NASDAQ,US
 BCD,BCD,abrdn Bloomberg All Commodity Longer Dated Strategy K-1 Free ETF,NYSE Arca ETF,US
 BCDA,BCDA,"BioCardia, Inc. - Common Stock",NASDAQ,US
 BCDF,BCDF,Horizon Kinetics Blockchain Development ETF,NYSE Arca ETF,US
@@ -5380,7 +5377,6 @@ BPYPO,BPYPO,"Brookfield Property Partners L.P. - 6.375% Class A Cumulative Redee
 BPYPP,BPYPP,Brookfield Property Partners L.P. - 6.50% Class A Cumulative Redeemable Perpetual Preferred Units,NASDAQ,US
 BQ,BQ,Boqii Holding Limited Class A Ordinary Shares,NYSE American,US
 BR,BR,"Broadridge Financial Solutions, Inc. Common Stock",NYSE,US
-BRAG,BRAG,Bragg Gaming Group Inc. - Common Shares,NASDAQ,US
 BRAI,BRAI,Braiin Limited - Common Stock,NASDAQ,US
 BRAZ,BRAZ,Global X Brazil Active ETF,NYSE Arca ETF,US
 BRBI,BRBI,BRBI BR Partners S.A. - ADSs,NASDAQ,US
@@ -9824,6 +9820,9 @@ IPVVW,IPVVW,"InterPrivate Investment Partners V, Inc. - Warrants",NASDAQ,US
 IPW,IPW,iPower Inc. - Common Stock,NASDAQ,US
 IPWR,IPWR,Ideal Power Inc. - Common Stock,NASDAQ,US
 IPX,IPX,IperionX Limited - American Depositary Share,NASDAQ,US
+IPXX,IPXX,Inflection Point Mach X Bleichroeder Corp - Class A Ordinary Shares,NASDAQ,US
+IPXXU,IPXXU,Inflection Point Mach X Bleichroeder Corp - Units,NASDAQ,US
+IPXXW,IPXXW,Inflection Point Mach X Bleichroeder Corp - Warrant,NASDAQ,US
 IQ,IQ,"iQIYI, Inc. - American Depositary Shares",NASDAQ,US
 IQDF,IQDF,Northern Trust International Quality Dividend ETF,NYSE Arca ETF,US
 IQDG,IQDG,WisdomTree International Quality Dividend Growth Fund,Cboe BZX ETF,US
@@ -12151,6 +12150,7 @@ OAK-PA,OAK$A,"Brookfield Oaktree Holdings, LLC 6.625% Series A Preferred Units",
 OAK-PB,OAK$B,"Brookfield Oaktree Holdings, LLC 6.550% Series B Preferred Units",NYSE,US
 OAKB,OAKB,Oakmark Bond Fund: ETF Class Shares,NYSE Arca ETF,US
 OAKG,OAKG,Oakmark Global Large Cap ETF,NYSE Arca ETF,US
+OAKH,OAKH,Oak Hill Bio Inc. - Common Stock,NASDAQ,US
 OAKI,OAKI,Oakmark International Large Cap ETF,NYSE Arca ETF,US
 OAKL,OAKL,Oakmark U.S. Concentrated ETF,NYSE Arca ETF,US
 OAKM,OAKM,Oakmark U.S. Large Cap ETF,NYSE Arca ETF,US
@@ -13427,7 +13427,6 @@ RAAY,RAAY,Reckoner Yield Enhanced AAA CLO Annual ETF,NYSE Arca ETF,US
 RAC,RAC,Rithm Acquisition Corp. Class A Ordinary Shares,NYSE,US
 RAC-U,RAC.U,Rithm Acquisition Corp. Units (each consists of one Class A Ordinary Share and one-third of one redeemable Warrant),NYSE,US
 RAC-W,RAC.W,"Rithm Acquisition Corp. Redeemable warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50",NYSE,US
-RACC,RACC,Oak Hill Bio Inc. - Common Stock,NASDAQ,US
 RACD,RACD,Research Alliance Corporation IV - Class A Ordinary Shares,NASDAQ,US
 RACE,RACE,Ferrari N.V. Common Shares,NYSE,US
 RACK,RACK,VanEck Data Center Supply Chain ETF,Cboe BZX ETF,US
