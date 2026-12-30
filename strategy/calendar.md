@@ -55,8 +55,8 @@
 
 - [執筆済み] 「2027年はAIに権限を預ける年」らしい — 3ヶ月半先にやっていた素人からの実況
   （無料 / ブリーフ: strategy/briefs/2026-12-28-delegation-2027.md ／ 下書き: articles/drafts/2026-12-28-delegation-2027.md）
-- [企画] AIニュースを15週間「うちで使えるか」で判定し続けた — 年末の答え合わせ
-  （無料 / ブリーフ: strategy/briefs/2026-12-28-judgement-review.md）
+- [執筆済み] AIニュースを15週間「うちで使えるか」で判定し続けた — 年末の答え合わせ ※実数は16週・ライターが本文で訂正
+  （無料 / ブリーフ: strategy/briefs/2026-12-28-judgement-review.md ／ 下書き: articles/drafts/2026-12-28-judgement-review.md）
 - [企画] 年末なので、AI社員15人の査定面談をやってみた
   （無料 / ブリーフ: strategy/briefs/2026-12-28-year-end-review.md）
 
