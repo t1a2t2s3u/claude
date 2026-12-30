@@ -4144,7 +4144,6 @@ AJAN,AJAN,Innovator Equity Defined Protection ETF - 2 Yr to January 2028,Cboe BZ
 AJG,AJG,Arthur J. Gallagher & Co. Common Stock,NYSE,US
 AJUL,AJUL,Innovator Equity Defined Protection ETF - 2 Yr to July 2026,Cboe BZX ETF,US
 AKA,AKA,a.k.a. Brands Holding Corp. Common Stock,NYSE,US
-AKAF,AKAF,The Frontier Economic Fund,NYSE ETF,US
 AKAL,AKAL,T-REX 2X Long AKAM Daily Target ETF,Cboe BZX ETF,US
 AKAM,AKAM,"Akamai Technologies, Inc. - Common Stock",NASDAQ,US
 AKAN,AKAN,Akanda Corp. - Common Shares,NASDAQ,US
@@ -8693,6 +8692,7 @@ GLQ,GLQ,Clough Global Equity Fund Clough Global Equity Fund Common Shares of Ben
 GLRE,GLRE,"Greenlight Reinsurance, Ltd. - Class A Ordinary Shares",NASDAQ,US
 GLRY,GLRY,Inspire Growth ETF,NYSE Arca ETF,US
 GLSI,GLSI,"Greenwich LifeSciences, Inc. - Common stock",NASDAQ,US
+GLTK,GLTK,GlobalTech Corporation - Common Stock,NASDAQ,US
 GLTR,GLTR,abrdn Physical Precious Metals Basket Shares ETF,NYSE Arca ETF,US
 GLU,GLU,Gabelli Global Utility Common Shares of Beneficial Ownership,NYSE American,US
 GLU-PA,GLU$A,The Gabelli Global Utility and Income Trust Series A Cumulative Puttable and Callable Preferred Shares,NYSE American,US
@@ -10738,7 +10738,6 @@ LOB,LOB,"Live Oak Bancshares, Inc. Common Stock",NYSE,US
 LOB-PA,LOB$A,"Live Oak Bancshares, Inc. Depositary Shares, Each Representing a 1/40th Interest in a Share of 8.375% Fixed Rate Series A Non-Cumulative Perpetual Preferred Stock",NYSE,US
 LOB-PB,LOB$B,"Live Oak Bancshares, Inc. Depositary Shares, Each Representing a 1/40th Interest in a Share of 8.750% Fixed Rate Series B Non-Cumulative Perpetual Preferred Stock",NYSE,US
 LOBO,LOBO,LOBO TECHNOLOGIES LTD. - Class A Ordinary Shares,NASDAQ,US
-LOCL,LOCL,Local Bounti Corporation Common Stock,NYSE,US
 LOCO,LOCO,"El Pollo Loco Holdings, Inc. - Common Stock",NASDAQ,US
 LOCT,LOCT,Innovator Premium Income 15 Buffer ETF - October,Cboe BZX ETF,US
 LODE,LODE,Comstock Inc. Common Stock,NYSE American,US
@@ -11108,7 +11107,6 @@ MFEM,MFEM,PIMCO RAFI Dynamic Multi-Factor Emerging Markets Equity ETF,NYSE Arca 
 MFG,MFG,"Mizuho Financial Group, Inc. Sponosred ADR (Japan)",NYSE,US
 MFI,MFI,mF International Limited - Class A Ordinary Shares,NASDAQ,US
 MFIC,MFIC,MidCap Financial Investment Corporation - Closed End Fund,NASDAQ,US
-MFICL,MFICL,MidCap Financial Investment Corporation - 8.00% Notes due 2028,NASDAQ,US
 MFIG,MFIG,Motley Fool Innovative Growth ETF,NASDAQ ETF,US
 MFIN,MFIN,Medallion Financial Corp. - Common Stock,NASDAQ,US
 MFIX,MFIX,Nomura Strategic Income ETF,NYSE Arca ETF,US
@@ -11961,7 +11959,6 @@ NSIG,NSIG,North Square Growth Opportunities ETF,NYSE Arca ETF,US
 NSIT,NSIT,"Insight Enterprises, Inc. - Common Stock",NASDAQ,US
 NSIV,NSIV,North Square Disciplined Value ETF,NYSE Arca ETF,US
 NSLR,NSLR,Neostellar Capital Corp. - Closed End Fund,NASDAQ,US
-NSLRL,NSLRL,Neostellar Capital Corp. - 6.00% Notes due 2026,NASDAQ,US
 NSP,NSP,"Insperity, Inc. Common Stock",NYSE,US
 NSPR,NSPR,InspireMD Inc. - Common Stock,NASDAQ,US
 NSRX,NSRX,Nasus Pharma Ltd. Ordinary Shares,NYSE American,US
@@ -11978,6 +11975,7 @@ NTB,NTB,Bank of N.T. Butterfield & Son Limited (The) Voting Ordinary Shares,NYSE
 NTCL,NTCL,NETCLASS TECHNOLOGY INC - Class A Ordinary Shares,NASDAQ,US
 NTCR,NTCR,Nuveen Technology & Infrastructure Credit ETF,NASDAQ ETF,US
 NTCT,NTCT,"NetScout Systems, Inc. - Common Stock",NASDAQ,US
+NTEN,NTEN,ALPS N10 Growth Momentum & Profitability ETF,NYSE Arca ETF,US
 NTES,NTES,"NetEase, Inc. - American Depositary Shares, each representing 5 ordinary shares",NASDAQ,US
 NTGR,NTGR,"NETGEAR, Inc. - Common Stock",NASDAQ,US
 NTH,NTH,"Nth Cycle Holdings, Inc. Common Stock",NYSE,US
@@ -12182,7 +12180,6 @@ OCAC-W,OCAC.W,"Ocean Capital Acquisition Corporation Warrants, each exercisable 
 OCC,OCC,Optical Cable Corporation - Common Stock,NASDAQ,US
 OCCI,OCCI,"OFS Credit Company, Inc. - Closed End Fund",NASDAQ,US
 OCCIM,OCCIM,"OFS Credit Company, Inc. - 7.875% Series F Term Preferred Stock",NASDAQ,US
-OCCIN,OCCIN,"OFS Credit Company, Inc. - 5.25% Series E Term Preferred Stock Due 2026",NASDAQ,US
 OCDB,OCDB,Aptus October Deep Buffer ETF,Cboe BZX ETF,US
 OCFC,OCFC,OceanFirst Financial Corp. - Common Stock,NASDAQ,US
 OCG,OCG,Oriental Culture Holding LTD - Ordinary Shares,NASDAQ,US
@@ -13636,7 +13633,6 @@ RIGL,RIGL,"Rigel Pharmaceuticals, Inc. - Common Stock",NASDAQ,US
 RIGS,RIGS,ALPS Strategic Income Fund,NYSE Arca ETF,US
 RILA,RILA,Indexperts Gorilla Aggressive Growth ETF,NYSE Arca ETF,US
 RILY,RILY,"BRC Group Holdings, Inc. - Common Stock",NASDAQ,US
-RILYG,RILYG,"BRC Group Holdings, Inc. - 5.00% Senior Notes due 2026",NASDAQ,US
 RILYL,RILYL,"BRC Group Holdings, Inc. - Depositary Shares, each representing a 1/1000th fractional interest in a share of Series B Cumulative Perpetual Preferred Stock",NASDAQ,US
 RILYP,RILYP,"BRC Group Holdings, Inc. - Depositary Shares, each representing a 1/1000th fractional interest in a share of Series A Cumulative Perpetual Preferred Stock",NASDAQ,US
 RILYT,RILYT,"BRC Group Holdings, Inc. - 6.00% Senior Notes Due 2028",NASDAQ,US
@@ -14014,7 +14010,6 @@ SCATU,SCATU,Southern Cross Acquisition II Corp. - Units,NASDAQ,US
 SCATW,SCATW,Southern Cross Acquisition II Corp. - Warrants,NASDAQ,US
 SCAU,SCAU,Corgi U.S. Small-Cap 15% Structured Buffer ETF - August Series,Cboe BZX ETF,US
 SCC,SCC,ProShares UltraShort Consumer Discretionary,NYSE Arca ETF,US
-SCCD,SCCD,Sachem Capital Corp. 6.00% Notes due 2026,NYSE American,US
 SCCE,SCCE,Sachem Capital Corp. 6.00% Notes due 2027,NYSE American,US
 SCCF,SCCF,Sachem Capital Corp. 7.125% Notes due 2027,NYSE American,US
 SCCG,SCCG,Sachem Capital Corp. 8.00% Notes due 2027,NYSE American,US
@@ -15009,6 +15004,7 @@ TBCV,TBCV,"Thunder Bridge Capital Partners V, Ltd. - Class A Ordinary Shares",NA
 TBCVU,TBCVU,"Thunder Bridge Capital Partners V, Ltd. - Units",NASDAQ,US
 TBCVW,TBCVW,"Thunder Bridge Capital Partners V, Ltd. - Warrants",NASDAQ,US
 TBF,TBF,ProShares Short 20+ Year Treasury,NYSE Arca ETF,US
+TBFB,TBFB,The Brinsmere Fund - Balanced ETF,NYSE Arca ETF,US
 TBFC,TBFC,The Brinsmere Fund  Conservative ETF,NYSE Arca ETF,US
 TBFG,TBFG,The Brinsmere Fund Growth ETF,NYSE Arca ETF,US
 TBG,TBG,TBG Dividend Focus ETF,NYSE Arca ETF,US
