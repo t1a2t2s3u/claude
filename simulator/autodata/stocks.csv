@@ -4076,6 +4076,7 @@ AIBN,AIBN,Defiance AI Infrastructure Bond ETF,NYSE Arca ETF,US
 AIBU,AIBU,Direxion Daily AI and Big Data Bull 2X ETF,NYSE Arca ETF,US
 AIBZ,AIBZ,Bitzero Holdings Inc. - Common Shares,NASDAQ,US
 AICH,AICH,China AI ETF,NASDAQ ETF,US
+AIDI,AIDI,Vident International Equity Strategy ETF,NYSE Arca ETF,US
 AIDX,AIDX,"20/20 Biolabs, Inc. - Common Stock",NASDAQ,US
 AIED,AIED,Defiance LLM Catalyst Momentum ETF,NYSE Arca ETF,US
 AIEQ,AIEQ,Amplify AI Powered Equity ETF,NYSE Arca ETF,US
@@ -4491,6 +4492,7 @@ ARKD,ARKD,ARK DIET Q1 Buffer ETF,Cboe BZX ETF,US
 ARKE,ARKE,ARK DIET Q3 Buffer ETF,Cboe BZX ETF,US
 ARKF,ARKF,ARK Blockchain & Fintech Innovation ETF,Cboe BZX ETF,US
 ARKG,ARKG,ARK Genomic Revolution ETF,Cboe BZX ETF,US
+ARKH,ARKH,ARK Biotech Innovation ETF,Cboe BZX ETF,US
 ARKI,ARKI,ARK DIET Q2 Buffer ETF,Cboe BZX ETF,US
 ARKK,ARKK,ARK Innovation ETF,Cboe BZX ETF,US
 ARKO,ARKO,ARKO Corp. - Common Stock,NASDAQ,US
@@ -4668,6 +4670,8 @@ AUPH,AUPH,Aurinia Pharmaceuticals Inc - Common Shares,NASDAQ,US
 AUR,AUR,"Aurora Innovation, Inc.  - Class A Common Stock",NASDAQ,US
 AURA,AURA,"Aura Biosciences, Inc. - Common Stock",NASDAQ,US
 AURE,AURE,Aurelion Inc.  - Class A Ordinary Shares,NASDAQ,US
+AUSB,AUSB,Vident U.S. Bond Strategy ETF,NYSE Arca ETF,US
+AUSE,AUSE,Vident U.S. Equity Strategy ETF,NYSE Arca ETF,US
 AUSF,AUSF,Global X Adaptive U.S. Factor ETF,NYSE Arca ETF,US
 AUSM,AUSM,Allspring Ultra Short Municipal ETF,NYSE Arca ETF,US
 AUST,AUST,Austin Gold Corp. Common Shares,NYSE American,US
@@ -10633,7 +10637,6 @@ LFUS,LFUS,"Littelfuse, Inc. - Common Stock",NASDAQ,US
 LFVN,LFVN,Lifevantage Corporation - Common Stock,NASDAQ,US
 LFWD,LFWD,Lifeward Ltd. - Ordinary Shares,NASDAQ,US
 LGCL,LGCL,Lucas GC Limited - Class A Ordinary Shares,NASDAQ,US
-LGCY,LGCY,Legacy Education Inc. Common Stock,NYSE American,US
 LGDS,LGDS,JPMorgan Fundamental Data Science Large Growth ETF,NASDAQ ETF,US
 LGDX,LGDX,Intech S&P Large Cap Diversified Alpha ETF,NYSE Arca ETF,US
 LGH,LGH,HCM Defender 500 Index ETF,NYSE Arca ETF,US
@@ -11975,7 +11978,6 @@ NTB,NTB,Bank of N.T. Butterfield & Son Limited (The) Voting Ordinary Shares,NYSE
 NTCL,NTCL,NETCLASS TECHNOLOGY INC - Class A Ordinary Shares,NASDAQ,US
 NTCR,NTCR,Nuveen Technology & Infrastructure Credit ETF,NASDAQ ETF,US
 NTCT,NTCT,"NetScout Systems, Inc. - Common Stock",NASDAQ,US
-NTEN,NTEN,ALPS N10 Growth Momentum & Profitability ETF,NYSE Arca ETF,US
 NTES,NTES,"NetEase, Inc. - American Depositary Shares, each representing 5 ordinary shares",NASDAQ,US
 NTGR,NTGR,"NETGEAR, Inc. - Common Stock",NASDAQ,US
 NTH,NTH,"Nth Cycle Holdings, Inc. Common Stock",NYSE,US
@@ -14371,7 +14373,7 @@ SLF,SLF,Sun Life Financial Inc. Common Stock,NYSE,US
 SLG,SLG,SL Green Realty Corp Common Stock,NYSE,US
 SLG-PI,SLG$I,SL Green Realty Corporation Preferred Series I,NYSE,US
 SLGB,SLGB,Smart Logistics Global Limited - Class A Ordinary Shares,NASDAQ,US
-SLGL,SLGL,Sol-Gel Technologies Ltd. - Ordinary Shares,NASDAQ,US
+SLGL,SLGL,Sol-Gel Therapeutics Ltd. - Ordinary Shares,NASDAQ,US
 SLGN,SLGN,Silgan Holdings Inc. Common Stock,NYSE,US
 SLI,SLI,Standard Lithium Ltd. Common Shares,NYSE American,US
 SLJY,SLJY,Amplify SILJ Junior Silver Miners Covered Call ETF,NYSE Arca ETF,US
@@ -15924,7 +15926,6 @@ VBIL,VBIL,Vanguard 0-3 Month Treasury Bill ETF,NASDAQ ETF,US
 VBIO,VBIO,"Valion Bio, Inc. - Common stock",NASDAQ,US
 VBK,VBK,Vanguard Morningstar Small-Cap Growth ETF,NYSE Arca ETF,US
 VBNB,VBNB,VanEck BNB ETF,NASDAQ ETF,US
-VBND,VBND,Vident U.S. Bond Strategy ETF,NYSE Arca ETF,US
 VBR,VBR,Vanguard Morningstar Small-Cap Value ETF,NYSE Arca ETF,US
 VC,VC,Visteon Corporation - Common Stock,NASDAQ,US
 VCEB,VCEB,Vanguard ESG U.S. Corporate Bond ETF,Cboe BZX ETF,US
@@ -16025,7 +16026,6 @@ VIAV,VIAV,Viavi Solutions Inc. - Common Stock,NASDAQ,US
 VICI,VICI,VICI Properties Inc. Common Stock,NYSE,US
 VICR,VICR,Vicor Corporation - Common Stock,NASDAQ,US
 VIDA,VIDA,VIDA Global Inc. Class A Common Stock,NYSE American,US
-VIDI,VIDI,Vident International Equity Strategy ETF,NYSE Arca ETF,US
 VIG,VIG,Vanguard Div Appreciation ETF,NYSE Arca ETF,US
 VIGI,VIGI,Vanguard International Dividend Appreciation ETF,NASDAQ ETF,US
 VII,VII,Viking Acquisition Corp. II Class A Ordinary Shares,NYSE,US
@@ -16208,7 +16208,6 @@ VTWV,VTWV,Vanguard Russell 2000 Value ETF,NASDAQ ETF,US
 VUG,VUG,Vanguard Morningstar Growth ETF,NYSE Arca ETF,US
 VUS,VUS,Virtus US Dividend ETF,NYSE Arca ETF,US
 VUSB,VUSB,Vanguard Ultra-Short Bond ETF,Cboe BZX ETF,US
-VUSE,VUSE,Vident U.S. Equity Strategy ETF,NYSE Arca ETF,US
 VUSG,VUSG,Vanguard Wellington U.S. Growth Active ETF,Cboe BZX ETF,US
 VUSI,VUSI,Voya Ultra Short Income ETF,NYSE Arca ETF,US
 VUSM,VUSM,Vanguard U.S. Small-Mid Cap Active ETF,NYSE Arca ETF,US
